@@ -10,7 +10,7 @@ How can changing the conditions of a task reveal a different account of what a l
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 38 | [CS38-Sphero-Square-and-Maze-Reader.pdf](../Artifacts/CS38-Sphero-Square-and-Maze-Reader.pdf) | PDF | Public transcript excerpts |
+| 38 | [260306-grade-3-lamanaco-square-maze.txt](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260306-grade-3-lamanaco-square-maze.txt) | TXT | Original classroom transcript · restricted |
 | 27 | [Nike campaign · film and graph discussion.txt · lines 23–159](https://github.com/pzg8794/TeachingPlacement-Private-Records/blob/4f2c8c131fe575b9dcabf66b1104ec05fd2e0cef/transcripts/10-21%20Class%20Review_%20Nike%20Campaign%20Analysis,%20Market%20Strategy,%20and%20Word_Excel%20Skills-transcript.txt#L23-L159) | Transcript (.txt) | Source file · Authorized access |
 | 27 | [Nike campaign · film and graph discussion.txt · lines 1203–1223](https://github.com/pzg8794/TeachingPlacement-Private-Records/blob/4f2c8c131fe575b9dcabf66b1104ec05fd2e0cef/transcripts/10-21%20Class%20Review_%20Nike%20Campaign%20Analysis,%20Market%20Strategy,%20and%20Word_Excel%20Skills-transcript.txt#L1203-L1223) | Transcript (.txt) | Source file · Authorized access |
 
@@ -20,7 +20,7 @@ Follow a detail in a route, a film or a scientific model that could alter the gr
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 38 | [CS38-Sphero-Square-and-Maze-Reader.pdf](../Artifacts/CS38-Sphero-Square-and-Maze-Reader.pdf) | PDF | Public transcript excerpts |
+| 38 | [260306-grade-3-lamanaco-square-maze.txt](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260306-grade-3-lamanaco-square-maze.txt) | TXT | Original classroom transcript · restricted |
 | 27 | [Nike campaign · film and graph discussion.txt · lines 23–159](https://github.com/pzg8794/TeachingPlacement-Private-Records/blob/4f2c8c131fe575b9dcabf66b1104ec05fd2e0cef/transcripts/10-21%20Class%20Review_%20Nike%20Campaign%20Analysis,%20Market%20Strategy,%20and%20Word_Excel%20Skills-transcript.txt#L23-L159) | Transcript (.txt) | Source file · Authorized access |
 | 27 | [Nike campaign · film and graph discussion.txt · lines 1203–1223](https://github.com/pzg8794/TeachingPlacement-Private-Records/blob/4f2c8c131fe575b9dcabf66b1104ec05fd2e0cef/transcripts/10-21%20Class%20Review_%20Nike%20Campaign%20Analysis,%20Market%20Strategy,%20and%20Word_Excel%20Skills-transcript.txt#L1203-L1223) | Transcript (.txt) | Source file · Authorized access |
 | 35 | [Invisible Invaders · facilitation guide.md](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/assignments/03-camp-unit-plan/invisible-invaders-camp-operations-guide.md#daily-youth-informed-facilitation-pattern) | Markdown document (.md) | Source file |
@@ -73,7 +73,7 @@ Which part of the next investigation would show whether the proposed change help
 
 ## Artifact index
 
-Select an artifact title to open the file. PDF transcript readers contain the stated excerpts. Access required identifies an original that retains its existing restrictions.
+Select a filename to open its existing source. Access required or restricted identifies an original that retains its existing permissions.
 
 | No. | Artifact — opens the file | Format | Portfolio page | What it supports |
 |:--|:--|:--|:--|:--|
@@ -88,7 +88,7 @@ Select an artifact title to open the file. PDF transcript readers contain the st
 | <a id="item-27"></a>**27** | [Nike campaign · film and graph discussion.txt · lines 23–159](https://github.com/pzg8794/TeachingPlacement-Private-Records/blob/4f2c8c131fe575b9dcabf66b1104ec05fd2e0cef/transcripts/10-21%20Class%20Review_%20Nike%20Campaign%20Analysis,%20Market%20Strategy,%20and%20Word_Excel%20Skills-transcript.txt#L23-L159)<br>Access required<br>[Nike campaign · film and graph discussion.txt · lines 1203–1223](https://github.com/pzg8794/TeachingPlacement-Private-Records/blob/4f2c8c131fe575b9dcabf66b1104ec05fd2e0cef/transcripts/10-21%20Class%20Review_%20Nike%20Campaign%20Analysis,%20Market%20Strategy,%20and%20Word_Excel%20Skills-transcript.txt#L1203-L1223)<br>Access required | Transcript (.txt) | 24 | Groups studied images, narration and audience, then compared the details behind their interpretations. The later graph discussion raises a second issue about what a price change can establish about a campaign. |
 | <a id="item-34"></a>**34** | [Invisible Invaders · proposed revisions.pdf · p. 2](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2) | PDF | 24 | The team proposed fewer required activities, protected investigation time and a clearer route between stations. A second way to explore the same question would let participants avoid handling fish. |
 | <a id="item-35"></a>**35** | [Invisible Invaders · facilitation guide.md](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/assignments/03-camp-unit-plan/invisible-invaders-camp-operations-guide.md#daily-youth-informed-facilitation-pattern) | Markdown document (.md) | 24 | The co-planned camp paired a visible agenda and starting example with thinking time, movement choices and several ways to respond. The routines give participants a route into the investigation after observing. |
-| <a id="item-38"></a>**38** | [CS38-Sphero-Square-and-Maze-Reader.pdf](../Artifacts/CS38-Sphero-Square-and-Maze-Reader.pdf)<br>*Public transcript excerpts* | PDF | 24 | The maze offered a further challenge while others continued with the square. The portfolio proposes testing one movement to distinguish the robot’s starting orientation from a programmed heading. |
+| <a id="item-38"></a>**38** | [260306-grade-3-lamanaco-square-maze.txt](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260306-grade-3-lamanaco-square-maze.txt)<br>*Original classroom transcript · restricted* | TXT | 24 | The maze offered a further challenge while others continued with the square. The portfolio proposes testing one movement to distinguish the robot’s starting orientation from a programmed heading. |
 | <a id="item-41"></a>**41** | [Invisible Invaders · participant feedback.md](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-31-day6-youth-retrospective.md) | Markdown document (.md) | 24 | Participants requested more microscope time, less rushing and numbered stations. The team used these requests and comments on sensory demands to propose changes to the next investigation. |
 
 ## Supplementary academic work

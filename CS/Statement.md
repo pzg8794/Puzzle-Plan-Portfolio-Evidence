@@ -94,7 +94,7 @@ Follow one strand of professional identity into a proficiency and back to its cl
 
 ## Artifact index
 
-Select an artifact title to open the file. PDF transcript readers contain the stated excerpts. Access required identifies an original that retains its existing restrictions.
+Select a filename to open its existing source. Access required or restricted identifies an original that retains its existing permissions.
 
 | No. | Artifact — opens the file | Format | Portfolio page | What it supports |
 |:--|:--|:--|:--|:--|

@@ -80,18 +80,16 @@ Trace the contributions of unit design, a story lesson, camp revisions and pract
 | 15 | [Binary Literacy — From Bits to Cultural Communication.pdf · p. 6](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=6) | PDF | Source file |
 | 3 | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view) | PDF | Source file |
 | 30 | [Invisible Invaders · post-camp revisions.pdf · p. 2](https://github.com/pzg8794/EDU486/blob/828e303c893b1801d356894d5094f9486cf956fc/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2) | PDF | Source file |
-| 39 | [Digitally-rich teaching practicum · EDF490 — catalogue context.md](https://github.com/pzg8794/DataScience/blob/18739ef417cf0d3b0e84e1f63e9ee78a5b9d67c4/Evidence/UofR/EDF490/README.md) | Markdown document (.md) | Catalogue entry · Authorized access |
 
 ## Artifact index
 
-Select an artifact title to open the file. PDF transcript readers contain the stated excerpts. Access required identifies an original that retains its existing restrictions.
+Select a filename to open its existing source. Access required or restricted identifies an original that retains its existing permissions.
 
 | No. | Artifact — opens the file | Format | Portfolio page | What it supports |
 |:--|:--|:--|:--|:--|
 | <a id="item-3"></a>**3** | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view) | PDF | 24 | The planned EQUITAS lesson invites children to offer two interpretations of a fictional scene. Drawing, writing and bilingual sentence frames give them ways to explain which detail matters. |
 | <a id="item-15"></a>**15** | [Binary Literacy — From Bits to Cultural Communication.pdf](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf)<br>[Binary Literacy — From Bits to Cultural Communication.pdf · p. 6](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=6) | PDF | 24 | Follow the four-day plan from physical cards to Python and a partner explanation. Compare the closing prompt with the correction in A.6, where different strategies yield the same five-bit pattern. |
 | <a id="item-30"></a>**30** | [Invisible Invaders · post-camp revisions.pdf · p. 2](https://github.com/pzg8794/EDU486/blob/828e303c893b1801d356894d5094f9486cf956fc/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2) | PDF | 24 | The author helped plan and teach this camp. Requests for more microscope time led the author to reconsider how quickly groups should rotate through activities. |
-| <a id="item-39"></a>**39** | [Digitally-rich teaching practicum · EDF490 — catalogue context.md](https://github.com/pzg8794/DataScience/blob/18739ef417cf0d3b0e84e1f63e9ee78a5b9d67c4/Evidence/UofR/EDF490/README.md)<br>Access required | Markdown document (.md) | 24 | This entry locates the practicum in the preparation sequence. The classroom examples in A.4 come from the separate computer science student teaching placement. |
 
 ## Supplementary academic work
 
@@ -105,6 +103,12 @@ A separate lesson simulation proposes four peer actions for approaching a classm
 
 <a id="reading-28"></a> **30** · [Camp showcase and participant feedback · PDF p. 4](https://github.com/pzg8794/EDE448-Module2_Journal/blob/ecd8413c3fd9a8198aa549b4fd93bc48609c44a2/readers/EDE448-module-2-dignity-consent-and-neurodiversity.pdf#page=4)<br>
 The journal describes several ways to present evidence to visitors and records requests for more time to investigate.
+
+### Context records
+
+<a id="item-39"></a>
+
+**39 · EDF490 course context.** The owning course register states that no course-specific artifact has been verified. The course entry establishes context and is excluded from the artifact table.
 
 ---
 

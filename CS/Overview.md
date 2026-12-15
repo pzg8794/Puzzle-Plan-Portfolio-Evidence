@@ -45,7 +45,6 @@ Trace one teaching decision from its guiding principle to an example in Appendix
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 52 | [Computer Science and Inclusion · proficiency index — catalogue context.md](https://github.com/pzg8794/DataScience/blob/main/Evidence/Portfolio_I/README.md) | Markdown document (.md) | Catalogue entry · Authorized access |
 
 ## Evidence navigation
 
@@ -55,8 +54,6 @@ Match a number in the text to its page footer, then compare the example with its
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 51 | [Academic Evidence · course catalogue — catalogue context.md](https://github.com/pzg8794/DataScience/blob/main/Evidence/README.md) | Markdown document (.md) | Catalogue entry · Authorized access |
-| 52 | [Computer Science and Inclusion · proficiency index — catalogue context.md](https://github.com/pzg8794/DataScience/blob/main/Evidence/Portfolio_I/README.md) | Markdown document (.md) | Catalogue entry · Authorized access |
 
 ## Companion portfolio: Digitally-Rich Teaching in K–12 Schools (OT3)
 
@@ -70,15 +67,13 @@ How does the digital teaching portfolio revisit the same activities through the 
 
 ## Artifact index
 
-Select an artifact title to open the file. PDF transcript readers contain the stated excerpts. Access required identifies an original that retains its existing restrictions.
+Select a filename to open its existing source. Access required or restricted identifies an original that retains its existing permissions.
 
 | No. | Artifact — opens the file | Format | Portfolio page | What it supports |
 |:--|:--|:--|:--|:--|
 | <a id="item-28"></a>**28** | [Understanding Our Classmates — Everyone Has a Story.pdf · p. 4](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view#page=4)<br>[Understanding Our Classmates — Everyone Has a Story.pdf · p. 6](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view#page=6) | PDF | Related | The planned EQUITAS lesson invites several readings of the same fictional situation. The exit task offers opportunities to draw, speak or write without having to disclose a personal experience. |
 | <a id="item-49"></a>**49** | [Interdisciplinary research planning.pdf](https://docs.google.com/document/d/1-nq7yNRULRR0MRESSOHWBmL-xcnN8F9V8Im45dctAOk/export?format=pdf) | PDF | Related | The proposal brings equitable bioinformatics and inclusive education together around what an analysis can overlook. The robotics observation gives that planning question a classroom application. |
 | <a id="item-50"></a>**50** | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | PDF | Related | The six educational branches connect preparation, design and practice across the ten proficiencies. The feedback loop returns each teaching decision to what the learner can add or correct. |
-| <a id="item-51"></a>**51** | [Academic Evidence · course catalogue — catalogue context.md](https://github.com/pzg8794/DataScience/blob/main/Evidence/README.md)<br>Access required | Markdown document (.md) | Related | The catalogue organizes original work by course. It lets an authorized reviewer trace a teaching example to the academic setting in which it was developed. |
-| <a id="item-52"></a>**52** | [Computer Science and Inclusion · proficiency index — catalogue context.md](https://github.com/pzg8794/DataScience/blob/main/Evidence/Portfolio_I/README.md)<br>Access required | Markdown document (.md) | Related | The proficiency index groups the same work by teaching question. A robotics lesson, for example, can inform both a decision about readiness and an explanation of an event. |
 
 ## Supplementary academic work
 
@@ -98,6 +93,16 @@ This later reflection connects decisions about which samples to compare with a t
 
 <a id="reading-24"></a> **28** · [Many Ways to Be a Good Classmate · lines 13–22 · Markdown document (.md)](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/modules/Module1/assignments/teach-a-kit-for-kids-lesson/final.md?plain=1#L13-L22)<br>
 A separate lesson simulation proposes four peer actions for approaching a classmate without presuming what support they want.
+
+### Context records
+
+<a id="item-52"></a>
+
+**52 · Catalogue context.** The proficiency index provides navigation to sources and is excluded from the artifact table.
+
+<a id="item-51"></a>
+
+**51 · Catalogue context.** The Academic Evidence catalogue provides navigation to sources and is excluded from the artifact table.
 
 ---
 

@@ -11,8 +11,6 @@ Follow one lesson through two proficiencies to see why it raises different teach
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
 | 31 | [Sphero · debugging and collision events.txt · lines 37–172](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-5/260313-grade-5-pickett-sphero-events-and-minecraft.txt#L37-L172) | Transcript (.txt) | Source file · Authorized access |
-| 51 | [Academic Evidence · course catalogue — catalogue context.md](https://github.com/pzg8794/DataScience/blob/main/Evidence/README.md) | Markdown document (.md) | Catalogue entry · Authorized access |
-| 52 | [Computer Science and Inclusion · proficiency index — catalogue context.md](https://github.com/pzg8794/DataScience/blob/main/Evidence/Portfolio_I/README.md) | Markdown document (.md) | Catalogue entry · Authorized access |
 
 ## B.2 Limits of the documented record
 
@@ -71,7 +69,7 @@ Which questions call for technical documentation, and which call for educational
 
 ## Artifact index
 
-Select an artifact title to open the file. PDF transcript readers contain the stated excerpts. Access required identifies an original that retains its existing restrictions.
+Select a filename to open its existing source. Access required or restricted identifies an original that retains its existing permissions.
 
 | No. | Artifact — opens the file | Format | Portfolio page | What it supports |
 |:--|:--|:--|:--|:--|
@@ -84,8 +82,6 @@ Select an artifact title to open the file. PDF transcript readers contain the st
 | <a id="item-46"></a>**46** | [Student teaching · first placement evaluation (CPAST)](https://drive.google.com/file/d/1acMmNvMoMF7U0tG9fpkefws2pe_nYAzE/view?usp=drive_link)<br>Access required | Protected file · format unverified | 30 | This private program exhibit provides a starting point for reflecting on growth between placements. Only authorized reviewers can consult the evaluation. |
 | <a id="item-47"></a>**47** | [Student teaching · second placement evaluation (CPAST)](https://drive.google.com/file/d/1THunPmPGixMF6YTToMblS359YsS4PyRc/view?usp=drive_link)<br>Access required | Protected file · format unverified | 30 | The second placement evaluation gives authorized readers a point of comparison with the first placement. |
 | <a id="item-48"></a>**48** | [Computer science · content preparation worksheet](https://drive.google.com/file/d/16Bo5Mqp32NEnGKKFtw_nPaCoeTTVAu1u/view?usp=drive_link)<br>Access required | Protected file · format unverified | 30 | The worksheet concerns preparation in the discipline. It serves a different purpose from the classroom examples that show how a computing concept was taught. |
-| <a id="item-51"></a>**51** | [Academic Evidence · course catalogue — catalogue context.md](https://github.com/pzg8794/DataScience/blob/main/Evidence/README.md)<br>Access required | Markdown document (.md) | 30 | The catalogue organizes original work by course. It lets an authorized reviewer trace a teaching example to the academic setting in which it was developed. |
-| <a id="item-52"></a>**52** | [Computer Science and Inclusion · proficiency index — catalogue context.md](https://github.com/pzg8794/DataScience/blob/main/Evidence/Portfolio_I/README.md)<br>Access required | Markdown document (.md) | 30 | The proficiency index groups the same work by teaching question. A robotics lesson, for example, can inform both a decision about readiness and an explanation of an event. |
 
 ## Supplementary academic work
 
@@ -108,6 +104,16 @@ The computing glossary illustrates an event with a chat command and distinguishe
 
 <a id="reading-26"></a> **32** · [Functions and parameters · lines 3003–3020 · LaTeX source (.tex)](https://github.com/pzg8794/ede498c-integrating-cs-across-curriculum/blob/f8c05b8db96e976fd36fa4422eb882fccf1fae58/innovative-unit-minecraft/formal-module/minecraft_cs_module_warner.tex#L3003-L3020)<br>
 A separate lesson design uses a repeating arch to introduce function calls, then proposes a height parameter.
+
+### Context records
+
+<a id="item-51"></a>
+
+**51 · Catalogue context.** The Academic Evidence catalogue provides navigation to sources and is excluded from the artifact table.
+
+<a id="item-52"></a>
+
+**52 · Catalogue context.** The proficiency index provides navigation to sources and is excluded from the artifact table.
 
 ---
 

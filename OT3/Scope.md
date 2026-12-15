@@ -9,7 +9,7 @@ Identify who designed, taught, supported or critiqued each activity before inter
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
 | 17 | [RNA Bias Detection Lab.pdf](https://drive.google.com/file/d/1x6uqH51l2N5UTXnjfR-zKVFa-3xqIKR5/view) | PDF | Source file |
-| 21 | [OT21-Readmission-Report-Pages-14-and-130.pdf · original p. 14](../Artifacts/OT21-Readmission-Report-Pages-14-and-130.pdf#page=2) | PDF | Report excerpt · original pp. 14 and 130 |
+| 21 | [DSCI633-Project-PiterGarcia-V2.pdf](https://drive.google.com/file/d/1R6NLciyevSHcyiBYvHjRX4jF8cGaqJuP/view#page=14) | PDF | Original report · pp. 14 and 130 |
 | 19 | [AI Ethics in Healthcare · case for critique.txt](https://drive.google.com/file/d/1M9d5Ovi0S2MvIqeeXxhX7GhiQlutdkQb/view) | Transcript (.txt) | Source file |
 | 20 | [LEGO word wall and QR code prototype.txt · lines 4–8](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-1/260212-grade-1-gargana-lego-wall.txt#L4-L8) | Transcript (.txt) | Source file · Authorized access |
 
@@ -19,7 +19,6 @@ Where does the account of classroom teaching come from, and what does the practi
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 39 | [Digitally-rich teaching practicum · EDF490 — catalogue context.md](https://github.com/pzg8794/DataScience/blob/18739ef417cf0d3b0e84e1f63e9ee78a5b9d67c4/Evidence/UofR/EDF490/README.md) | Markdown document (.md) | Catalogue entry · Authorized access |
 
 ## B.3 Privacy and access to sources
 
@@ -38,12 +37,12 @@ How could a learner’s account of using a sketch guide a revision to the next l
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 21 | [OT21-Readmission-Report-Pages-14-and-130.pdf · original p. 14](../Artifacts/OT21-Readmission-Report-Pages-14-and-130.pdf#page=2) | PDF | Report excerpt · original pp. 14 and 130 |
+| 21 | [DSCI633-Project-PiterGarcia-V2.pdf](https://drive.google.com/file/d/1R6NLciyevSHcyiBYvHjRX4jF8cGaqJuP/view#page=14) | PDF | Original report · pp. 14 and 130 |
 | 28 | [Readmission study presentation.pdf · p. 4](https://docs.google.com/presentation/d/104OFZabmEXQGP_xwtPGOaWqHLrEidkc51e5hmSoSE20/export/pdf#page=4) | PDF | Source file · Authorized access |
 
 ## Artifact index
 
-Select an artifact title to open the file. PDF transcript readers contain the stated excerpts. Access required identifies an original that retains its existing restrictions.
+Select a filename to open its existing source. Access required or restricted identifies an original that retains its existing permissions.
 
 | No. | Artifact — opens the file | Format | Portfolio page | What it supports |
 |:--|:--|:--|:--|:--|
@@ -51,9 +50,8 @@ Select an artifact title to open the file. PDF transcript readers contain the st
 | <a id="item-17"></a>**17** | [RNA Bias Detection Lab.pdf](https://drive.google.com/file/d/1x6uqH51l2N5UTXnjfR-zKVFa-3xqIKR5/view) | PDF | 21 | Trace a bar in the graph to the code that generates its height. Random numbers supply the values, so the proposed revision identifies the graph as a simulation. |
 | <a id="item-19"></a>**19** | [AI Ethics in Healthcare · case for critique.txt](https://drive.google.com/file/d/1M9d5Ovi0S2MvIqeeXxhX7GhiQlutdkQb/view) | Transcript (.txt) | 21 | The portfolio examines a unit of uncertain authorship to ask how reference labels affect error rates. The author chose the counts in §2.3 to illustrate how the denominator affects the rate. |
 | <a id="item-20"></a>**20** | [LEGO word wall and QR code prototype.txt · lines 4–8](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-1/260212-grade-1-gargana-lego-wall.txt#L4-L8)<br>Access required | Transcript (.txt) | 21 | The cooperating educator proposed linking vocabulary to peer explanations. The author helped learners troubleshoot the prototype and later considered how a listener could reach an example if scanning failed. |
-| <a id="item-21"></a>**21** | [OT21-Readmission-Report-Pages-14-and-130.pdf · original p. 14](../Artifacts/OT21-Readmission-Report-Pages-14-and-130.pdf#page=2)<br>[OT21-Readmission-Report-Pages-14-and-130.pdf · original p. 130](../Artifacts/OT21-Readmission-Report-Pages-14-and-130.pdf#page=3)<br>[OT21-Readmission-Report-Pages-14-and-130.pdf](../Artifacts/OT21-Readmission-Report-Pages-14-and-130.pdf) | PDF | 21 | Compare the binary outcome code on original page 14 with the aggregate counts on original page 130. The model identified 204 of 535 early readmissions (38.13%), while 61.67% is the mean of the two class recall rates. |
+| <a id="item-21"></a>**21** | [DSCI633-Project-PiterGarcia-V2.pdf](https://drive.google.com/file/d/1R6NLciyevSHcyiBYvHjRX4jF8cGaqJuP/view#page=14)<br>[DSCI633-Project-PiterGarcia-V2.pdf](https://drive.google.com/file/d/1R6NLciyevSHcyiBYvHjRX4jF8cGaqJuP/view#page=130)<br>[DSCI633-Project-PiterGarcia-V2.pdf](https://drive.google.com/file/d/1R6NLciyevSHcyiBYvHjRX4jF8cGaqJuP/view) | PDF | 21 | Compare the binary outcome code on original page 14 with the aggregate counts on original page 130. The model identified 204 of 535 early readmissions (38.13%), while 61.67% is the mean of the two class recall rates. |
 | <a id="item-28"></a>**28** | [Readmission study presentation.pdf · p. 4](https://docs.google.com/presentation/d/104OFZabmEXQGP_xwtPGOaWqHLrEidkc51e5hmSoSE20/export/pdf#page=4)<br>Access required | PDF | Related | Compare slide 4 with the counts in the revised report. Early-readmission recall answers a different question from the average recall across both classes. |
-| <a id="item-39"></a>**39** | [Digitally-rich teaching practicum · EDF490 — catalogue context.md](https://github.com/pzg8794/DataScience/blob/18739ef417cf0d3b0e84e1f63e9ee78a5b9d67c4/Evidence/UofR/EDF490/README.md)<br>Access required | Markdown document (.md) | 21 | This entry locates the practicum in the preparation sequence. The classroom examples in A.4 come from the separate computer science student teaching placement. |
 
 ## Supplementary academic work
 
@@ -73,6 +71,12 @@ The journal considers how to recognize individual contributions in a shared prod
 
 <a id="reading-35"></a> **21, 28** · [Who is missing from a graph? · PDF p. 2](https://github.com/pzg8794/EDE498B-Data-Inquiry-Reflective-Journal/blob/37d29b0b760473fc6ff254d4d6cfc2704cd9d77b/readers/EDE498B-data-inquiry-reflective-journal.pdf#page=2)<br>
 The journal uses a separate hospital-data example to examine missing observations and the limits of a graph.
+
+### Context records
+
+<a id="item-39"></a>
+
+**39 · EDF490 course context.** The owning course register states that no course-specific artifact has been verified. The course entry establishes context and is excluded from the artifact table.
 
 ---
 

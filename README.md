@@ -37,22 +37,16 @@ Trace a choice of tools through access, representation, assessment and the limit
 | Minecraft | [How does the first run inform assessment?](CS/P5.md) | [Which supports preserve the learner’s reasoning?](OT3/2.2.md) |
 | AI-supported projects | [Who decides what to keep?](CS/P10.md) | [How can a learner question a suggestion?](OT3/2.4.md) |
 
-## Open an artifact
+## Existing artifacts
 
-Each subsection in the portfolio guides lists its actual source files. The filename and format appear on the link. Select a PDF to open the document, or select a source file when you want the original editable text.
+Each filename opens an existing file in its original repository or Drive location. Formats and access restrictions appear beside the links.
 
-| Placement / course | Artifact — opens the file | Format |
+| Artifact | Format | Source |
 |:--|:--|:--|
-| First placement · Sphero | [Block Coding with Sphero](Artifacts/First_Placement/block-coding-with-sphero.pdf) | PDF · original packet |
-| First placement · Sphero | [Square movement and loops](Artifacts/CS37-Sphero-Square-and-Loops-Reader.pdf) | PDF · transcript excerpts |
-| First placement · Sphero | [Square paths and maze navigation](Artifacts/CS38-Sphero-Square-and-Maze-Reader.pdf) | PDF · transcript excerpts |
-| First placement · Sphero | [Maze navigation planning](Artifacts/First_Placement/sphero-maze-navigation.pdf) | PDF · original packet |
-| First placement · Sphero | [Illuminating events](Artifacts/First_Placement/sphero-illuminating-events.pdf) | PDF · original packet |
-| First placement · Bees | [Block Coding with Bees](Artifacts/First_Placement/block-coding-with-bees.pdf) | PDF · original packet |
-| First placement · Circuits | [Intro Typing and Simple Circuits](Artifacts/First_Placement/intro-typing-and-simple-circuits.pdf) | PDF · original packet |
-| First placement · Patterns | [Repeating bead patterns](Artifacts/CS23-Repeating-Bead-Patterns-Transcript-Excerpts.pdf) | PDF · transcript excerpts |
-| ED452C | [OSERS transition discussion](Artifacts/CS43-OSERS-Transition-Discussion-Post.pdf) | PDF · complete discussion post |
+| [23-Block-Coding-with-Bees.pdf](https://drive.google.com/file/d/1yRF9F_xzi5J9-9kiDHd83PBl5zInSU6d/view) | PDF | Existing March 5 lesson design in the first-placement register. |
+| [Block Coding with Bees — original school lesson](https://docs.google.com/document/d/13J0aq0_N5AprbQqIk3j3jw6ups2z5XxIb6nwnABUcEM/preview) | Google document | School curriculum workbook, Grade 2, W4; retrieved text verified. |
+| [Minecraft reflection presentation.pdf](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_3_reflection_presentation/ED452B_Part3_Reflection_Presentation.pdf#page=3) | PDF | Existing ED452B reflection presentation. |
+| [DSCI633-Project-PiterGarcia-V2.pdf](https://drive.google.com/file/d/1R6NLciyevSHcyiBYvHjRX4jF8cGaqJuP/view) | PDF | Original revised course report. |
+| [OSERS transition discussion.md](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/discussions/osers-guide-transition-discussion-post.md) | Markdown (.md) | Existing ED452C discussion post. |
 
-The excerpt editions state their scope on the first page. The original packets retain their archived content. Source records with access restrictions remain labeled. Supplementary works have their own direct file links.
-
-Three archived packets had a blank opening page. That blank page is omitted in these reading copies; the instructional pages are unchanged.
+The new reader PDFs and reconstructed packet copies added in the previous revision have been withdrawn. Protected classroom records remain at their existing sources. A school curriculum link establishes its recorded location; it does not establish that the linked contents are accessible.
