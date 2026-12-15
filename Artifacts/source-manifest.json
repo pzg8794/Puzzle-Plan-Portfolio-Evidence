@@ -25,27 +25,39 @@
   },
   {
     "file": "Artifacts/First_Placement/block-coding-with-bees.pdf",
-    "sha256": "bcdbae63226f72d5cb4162da3f2e886ed444f813c15c54942ddb3b81fdd52e21",
-    "edition": "Original PDF",
+    "sha256": "ae41b9237cf0beb2f5499334729ac867e6edb66ef54176a869db94616be00b71",
+    "edition": "Archived lesson packet with blank opening page omitted",
     "source_repository": "pzg8794/teaching-placement",
     "source_revision": "2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a",
-    "source_blob": "5136ec16da88c6719260353d4a89dbe0123bf443"
+    "source_blob": "5136ec16da88c6719260353d4a89dbe0123bf443",
+    "original_sha256": "bcdbae63226f72d5cb4162da3f2e886ed444f813c15c54942ddb3b81fdd52e21",
+    "source_pages": [
+      2
+    ]
   },
   {
     "file": "Artifacts/First_Placement/block-coding-with-sphero.pdf",
-    "sha256": "dd398b4ba3f4af10a5f843844fc56e11e4fda85e98e85942bc0cb83d190a17d6",
-    "edition": "Original PDF",
+    "sha256": "b9528c15eddfa95e4909029028510336e695abada439216185692180e35c6c80",
+    "edition": "Archived lesson packet with blank opening page omitted",
     "source_repository": "pzg8794/teaching-placement",
     "source_revision": "2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a",
-    "source_blob": "51bd039adba4e1303e5dc40a7415e07048eca2ee"
+    "source_blob": "51bd039adba4e1303e5dc40a7415e07048eca2ee",
+    "original_sha256": "dd398b4ba3f4af10a5f843844fc56e11e4fda85e98e85942bc0cb83d190a17d6",
+    "source_pages": [
+      2
+    ]
   },
   {
     "file": "Artifacts/First_Placement/intro-typing-and-simple-circuits.pdf",
-    "sha256": "4e5b055df75b8f528dc694db5f6a3e9e8c865d1d99fa8dd04afbbcd3b44c99b1",
-    "edition": "Original PDF",
+    "sha256": "aa6ff294cf64a40278d378f6ad74a51f1c3ab4d5078df9c33c1d2aacea414976",
+    "edition": "Archived lesson packet with blank opening page omitted",
     "source_repository": "pzg8794/teaching-placement",
     "source_revision": "2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a",
-    "source_blob": "f74b34e220ff57e952fd5cd974e11246b7b0fd8a"
+    "source_blob": "f74b34e220ff57e952fd5cd974e11246b7b0fd8a",
+    "original_sha256": "4e5b055df75b8f528dc694db5f6a3e9e8c865d1d99fa8dd04afbbcd3b44c99b1",
+    "source_pages": [
+      2
+    ]
   },
   {
     "file": "Artifacts/First_Placement/sphero-illuminating-events.pdf",

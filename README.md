@@ -54,3 +54,5 @@ Each subsection in the portfolio guides lists its actual source files. The filen
 | ED452C | [OSERS transition discussion](Artifacts/CS43-OSERS-Transition-Discussion-Post.pdf) | PDF · complete discussion post |
 
 The excerpt editions state their scope on the first page. The original packets retain their archived content. Source records with access restrictions remain labeled. Supplementary works have their own direct file links.
+
+Three archived packets had a blank opening page. That blank page is omitted in these reading copies; the instructional pages are unchanged.
