@@ -1,0 +1,72 @@
+[
+  {
+    "file": "Artifacts/CS23-Repeating-Bead-Patterns-Transcript-Excerpts.pdf",
+    "sha256": "8c2091a9f2d7d6a9613947a478fe3e2e2aab799a4e389ae459256942aeb71afb",
+    "edition": "Public transcript excerpts",
+    "source_blob": "bf379149d778f10192f5790d23b449f0864644a1"
+  },
+  {
+    "file": "Artifacts/CS37-Sphero-Square-and-Loops-Reader.pdf",
+    "sha256": "a2d682a6582758393ed215008a5b0ced2ab1dbf4db3ced07273b6bbe3268e33c",
+    "edition": "Public transcript excerpts",
+    "source_blob": "417d784390506495996969bd1aa0f3cf21d0bf7f"
+  },
+  {
+    "file": "Artifacts/CS38-Sphero-Square-and-Maze-Reader.pdf",
+    "sha256": "ddc1e4d3e49123cac6094d6820b27dab3246a9991f1be106f138e772d02faa1f",
+    "edition": "Public transcript excerpts",
+    "source_blob": "dda0e2cacad3c83318204d7a9a962298a6096ca6"
+  },
+  {
+    "file": "Artifacts/CS43-OSERS-Transition-Discussion-Post.pdf",
+    "sha256": "498070dafce63a7d016c27bfade6a8cc01af12f5581f5b28b806a28ef0dfd7f9",
+    "edition": "Typeset discussion post",
+    "source_blob": "97dac37721a167635a5d1790f64a27140009d171"
+  },
+  {
+    "file": "Artifacts/First_Placement/block-coding-with-bees.pdf",
+    "sha256": "bcdbae63226f72d5cb4162da3f2e886ed444f813c15c54942ddb3b81fdd52e21",
+    "edition": "Original PDF",
+    "source_repository": "pzg8794/teaching-placement",
+    "source_revision": "2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a",
+    "source_blob": "5136ec16da88c6719260353d4a89dbe0123bf443"
+  },
+  {
+    "file": "Artifacts/First_Placement/block-coding-with-sphero.pdf",
+    "sha256": "dd398b4ba3f4af10a5f843844fc56e11e4fda85e98e85942bc0cb83d190a17d6",
+    "edition": "Original PDF",
+    "source_repository": "pzg8794/teaching-placement",
+    "source_revision": "2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a",
+    "source_blob": "51bd039adba4e1303e5dc40a7415e07048eca2ee"
+  },
+  {
+    "file": "Artifacts/First_Placement/intro-typing-and-simple-circuits.pdf",
+    "sha256": "4e5b055df75b8f528dc694db5f6a3e9e8c865d1d99fa8dd04afbbcd3b44c99b1",
+    "edition": "Original PDF",
+    "source_repository": "pzg8794/teaching-placement",
+    "source_revision": "2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a",
+    "source_blob": "f74b34e220ff57e952fd5cd974e11246b7b0fd8a"
+  },
+  {
+    "file": "Artifacts/First_Placement/sphero-illuminating-events.pdf",
+    "sha256": "02766373a27c8aa617ccac24821846364fe9371c8da84ece9523bad5ef4ea0a4",
+    "edition": "Original PDF",
+    "source_repository": "pzg8794/teaching-placement",
+    "source_revision": "2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a",
+    "source_blob": "39d384e8a509f348ee6c5cbcde8d75474fee9ab1"
+  },
+  {
+    "file": "Artifacts/First_Placement/sphero-maze-navigation.pdf",
+    "sha256": "16baa50f3cdbfbd7ee77c1646bfb620414fd44364c32e9177d147487c879c64c",
+    "edition": "Original PDF",
+    "source_repository": "pzg8794/teaching-placement",
+    "source_revision": "2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a",
+    "source_blob": "6ed3a8b500fc6cef68a64ecef06cbf22524d211c"
+  },
+  {
+    "file": "Artifacts/OT21-Readmission-Report-Pages-14-and-130.pdf",
+    "edition": "Original report pages 14 and 130 with explanatory cover",
+    "sha256": "2e8e4aafe03251640a3d00b302ed22d384dc1741e2fffa4cb4a3afef68f64ea7",
+    "original_sha256": "addfebd27dc9fdd7f14c37523dd2f170e89632c0b66cdf7cdbc4d011d6097afc"
+  }
+]

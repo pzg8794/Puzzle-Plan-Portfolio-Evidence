@@ -10,25 +10,38 @@
 
 Start with one missed turn. How would the next teaching question change if the turn appeared in the plan?
 
-**In the text**  [36 · Minecraft · reflection on the two gold plates](#item-36) · [5 · Minecraft · revised two-plate challenge](#item-5) · [6 · Minecraft · assessment plan](#item-6) · [7 · Plan Before You Code · route worksheet](#item-7)
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 36 | [Minecraft · reflection on the two gold plates.pdf · p. 3](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_3_reflection_presentation/ED452B_Part3_Reflection_Presentation.pdf#page=3) | PDF | Source file |
+| 5 | [Minecraft · revised two-plate challenge.tex · lines 197–215](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L197-L215) | LaTeX source (.tex) | Source file |
+| 5 | [Minecraft · revised two-plate challenge.tex · lines 360–372](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L360-L372) | LaTeX source (.tex) | Source file |
+| 6 | [Minecraft · assessment plan.tex · lines 225–263](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L225-L263) | LaTeX source (.tex) | Source file |
+| 7 | [Plan Before You Code · route worksheet.tex · lines 561–569](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L561-L569) | LaTeX source (.tex) | Source file |
 
 ### Figure A.1 · From the plan to the conference
 
 Read across a row to connect an observed difficulty to a possible conference prompt.
 
-**In the text**  [7 · Plan Before You Code · route worksheet](#item-7) · [9 · Minecraft · teacher conference prompts](#item-9)
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 7 | [Plan Before You Code · route worksheet.tex · lines 561–569](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L561-L569) | LaTeX source (.tex) | Source file |
+| 9 | [Minecraft · teacher conference prompts.tex · lines 616–624](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L616-L624) | LaTeX source (.tex) | Source file |
 
 ### Reading the rubric alongside the plan
 
 What can the plan establish about intention before the teacher reads the rubric?
 
-**In the text**  [8 · Minecraft · unit rubric](#item-8)
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 8 | [Minecraft · unit rubric.tex · lines 266–282](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L266-L282) | LaTeX source (.tex) | Source file |
 
 ### Choosing the next question
 
 Compare a turn missing from the code alone with one missing from both the sketch and code.
 
-**In the text**  [6 · Minecraft · assessment plan](#item-6)
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 6 | [Minecraft · assessment plan.tex · lines 225–263](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L225-L263) | LaTeX source (.tex) | Source file |
 
 <a id="exhibit-2"></a>
 
@@ -36,13 +49,20 @@ Compare a turn missing from the code alone with one missing from both the sketch
 
 Where does a visible detail end and a reader’s interpretation begin?
 
-**In the text**  [27 · Nike campaign · film and graph discussion](#item-27)
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 27 | [Nike campaign · film and graph discussion.txt · lines 23–159](https://github.com/pzg8794/TeachingPlacement-Private-Records/blob/4f2c8c131fe575b9dcabf66b1104ec05fd2e0cef/transcripts/10-21%20Class%20Review_%20Nike%20Campaign%20Analysis,%20Market%20Strategy,%20and%20Word_Excel%20Skills-transcript.txt#L23-L159) | Transcript (.txt) | Source file · Authorized access |
+| 27 | [Nike campaign · film and graph discussion.txt · lines 1203–1223](https://github.com/pzg8794/TeachingPlacement-Private-Records/blob/4f2c8c131fe575b9dcabf66b1104ec05fd2e0cef/transcripts/10-21%20Class%20Review_%20Nike%20Campaign%20Analysis,%20Market%20Strategy,%20and%20Word_Excel%20Skills-transcript.txt#L1203-L1223) | Transcript (.txt) | Source file · Authorized access |
 
 ### From the film to the story
 
 How could the same question invite more than one interpretation of a film and a story?
 
-**In the text**  [28 · Understanding Our Classmates — Everyone Has a Story](#item-28) · [45 · EQUITAS classmates lesson · three-point rubric](#item-45)
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 28 | [Understanding Our Classmates — Everyone Has a Story.pdf · p. 4](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view#page=4) | PDF | Source file |
+| 28 | [Understanding Our Classmates — Everyone Has a Story.pdf · p. 6](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view#page=6) | PDF | Source file |
+| 45 | [EQUITAS classmates lesson · three-point rubric.pdf · p. 2](https://drive.google.com/file/d/1YdeD_F4gBeLnToUaSIqyZrE0JDNArMhA/view#page=2) | PDF | Source file |
 
 <a id="exhibit-3"></a>
 
@@ -50,19 +70,51 @@ How could the same question invite more than one interpretation of a film and a 
 
 Which contribution could a learner explain after revising or rejecting an AI suggestion?
 
-**Read alongside**  [24 · AI brainstorming · project choice and access](#item-24) · [25 · Teaching AI as a Learning Partner](#item-25)
+**Supporting artifacts**
+
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 24 | [AI brainstorming · project choice and access.txt · lines 29–42](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L29-L42) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 135–138](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L135-L138) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 99–104](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L99-L104) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 51–54](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L51-L54) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 127–132](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L127-L132) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 153–160](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L153-L160) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 13–16](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L13-L16) | Transcript (.txt) | Source file · Authorized access |
+| 25 | [Teaching AI as a Learning Partner.md](https://github.com/pzg8794/edu442-impacting-practice-ai-pd/blob/11b471c76358c73f4a8c7aff942a4d606cdcf39a/pd-module/classroom-implementation-materials.md) | Markdown document (.md) | Source file · Authorized access |
+| 25 | [Teaching AI as a Learning Partner.md](https://github.com/pzg8794/edu442-impacting-practice-ai-pd/blob/11b471c76358c73f4a8c7aff942a4d606cdcf39a/pd-module/classroom-implementation-materials.md#connection-back-to-the-pd-routine) | Markdown document (.md) | Source file · Authorized access |
 
 ### Figure A.3 · Who made the decision?
 
 Identify the decision the learner needs to account for at each step of the routine.
 
-**In the text**  [25 · Teaching AI as a Learning Partner](#item-25) · [24 · AI brainstorming · project choice and access](#item-24)
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 25 | [Teaching AI as a Learning Partner.md](https://github.com/pzg8794/edu442-impacting-practice-ai-pd/blob/11b471c76358c73f4a8c7aff942a4d606cdcf39a/pd-module/classroom-implementation-materials.md) | Markdown document (.md) | Source file · Authorized access |
+| 25 | [Teaching AI as a Learning Partner.md](https://github.com/pzg8794/edu442-impacting-practice-ai-pd/blob/11b471c76358c73f4a8c7aff942a4d606cdcf39a/pd-module/classroom-implementation-materials.md#connection-back-to-the-pd-routine) | Markdown document (.md) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 29–42](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L29-L42) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 135–138](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L135-L138) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 99–104](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L99-L104) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 51–54](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L51-L54) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 127–132](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L127-L132) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 153–160](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L153-L160) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 13–16](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L13-L16) | Transcript (.txt) | Source file · Authorized access |
 
 ### Who gets to choose?
 
 Which thinking can continue during an interruption in access to the tool?
 
-**In the text**  [24 · AI brainstorming · project choice and access](#item-24) · [25 · Teaching AI as a Learning Partner](#item-25)
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 24 | [AI brainstorming · project choice and access.txt · lines 29–42](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L29-L42) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 135–138](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L135-L138) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 99–104](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L99-L104) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 51–54](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L51-L54) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 127–132](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L127-L132) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 153–160](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L153-L160) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 13–16](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L13-L16) | Transcript (.txt) | Source file · Authorized access |
+| 25 | [Teaching AI as a Learning Partner.md](https://github.com/pzg8794/edu442-impacting-practice-ai-pd/blob/11b471c76358c73f4a8c7aff942a4d606cdcf39a/pd-module/classroom-implementation-materials.md) | Markdown document (.md) | Source file · Authorized access |
+| 25 | [Teaching AI as a Learning Partner.md](https://github.com/pzg8794/edu442-impacting-practice-ai-pd/blob/11b471c76358c73f4a8c7aff942a4d606cdcf39a/pd-module/classroom-implementation-materials.md#connection-back-to-the-pd-routine) | Markdown document (.md) | Source file · Authorized access |
 
 <a id="exhibit-4"></a>
 
@@ -70,13 +122,23 @@ Which thinking can continue during an interruption in access to the tool?
 
 Predict what the robot will do when a heading, a threshold, an event or a function input changes.
 
-**In the text**  [30 · Sphero · light threshold and event](#item-30) · [31 · Sphero · debugging and collision events](#item-31) · [32 · JavaScript · functions and inputs](#item-32)
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 30 | [Sphero · light threshold and event.txt · lines 69–140](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260306-grade-3-lamanaco-sphero-class-review.txt#L69-L140) | Transcript (.txt) | Source file · Authorized access |
+| 31 | [Sphero · debugging and collision events.txt · lines 37–172](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-5/260313-grade-5-pickett-sphero-events-and-minecraft.txt#L37-L172) | Transcript (.txt) | Source file · Authorized access |
+| 32 | [JavaScript · functions and inputs.txt · lines 1–104](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-5/260508-grade-5-pickett-javascript-functions-parameters.txt#L1-L104) | Transcript (.txt) | Source file · Authorized access |
 
 ### A test for my explanation
 
 Which instructions begin movement and which wait for contact?
 
-**Read alongside**  [30 · Sphero · light threshold and event](#item-30) · [31 · Sphero · debugging and collision events](#item-31) · [32 · JavaScript · functions and inputs](#item-32)
+**Supporting artifacts**
+
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 30 | [Sphero · light threshold and event.txt · lines 69–140](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260306-grade-3-lamanaco-sphero-class-review.txt#L69-L140) | Transcript (.txt) | Source file · Authorized access |
+| 31 | [Sphero · debugging and collision events.txt · lines 37–172](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-5/260313-grade-5-pickett-sphero-events-and-minecraft.txt#L37-L172) | Transcript (.txt) | Source file · Authorized access |
+| 32 | [JavaScript · functions and inputs.txt · lines 1–104](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-5/260508-grade-5-pickett-javascript-functions-parameters.txt#L1-L104) | Transcript (.txt) | Source file · Authorized access |
 
 <a id="exhibit-5"></a>
 
@@ -84,13 +146,19 @@ Which instructions begin movement and which wait for contact?
 
 Compare the time lost to a demonstration with the time lost to construction before a race.
 
-**In the text**  [22 · Morse code and bead patterns · lesson and debrief](#item-22) · [23 · Bead patterns · follow-up lesson](#item-23)
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 22 | [Morse code and bead patterns · lesson and debrief.txt · lines 1–113](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260416-grade-3-lamanaco-morse-code-pattern-recognition-planning.txt#L1-L113) | Transcript (.txt) | Source file · Authorized access |
+| 23 | [CS23-Repeating-Bead-Patterns-Transcript-Excerpts.pdf](../Artifacts/CS23-Repeating-Bead-Patterns-Transcript-Excerpts.pdf) | PDF | Public transcript excerpts |
 
 ### What I would protect
 
 Where could the teacher stop explaining so learners have time to revise their own work?
 
-**In the text**  [20 · LEGO sail cars · reflection on redesign](#item-20) · [23 · Bead patterns · follow-up lesson](#item-23)
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 20 | [LEGO sail cars · reflection on redesign.md](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/discussions/session-04-discussion-post.md) | Markdown document (.md) | Source file |
+| 23 | [CS23-Repeating-Bead-Patterns-Transcript-Excerpts.pdf](../Artifacts/CS23-Repeating-Bead-Patterns-Transcript-Excerpts.pdf) | PDF | Public transcript excerpts |
 
 <a id="exhibit-6"></a>
 
@@ -98,13 +166,20 @@ Where could the teacher stop explaining so learners have time to revise their ow
 
 Follow a participant’s contribution from the first investigation to a proposed change for the next one.
 
-**In the text**  [35 · Invisible Invaders · facilitation guide](#item-35) · [33 · Invisible Invaders · youth-led showcase](#item-33) · [41 · Invisible Invaders · participant feedback](#item-41) · [34 · Invisible Invaders · proposed revisions](#item-34)
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 35 | [Invisible Invaders · facilitation guide.md](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/assignments/03-camp-unit-plan/invisible-invaders-camp-operations-guide.md#daily-youth-informed-facilitation-pattern) | Markdown document (.md) | Source file |
+| 33 | [Invisible Invaders · youth-led showcase.md](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-30-day5-youth-led-showcase.md#2-preparing-to-lead) | Markdown document (.md) | Source file |
+| 41 | [Invisible Invaders · participant feedback.md](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-31-day6-youth-retrospective.md) | Markdown document (.md) | Source file |
+| 34 | [Invisible Invaders · proposed revisions.pdf · p. 2](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2) | PDF | Source file |
 
 ### A choice learners can revisit
 
 Could a learner change roles during the showcase and still share an idea they had prepared?
 
-**In the text**  [21 · Communication That Changes What Happens Next](#item-21)
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 21 | [Communication That Changes What Happens Next.pdf · p. 6](https://github.com/pzg8794/EDE448-Module3-Journal/blob/4c5743d9ce9033cd5edad432ea35fa0f7b5db577/readers/EDE448-module-3-meaningful-communication-and-aac.pdf#page=6) | PDF | Source file |
 
 <a id="exhibit-7"></a>
 
@@ -112,19 +187,31 @@ Could a learner change roles during the showcase and still share an idea they ha
 
 Why can two strategies arrive at the same five bits for thirteen?
 
-**In the text**  [31 · Sphero · debugging and collision events](#item-31) · [1 · Binary Literacy · unit design and closing prompt](#item-1)
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 31 | [Sphero · debugging and collision events.txt · lines 37–172](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-5/260313-grade-5-pickett-sphero-events-and-minecraft.txt#L37-L172) | Transcript (.txt) | Source file · Authorized access |
+| 1 | [Binary Literacy · unit design and closing prompt.pdf · p. 4](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=4) | PDF | Source file |
+| 1 | [Binary Literacy · unit design and closing prompt.pdf · p. 7](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=7) | PDF | Source file |
 
 ### Figure A.7 · Five places for thirteen
 
 Check the sum of the selected weights, then use the ones place to explain parity.
 
-**In the text**  [2 · Binary place-value legend](#item-2) · [1 · Binary Literacy · unit design and closing prompt](#item-1) · [3 · Binary Literacy · Google Colab exploration](#item-3)
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 2 | [Binary place-value legend.pdf · p. 7](https://drive.google.com/file/d/1LayiS5M-eBD5SFND3zZWTiO0Yia6kj9f/view#page=7) | PDF | Source file |
+| 1 | [Binary Literacy · unit design and closing prompt.pdf · p. 4](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=4) | PDF | Source file |
+| 1 | [Binary Literacy · unit design and closing prompt.pdf · p. 7](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=7) | PDF | Source file |
+| 3 | [Binary Literacy · Google Colab exploration.pdf · p. 4](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=4) | PDF | Source file |
 
 ### What can vary?
 
 What can learners vary in a strategy, a representation or a shared code?
 
-**In the text**  [4 · Message Encoding Jigsaw](#item-4) · [2 · Binary place-value legend](#item-2)
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 4 | [Message Encoding Jigsaw.pdf · p. 4](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=4) | PDF | Source file |
+| 2 | [Binary place-value legend.pdf · p. 7](https://drive.google.com/file/d/1LayiS5M-eBD5SFND3zZWTiO0Yia6kj9f/view#page=7) | PDF | Source file |
 
 <a id="exhibit-8"></a>
 
@@ -132,13 +219,22 @@ What can learners vary in a strategy, a representation or a shared code?
 
 Compare the research demonstrated in the worked example with the evidence each partner must supply.
 
-**In the text**  [12 · Listen and Speak · worked example](#item-12) · [13 · Listen and Speak · partner speaking sheet](#item-13) · [14 · Listen and Speak · completion check](#item-14)
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 12 | [Listen and Speak · worked example.pdf · p. 5](https://drive.google.com/file/d/1IpMRMWD1Td9BXDG2UulJCtQ9eVJYGFnF/view#page=5) | PDF | Source file |
+| 13 | [Listen and Speak · partner speaking sheet.pdf · p. 1](https://drive.google.com/file/d/15SQoeMw5UdJwp0wmFYnKawg_cB5elsO6/view#page=1) | PDF | Source file |
+| 14 | [Listen and Speak · completion check.pdf · p. 17](https://drive.google.com/file/d/1Ihswo26LxRmppJazU-VBQqraQJK9W6Wk/view#page=17) | PDF | Source file |
 
 ### Listening across roles
 
 Which step in the route to a customer could settle a disagreement about the business?
 
-**Read alongside**  [13 · Listen and Speak · partner speaking sheet](#item-13) · [55 · Marketing · exit check](#item-55)
+**Supporting artifacts**
+
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 13 | [Listen and Speak · partner speaking sheet.pdf · p. 1](https://drive.google.com/file/d/15SQoeMw5UdJwp0wmFYnKawg_cB5elsO6/view#page=1) | PDF | Source file |
+| 55 | [Marketing · exit check.pdf · p. 14](https://drive.google.com/file/d/1Ihswo26LxRmppJazU-VBQqraQJK9W6Wk/view#page=14) | PDF | Source file |
 
 <a id="exhibit-9"></a>
 
@@ -146,64 +242,88 @@ Which step in the route to a customer could settle a disagreement about the busi
 
 Compare what helpers left for learners to decide in a coding challenge, a build and a circuit test.
 
-**In the text**  [16 · Bee challenge · team roles and digital follow-up](#item-16) · [17 · LEGO sail cars · build and race](#item-17) · [18 · Squishy Circuits · collaborative planning](#item-18) · [19 · Squishy Circuits · materials investigation](#item-19)
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 16 | [Bee challenge · team roles and digital follow-up.txt · lines 159–164](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-4/260324-grade-4-baris-kid-friendly-coding-puzzles-bookmarking-ai-plans.txt#L159-L164) | Transcript (.txt) | Source file · Authorized access |
+| 16 | [Bee challenge · team roles and digital follow-up.txt · lines 81–86](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-4/260324-grade-4-baris-kid-friendly-coding-puzzles-bookmarking-ai-plans.txt#L81-L86) | Transcript (.txt) | Source file · Authorized access |
+| 17 | [LEGO sail cars · build and race.txt · lines 9–175](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260409-grade-3-lamanaco-lego-sail-car-construction.txt#L9-L175) | Transcript (.txt) | Source file · Authorized access |
+| 18 | [Squishy Circuits · collaborative planning.md · lines 21–115](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/kindergarten/260305-kindergarten-justinger-circuits-summary.md#L21-L115) | Markdown document (.md) | Source file · Authorized access |
+| 19 | [Squishy Circuits · materials investigation.txt · lines 43–91](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/kindergarten/260305-kindergarten-justinger-typing-circuits.txt#L43-L91) | Transcript (.txt) | Source file · Authorized access |
 
 ### A question for the teaching team
 
 What did the learners decide, and where did a helper take over?
 
-**In the text**  [20 · LEGO sail cars · reflection on redesign](#item-20) · [21 · Communication That Changes What Happens Next](#item-21)
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 20 | [LEGO sail cars · reflection on redesign.md](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/discussions/session-04-discussion-post.md) | Markdown document (.md) | Source file |
+| 21 | [Communication That Changes What Happens Next.pdf · p. 6](https://github.com/pzg8794/EDE448-Module3-Journal/blob/4c5743d9ce9033cd5edad432ea35fa0f7b5db577/readers/EDE448-module-3-meaningful-communication-and-aac.pdf#page=6) | PDF | Source file |
 
 **Figure A.9 · Decisions I would leave with the team**<br>
-[16 · Bee challenge · team roles and digital follow-up](#item-16) · [20 · LEGO sail cars · reflection on redesign](#item-20) · [19 · Squishy Circuits · materials investigation](#item-19)
+
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| 16 | [Bee challenge · team roles and digital follow-up.txt · lines 159–164](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-4/260324-grade-4-baris-kid-friendly-coding-puzzles-bookmarking-ai-plans.txt#L159-L164) | Transcript (.txt) | Source file · Authorized access |
+| 16 | [Bee challenge · team roles and digital follow-up.txt · lines 81–86](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-4/260324-grade-4-baris-kid-friendly-coding-puzzles-bookmarking-ai-plans.txt#L81-L86) | Transcript (.txt) | Source file · Authorized access |
+| 20 | [LEGO sail cars · reflection on redesign.md](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/discussions/session-04-discussion-post.md) | Markdown document (.md) | Source file |
+| 19 | [Squishy Circuits · materials investigation.txt · lines 43–91](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/kindergarten/260305-kindergarten-justinger-typing-circuits.txt#L43-L91) | Transcript (.txt) | Source file · Authorized access |
 
 **A.3 → A.4 · What belongs to the learner in each lesson?**<br>
-[24 · AI brainstorming · project choice and access](#item-24)
 
-## Evidence by number
-
-Pages follow the printed numbering. “Related” marks an additional connection. For portfolio-only items, the linked reading is a separate source.
-
-| No. | Source | Page | What to look for |
+| Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| <a id="item-1"></a>**1** | **Binary Literacy · unit design and closing prompt**<br>[p. 4](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=4) · [p. 7](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=7) | 28 | The four-day design connects physical bits, Python and message encoding. In the proposed revision, learners find 13 in different ways while the five fixed weights give only one pattern, 01101. |
-| <a id="item-2"></a>**2** | **Binary place-value legend**<br>[p. 7](https://drive.google.com/file/d/1LayiS5M-eBD5SFND3zZWTiO0Yia6kj9f/view#page=7) | 28 | Trace the position labeled 1 and check the parity question against it. The proposed correction puts 1 on the right and represents 17 as 16 + 1. |
-| <a id="item-3"></a>**3** | **Binary Literacy · Google Colab exploration**<br>[p. 4](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=4) | 28 | Partners would arrange bit cards, predict the result and test it with a Python conversion. Comparing the order of the cards with the displayed digits gives them a way to investigate a mismatch. |
-| <a id="item-4"></a>**4** | **Message Encoding Jigsaw**<br>[p. 4](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=4) | 28 | Five bits allow 32 patterns. The design asks learners to consider which symbols their shared code can represent and whose language they could write with it. |
-| <a id="item-5"></a>**5** | **Minecraft · revised two-plate challenge**<br>[Unit source L197–L215](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L197-L215) · [Unit source L360–L372](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L360-L372) | 25 | The revised unit makes simultaneous activation of the two plates explicit. A proposed extension asks learners to compare repeated commands with a loop for the same route and test each edit. |
-| <a id="item-6"></a>**6** | **Minecraft · assessment plan**<br>[Unit source L225–L263](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L225-L263) | 25 | The plan separates access and understanding the goal from planning, program behavior, debugging and explanation. A missed turn calls for different questions depending on where the route first changed. |
-| <a id="item-7"></a>**7** | **Plan Before You Code · route worksheet**<br>[Unit source L561–L569](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L561-L569) | 25 | The worksheet preserves a starting point, destination, sequence of moves and prediction. Placing that sketch beside a run helps a learner locate the first unexpected movement. |
-| <a id="item-8"></a>**8** | **Minecraft · unit rubric**<br>[Unit source L266–L282](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L266-L282) | 25 | Read the explanation and path criteria alongside their references to prompting. The proposed revision scores reasoning separately from the support a learner uses. |
-| <a id="item-9"></a>**9** | **Minecraft · teacher conference prompts**<br>[Unit source L616–L624](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L616-L624) | 25 | Prediction, observation, one change and a retest give the learner a decision to explain. A teacher can point out the first unexpected move and let the learner choose what to change. |
-| <a id="item-12"></a>**12** | **Listen and Speak · worked example**<br>[p. 5](https://drive.google.com/file/d/1IpMRMWD1Td9BXDG2UulJCtQ9eVJYGFnF/view#page=5) | 29 | The service-business example demonstrates a research process. Partners still need their own sources to compare how a wholesaler and a retailer reach customers. |
-| <a id="item-13"></a>**13** | **Listen and Speak · partner speaking sheet**<br>[p. 1](https://drive.google.com/file/d/15SQoeMw5UdJwp0wmFYnKawg_cB5elsO6/view#page=1) | 29 | Each partner prepares to explain the other person’s business and name a source. The switch in speakers gives both learners a reason to listen during rehearsal. |
-| <a id="item-14"></a>**14** | **Listen and Speak · completion check**<br>*Portfolio only*<br>[Related passage](#reading-16) | 29 | The check asks whether both partners are prepared and have support for their answers. A teacher can use the result to plan source selection or a closer comparison of distribution routes. |
-| <a id="item-16"></a>**16** | **Bee challenge · team roles and digital follow-up**<br>*Portfolio only*<br>[Related passage](#reading-17) | 29 | The debrief describes how learners shared responsibility for arranging and checking directions. A later screen puzzle prompted the class to revisit the paper route, leaving open which strategies transferred. |
-| <a id="item-17"></a>**17** | **LEGO sail cars · build and race**<br>*Portfolio only*<br>[Related passage](#reading-18) | 29 | The author led the build with a cooperating teacher and older peer helpers. A tray and visual guide gave teams a way to identify missing parts before someone stepped in to make a repair. |
-| <a id="item-18"></a>**18** | **Squishy Circuits · collaborative planning**<br>*Portfolio only*<br>[Related passage](#reading-19) | 29 | A colleague outlined the investigation of conductors and insulators. The author contributed ideas for introducing the components and connecting the wires, starting with a working light. |
-| <a id="item-19"></a>**19** | **Squishy Circuits · materials investigation**<br>*Portfolio only*<br>[Related passage](#reading-19) | 29 | The teaching team supported learners as they connected components and tested materials. A proposed next step is to check the connection first so a loose wire does not obscure the effect of changing materials. |
-| <a id="item-20"></a>**20** | [LEGO sail cars · reflection on redesign](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/discussions/session-04-discussion-post.md) | 27, 29 | Building and racing took the available time. The reflection asks what learners might have done with a first test if the team had reserved time to change the car and test it again. |
-| <a id="item-21"></a>**21** | **Communication That Changes What Happens Next**<br>[p. 6](https://github.com/pzg8794/EDE448-Module3-Journal/blob/4c5743d9ce9033cd5edad432ea35fa0f7b5db577/readers/EDE448-module-3-meaningful-communication-and-aac.pdf#page=6) | 28, 29 | The journal asks whether a learner’s message can change an adult’s decision. At camp, that could mean changing roles and still contributing an idea to the group. |
-| <a id="item-22"></a>**22** | **Morse code and bead patterns · lesson and debrief**<br>*Portfolio only*<br>[Related passage](#reading-20) | 27 | The demonstration left little time to build a repeating pattern. The debrief shifts attention to how long the teacher modeled and when learners could first try their own sequence. |
-| <a id="item-23"></a>**23** | **Bead patterns · follow-up lesson**<br>*Portfolio only*<br>[Related passage](#reading-20) | 27 | A learner recognized repetition in a modeled sequence. Asking which group repeats would help distinguish a repeating unit from a signal that stands for a letter. |
-| <a id="item-24"></a>**24** | **AI brainstorming · project choice and access**<br>*Portfolio only*<br>[Related passage](#reading-21) | 26 | The lesson began with learners’ interests and a reminder to keep personal details private. The reflection examines how access problems and a reward for speed could narrow the time available to question a suggestion. |
-| <a id="item-25"></a>**25** | **Teaching AI as a Learning Partner**<br>*Portfolio only*<br>[Related passage](#reading-22)<br>[Related teaching plan](../OT3/Exhibits.md#item-25) | 26 | The five steps ask learners to state a goal, check a suggestion, choose what to keep, make a change and explain their contribution. A follow-up question invites them to account for a rejected idea. |
-| <a id="item-27"></a>**27** | **Nike campaign · film and graph discussion**<br>*Portfolio only*<br>[Related passage](#reading-23) | 25 | Groups studied images, narration and audience, then compared the details behind their interpretations. The later graph discussion raises a second issue about what a price change can establish about a campaign. |
-| <a id="item-28"></a>**28** | **Understanding Our Classmates — Everyone Has a Story**<br>[p. 4](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view#page=4) · [p. 6](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view#page=6) | 26 | The planned EQUITAS lesson invites several readings of the same fictional situation. The exit task offers opportunities to draw, speak or write without having to disclose a personal experience. |
-| <a id="item-30"></a>**30** | **Sphero · light threshold and event**<br>*Portfolio only*<br>[Related passage](#reading-25) | 27 | The cooperating teacher demonstrated a threshold with a display and sound. The author asked why an event was needed and connected the class discussion of sensing to the instructions that run. |
-| <a id="item-31"></a>**31** | **Sphero · debugging and collision events**<br>*Portfolio only*<br>[Related passage](#reading-25) | 27, 28 | After co-teaching square-path debugging, the author introduced collision events. A colleague’s observation about a robot waiting for contact prompted a distinction between starting movement and triggering a response. |
-| <a id="item-32"></a>**32** | **JavaScript · functions and inputs**<br>*Portfolio only*<br>[Related passage](#reading-26) | 27 | The author led a comparison of scrolling and spoken messages. The proposed follow-up distinguishes a parameter in the definition from an argument supplied in a call. |
-| <a id="item-33"></a>**33** | [Invisible Invaders · youth-led showcase](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-30-day5-youth-led-showcase.md#2-preparing-to-lead) | 28 | Participants rehearsed sample collection, labeling and sieving before demonstrating methods for visitors. The showcase raises the question of who gets to explain a finding when a visitor asks about it. |
-| <a id="item-34"></a>**34** | **Invisible Invaders · proposed revisions**<br>[p. 2](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2) | 28 | The team proposed fewer required activities, protected investigation time and a clearer route between stations. A second way to explore the same question would let participants avoid handling fish. |
-| <a id="item-35"></a>**35** | [Invisible Invaders · facilitation guide](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/assignments/03-camp-unit-plan/invisible-invaders-camp-operations-guide.md#daily-youth-informed-facilitation-pattern) | 28 | The co-planned camp paired a visible agenda and starting example with thinking time, movement choices and several ways to respond. The routines give participants a route into the investigation after observing. |
-| <a id="item-36"></a>**36** | **Minecraft · reflection on the two gold plates**<br>[p. 3](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_3_reflection_presentation/ED452B_Part3_Reflection_Presentation.pdf#page=3) | 25 | The reflection identifies a condition learners had missed. Activating both plates at once became an explicit goal in the revised unit, leaving the coordination problem for learners to solve. |
-| <a id="item-41"></a>**41** | [Invisible Invaders · participant feedback](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-31-day6-youth-retrospective.md) | 28 | Participants requested more microscope time, less rushing and numbered stations. The team used these requests and comments on sensory demands to propose changes to the next investigation. |
-| <a id="item-45"></a>**45** | **EQUITAS classmates lesson · three-point rubric**<br>[p. 2](https://drive.google.com/file/d/1YdeD_F4gBeLnToUaSIqyZrE0JDNArMhA/view#page=2) | 26 | A selected answer can earn full credit while leaving the reasoning unclear. Asking which story detail changed an interpretation would make that reasoning easier to hear. |
-| <a id="item-55"></a>**55** | **Marketing · exit check**<br>*Portfolio only*<br>[Related passage](#reading-16) | Related | The closing check gives the teacher a way to decide where the next lesson should begin. In the proposed revision, the teacher would shorten review to protect time for this check. |
+| 24 | [AI brainstorming · project choice and access.txt · lines 29–42](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L29-L42) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 135–138](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L135-L138) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 99–104](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L99-L104) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 51–54](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L51-L54) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 127–132](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L127-L132) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 153–160](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L153-L160) | Transcript (.txt) | Source file · Authorized access |
+| 24 | [AI brainstorming · project choice and access.txt · lines 13–16](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L13-L16) | Transcript (.txt) | Source file · Authorized access |
 
-## Further reading
+## Artifact index
 
-The numbers connect each public passage to an item above. These readings offer additional context and may come from a different lesson or edition.
+Select an artifact title to open the file. PDF transcript readers contain the stated excerpts. Access required identifies an original that retains its existing restrictions.
+
+| No. | Artifact — opens the file | Format | Portfolio page | What it supports |
+|:--|:--|:--|:--|:--|
+| <a id="item-1"></a>**1** | [Binary Literacy · unit design and closing prompt.pdf · p. 4](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=4)<br>[Binary Literacy · unit design and closing prompt.pdf · p. 7](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=7) | PDF | 28 | The four-day design connects physical bits, Python and message encoding. In the proposed revision, learners find 13 in different ways while the five fixed weights give only one pattern, 01101. |
+| <a id="item-2"></a>**2** | [Binary place-value legend.pdf · p. 7](https://drive.google.com/file/d/1LayiS5M-eBD5SFND3zZWTiO0Yia6kj9f/view#page=7) | PDF | 28 | Trace the position labeled 1 and check the parity question against it. The proposed correction puts 1 on the right and represents 17 as 16 + 1. |
+| <a id="item-3"></a>**3** | [Binary Literacy · Google Colab exploration.pdf · p. 4](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=4) | PDF | 28 | Partners would arrange bit cards, predict the result and test it with a Python conversion. Comparing the order of the cards with the displayed digits gives them a way to investigate a mismatch. |
+| <a id="item-4"></a>**4** | [Message Encoding Jigsaw.pdf · p. 4](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=4) | PDF | 28 | Five bits allow 32 patterns. The design asks learners to consider which symbols their shared code can represent and whose language they could write with it. |
+| <a id="item-5"></a>**5** | [Minecraft · revised two-plate challenge.tex · lines 197–215](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L197-L215)<br>[Minecraft · revised two-plate challenge.tex · lines 360–372](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L360-L372) | LaTeX source (.tex) | 25 | The revised unit makes simultaneous activation of the two plates explicit. A proposed extension asks learners to compare repeated commands with a loop for the same route and test each edit. |
+| <a id="item-6"></a>**6** | [Minecraft · assessment plan.tex · lines 225–263](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L225-L263) | LaTeX source (.tex) | 25 | The plan separates access and understanding the goal from planning, program behavior, debugging and explanation. A missed turn calls for different questions depending on where the route first changed. |
+| <a id="item-7"></a>**7** | [Plan Before You Code · route worksheet.tex · lines 561–569](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L561-L569) | LaTeX source (.tex) | 25 | The worksheet preserves a starting point, destination, sequence of moves and prediction. Placing that sketch beside a run helps a learner locate the first unexpected movement. |
+| <a id="item-8"></a>**8** | [Minecraft · unit rubric.tex · lines 266–282](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L266-L282) | LaTeX source (.tex) | 25 | Read the explanation and path criteria alongside their references to prompting. The proposed revision scores reasoning separately from the support a learner uses. |
+| <a id="item-9"></a>**9** | [Minecraft · teacher conference prompts.tex · lines 616–624](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L616-L624) | LaTeX source (.tex) | 25 | Prediction, observation, one change and a retest give the learner a decision to explain. A teacher can point out the first unexpected move and let the learner choose what to change. |
+| <a id="item-12"></a>**12** | [Listen and Speak · worked example.pdf · p. 5](https://drive.google.com/file/d/1IpMRMWD1Td9BXDG2UulJCtQ9eVJYGFnF/view#page=5) | PDF | 29 | The service-business example demonstrates a research process. Partners still need their own sources to compare how a wholesaler and a retailer reach customers. |
+| <a id="item-13"></a>**13** | [Listen and Speak · partner speaking sheet.pdf · p. 1](https://drive.google.com/file/d/15SQoeMw5UdJwp0wmFYnKawg_cB5elsO6/view#page=1) | PDF | 29 | Each partner prepares to explain the other person’s business and name a source. The switch in speakers gives both learners a reason to listen during rehearsal. |
+| <a id="item-14"></a>**14** | [Listen and Speak · completion check.pdf · p. 17](https://drive.google.com/file/d/1Ihswo26LxRmppJazU-VBQqraQJK9W6Wk/view#page=17) | PDF | 29 | The check asks whether both partners are prepared and have support for their answers. A teacher can use the result to plan source selection or a closer comparison of distribution routes. |
+| <a id="item-16"></a>**16** | [Bee challenge · team roles and digital follow-up.txt · lines 159–164](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-4/260324-grade-4-baris-kid-friendly-coding-puzzles-bookmarking-ai-plans.txt#L159-L164)<br>Access required<br>[Bee challenge · team roles and digital follow-up.txt · lines 81–86](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-4/260324-grade-4-baris-kid-friendly-coding-puzzles-bookmarking-ai-plans.txt#L81-L86)<br>Access required | Transcript (.txt) | 29 | The debrief describes how learners shared responsibility for arranging and checking directions. A later screen puzzle prompted the class to revisit the paper route, leaving open which strategies transferred. |
+| <a id="item-17"></a>**17** | [LEGO sail cars · build and race.txt · lines 9–175](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260409-grade-3-lamanaco-lego-sail-car-construction.txt#L9-L175)<br>Access required | Transcript (.txt) | 29 | The author led the build with a cooperating teacher and older peer helpers. A tray and visual guide gave teams a way to identify missing parts before someone stepped in to make a repair. |
+| <a id="item-18"></a>**18** | [Squishy Circuits · collaborative planning.md · lines 21–115](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/kindergarten/260305-kindergarten-justinger-circuits-summary.md#L21-L115)<br>Access required | Markdown document (.md) | 29 | A colleague outlined the investigation of conductors and insulators. The author contributed ideas for introducing the components and connecting the wires, starting with a working light. |
+| <a id="item-19"></a>**19** | [Squishy Circuits · materials investigation.txt · lines 43–91](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/kindergarten/260305-kindergarten-justinger-typing-circuits.txt#L43-L91)<br>Access required | Transcript (.txt) | 29 | The teaching team supported learners as they connected components and tested materials. A proposed next step is to check the connection first so a loose wire does not obscure the effect of changing materials. |
+| <a id="item-20"></a>**20** | [LEGO sail cars · reflection on redesign.md](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/discussions/session-04-discussion-post.md) | Markdown document (.md) | 27, 29 | Building and racing took the available time. The reflection asks what learners might have done with a first test if the team had reserved time to change the car and test it again. |
+| <a id="item-21"></a>**21** | [Communication That Changes What Happens Next.pdf · p. 6](https://github.com/pzg8794/EDE448-Module3-Journal/blob/4c5743d9ce9033cd5edad432ea35fa0f7b5db577/readers/EDE448-module-3-meaningful-communication-and-aac.pdf#page=6) | PDF | 28, 29 | The journal asks whether a learner’s message can change an adult’s decision. At camp, that could mean changing roles and still contributing an idea to the group. |
+| <a id="item-22"></a>**22** | [Morse code and bead patterns · lesson and debrief.txt · lines 1–113](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260416-grade-3-lamanaco-morse-code-pattern-recognition-planning.txt#L1-L113)<br>Access required | Transcript (.txt) | 27 | The demonstration left little time to build a repeating pattern. The debrief shifts attention to how long the teacher modeled and when learners could first try their own sequence. |
+| <a id="item-23"></a>**23** | [CS23-Repeating-Bead-Patterns-Transcript-Excerpts.pdf](../Artifacts/CS23-Repeating-Bead-Patterns-Transcript-Excerpts.pdf)<br>*Public transcript excerpts* | PDF | 27 | A learner recognized repetition in a modeled sequence. Asking which group repeats would help distinguish a repeating unit from a signal that stands for a letter. |
+| <a id="item-24"></a>**24** | [AI brainstorming · project choice and access.txt · lines 29–42](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L29-L42)<br>Access required<br>[AI brainstorming · project choice and access.txt · lines 135–138](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L135-L138)<br>Access required<br>[AI brainstorming · project choice and access.txt · lines 99–104](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L99-L104)<br>Access required<br>[AI brainstorming · project choice and access.txt · lines 51–54](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L51-L54)<br>Access required<br>[AI brainstorming · project choice and access.txt · lines 127–132](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L127-L132)<br>Access required<br>[AI brainstorming · project choice and access.txt · lines 153–160](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L153-L160)<br>Access required<br>[AI brainstorming · project choice and access.txt · lines 13–16](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260408-grade-3-lamanaco-brainstorming-with-ai.txt#L13-L16)<br>Access required | Transcript (.txt) | 26 | The lesson began with learners’ interests and a reminder to keep personal details private. The reflection examines how access problems and a reward for speed could narrow the time available to question a suggestion. |
+| <a id="item-25"></a>**25** | [Teaching AI as a Learning Partner.md](https://github.com/pzg8794/edu442-impacting-practice-ai-pd/blob/11b471c76358c73f4a8c7aff942a4d606cdcf39a/pd-module/classroom-implementation-materials.md)<br>Access required<br>[Teaching AI as a Learning Partner.md](https://github.com/pzg8794/edu442-impacting-practice-ai-pd/blob/11b471c76358c73f4a8c7aff942a4d606cdcf39a/pd-module/classroom-implementation-materials.md#connection-back-to-the-pd-routine)<br>Access required | Markdown document (.md) | 26 | The five steps ask learners to state a goal, check a suggestion, choose what to keep, make a change and explain their contribution. A follow-up question invites them to account for a rejected idea. |
+| <a id="item-27"></a>**27** | [Nike campaign · film and graph discussion.txt · lines 23–159](https://github.com/pzg8794/TeachingPlacement-Private-Records/blob/4f2c8c131fe575b9dcabf66b1104ec05fd2e0cef/transcripts/10-21%20Class%20Review_%20Nike%20Campaign%20Analysis,%20Market%20Strategy,%20and%20Word_Excel%20Skills-transcript.txt#L23-L159)<br>Access required<br>[Nike campaign · film and graph discussion.txt · lines 1203–1223](https://github.com/pzg8794/TeachingPlacement-Private-Records/blob/4f2c8c131fe575b9dcabf66b1104ec05fd2e0cef/transcripts/10-21%20Class%20Review_%20Nike%20Campaign%20Analysis,%20Market%20Strategy,%20and%20Word_Excel%20Skills-transcript.txt#L1203-L1223)<br>Access required | Transcript (.txt) | 25 | Groups studied images, narration and audience, then compared the details behind their interpretations. The later graph discussion raises a second issue about what a price change can establish about a campaign. |
+| <a id="item-28"></a>**28** | [Understanding Our Classmates — Everyone Has a Story.pdf · p. 4](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view#page=4)<br>[Understanding Our Classmates — Everyone Has a Story.pdf · p. 6](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view#page=6) | PDF | 26 | The planned EQUITAS lesson invites several readings of the same fictional situation. The exit task offers opportunities to draw, speak or write without having to disclose a personal experience. |
+| <a id="item-30"></a>**30** | [Sphero · light threshold and event.txt · lines 69–140](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260306-grade-3-lamanaco-sphero-class-review.txt#L69-L140)<br>Access required | Transcript (.txt) | 27 | The cooperating teacher demonstrated a threshold with a display and sound. The author asked why an event was needed and connected the class discussion of sensing to the instructions that run. |
+| <a id="item-31"></a>**31** | [Sphero · debugging and collision events.txt · lines 37–172](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-5/260313-grade-5-pickett-sphero-events-and-minecraft.txt#L37-L172)<br>Access required | Transcript (.txt) | 27, 28 | After co-teaching square-path debugging, the author introduced collision events. A colleague’s observation about a robot waiting for contact prompted a distinction between starting movement and triggering a response. |
+| <a id="item-32"></a>**32** | [JavaScript · functions and inputs.txt · lines 1–104](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-5/260508-grade-5-pickett-javascript-functions-parameters.txt#L1-L104)<br>Access required | Transcript (.txt) | 27 | The author led a comparison of scrolling and spoken messages. The proposed follow-up distinguishes a parameter in the definition from an argument supplied in a call. |
+| <a id="item-33"></a>**33** | [Invisible Invaders · youth-led showcase.md](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-30-day5-youth-led-showcase.md#2-preparing-to-lead) | Markdown document (.md) | 28 | Participants rehearsed sample collection, labeling and sieving before demonstrating methods for visitors. The showcase raises the question of who gets to explain a finding when a visitor asks about it. |
+| <a id="item-34"></a>**34** | [Invisible Invaders · proposed revisions.pdf · p. 2](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2) | PDF | 28 | The team proposed fewer required activities, protected investigation time and a clearer route between stations. A second way to explore the same question would let participants avoid handling fish. |
+| <a id="item-35"></a>**35** | [Invisible Invaders · facilitation guide.md](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/assignments/03-camp-unit-plan/invisible-invaders-camp-operations-guide.md#daily-youth-informed-facilitation-pattern) | Markdown document (.md) | 28 | The co-planned camp paired a visible agenda and starting example with thinking time, movement choices and several ways to respond. The routines give participants a route into the investigation after observing. |
+| <a id="item-36"></a>**36** | [Minecraft · reflection on the two gold plates.pdf · p. 3](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_3_reflection_presentation/ED452B_Part3_Reflection_Presentation.pdf#page=3) | PDF | 25 | The reflection identifies a condition learners had missed. Activating both plates at once became an explicit goal in the revised unit, leaving the coordination problem for learners to solve. |
+| <a id="item-41"></a>**41** | [Invisible Invaders · participant feedback.md](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-31-day6-youth-retrospective.md) | Markdown document (.md) | 28 | Participants requested more microscope time, less rushing and numbered stations. The team used these requests and comments on sensory demands to propose changes to the next investigation. |
+| <a id="item-45"></a>**45** | [EQUITAS classmates lesson · three-point rubric.pdf · p. 2](https://drive.google.com/file/d/1YdeD_F4gBeLnToUaSIqyZrE0JDNArMhA/view#page=2) | PDF | 26 | A selected answer can earn full credit while leaving the reasoning unclear. Asking which story detail changed an interpretation would make that reasoning easier to hear. |
+| <a id="item-55"></a>**55** | [Marketing · exit check.pdf · p. 14](https://drive.google.com/file/d/1Ihswo26LxRmppJazU-VBQqraQJK9W6Wk/view#page=14) | PDF | Related | The closing check gives the teacher a way to decide where the next lesson should begin. In the proposed revision, the teacher would shorten review to protect time for this check. |
+
+## Supplementary academic work
+
+These are additional works. The source and format are given in each link.
 
 <a id="reading-5"></a> **1, 2** · [Physical models in computer science · PDF p. 2](https://github.com/pzg8794/EDU437-Physical-Models-Reflection/blob/dc4d7aaadf82b67399fc7294ad430f941f2084f4/readers/EDU437-physical-models-in-computer-science-education.pdf#page=2)<br>
 The reflection asks when a physical model clarifies a relationship and when its analogy can mislead a learner.
@@ -217,10 +337,10 @@ The author examines how vocabulary, symbols and the choice of response medium sh
 <a id="reading-16"></a> **12, 13, 14, 55** · [Reasoning in a paired marketing task · PDF p. 3](https://github.com/pzg8794/EDE477-Math-Reflection-Journal/blob/de492e442167f3d2986236674920a0e1793e02ac/readers/EDE477-mathematics-experience-reflection.pdf#page=3)<br>
 The final paragraphs describe a related business comparison and propose extending it to a question about cost or percentage change.
 
-<a id="reading-17"></a> **16** · [From paper arrows to program blocks · lines 351–363](https://github.com/pzg8794/ede498c-integrating-cs-across-curriculum/blob/f8c05b8db96e976fd36fa4422eb882fccf1fae58/innovative-unit-minecraft/formal-module/minecraft_cs_module_warner.tex#L351-L363)<br>
+<a id="reading-17"></a> **16** · [From paper arrows to program blocks · lines 351–363 · LaTeX source (.tex)](https://github.com/pzg8794/ede498c-integrating-cs-across-curriculum/blob/f8c05b8db96e976fd36fa4422eb882fccf1fae58/innovative-unit-minecraft/formal-module/minecraft_cs_module_warner.tex#L351-L363)<br>
 In a separate Minecraft lesson design, learners draw a route with arrows, translate it to code and test the result.
 
-<a id="reading-18"></a> **17** · [LEGO sail-car reflection · lines 10–14](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/discussions/session-04-discussion-post.md?plain=1#L10-L14)<br>
+<a id="reading-18"></a> **17** · [LEGO sail-car reflection · lines 10–14 · Markdown document (.md)](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/discussions/session-04-discussion-post.md?plain=1#L10-L14)<br>
 The author revisits the actual build and race, asking what happened to learners’ opportunity to redesign the car.
 
 <a id="reading-19"></a> **18, 19** · [Circuits and shared problem solving · PDF p. 2](https://github.com/pzg8794/EDU498-joy_oriented_literacy_pursuit_journal/blob/5930a57f40e1edfc592b820f17092398b953394f/readers/EDU498-joy-oriented-literacy-pursuit.pdf#page=2)<br>
@@ -229,22 +349,22 @@ The classroom reflection describes how partners connected components and shared 
 <a id="reading-20"></a> **22, 23** · [When support takes over · PDF p. 3](https://github.com/pzg8794/ED452C-Learning_Assistant_Lesson-Final_Reflection/blob/e28a2f91e10aa84e865fe36284a6e492c3c38c4b/readers/ED452C-learning-assistant-lesson-final-reflection.pdf#page=3)<br>
 This reflection asks how a teacher can make the first step accessible while leaving learners time to decide what to try.
 
-<a id="reading-21"></a> **24** · [Choosing a project direction · lines 8–12](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/discussions/session-05-discussion-post.md?plain=1#L8-L12)<br>
+<a id="reading-21"></a> **24** · [Choosing a project direction · lines 8–12 · Markdown document (.md)](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/discussions/session-05-discussion-post.md?plain=1#L8-L12)<br>
 The author connects decisions about a project topic and changes after feedback with the development of self-direction.
 
-<a id="reading-22"></a> **25** · [Teaching AI as a learning partner · lines 25–29](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/portfolio/puzzle-plan-evidence-map.md?plain=1#L25-L29)<br>
+<a id="reading-22"></a> **25** · [Teaching AI as a learning partner · lines 25–29 · Markdown document (.md)](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/portfolio/puzzle-plan-evidence-map.md?plain=1#L25-L29)<br>
 The author’s course map names the five steps of the AI routine and connects them to privacy, access and student authorship.
 
-<a id="reading-23"></a> **27** · [Disability in media · group activity · lines 39–54](https://github.com/pzg8794/EDU442-Week12-GroupB-Activity/blob/48e3b5c8139a6f5b77573ca917c06e0c5f7c1452/WEEK12_ACTIVITY_PLAN.md?plain=1#L39-L54)<br>
+<a id="reading-23"></a> **27** · [Disability in media · group activity · lines 39–54 · Markdown document (.md)](https://github.com/pzg8794/EDU442-Week12-GroupB-Activity/blob/48e3b5c8139a6f5b77573ca917c06e0c5f7c1452/WEEK12_ACTIVITY_PLAN.md?plain=1#L39-L54)<br>
 The group’s warm-up asks how media portray disability, then gives partners time to compare interpretations.
 
-<a id="reading-24"></a> **28** · [Many Ways to Be a Good Classmate · lines 13–22](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/modules/Module1/assignments/teach-a-kit-for-kids-lesson/final.md?plain=1#L13-L22)<br>
+<a id="reading-24"></a> **28** · [Many Ways to Be a Good Classmate · lines 13–22 · Markdown document (.md)](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/modules/Module1/assignments/teach-a-kit-for-kids-lesson/final.md?plain=1#L13-L22)<br>
 A separate lesson simulation proposes four peer actions for approaching a classmate without presuming what support they want.
 
-<a id="reading-25"></a> **30, 31** · [Conditions, functions and events · lines 3646–3652](https://github.com/pzg8794/ede498c-integrating-cs-across-curriculum/blob/f8c05b8db96e976fd36fa4422eb882fccf1fae58/innovative-unit-minecraft/formal-module/minecraft_cs_module_warner.tex#L3646-L3652)<br>
+<a id="reading-25"></a> **30, 31** · [Conditions, functions and events · lines 3646–3652 · LaTeX source (.tex)](https://github.com/pzg8794/ede498c-integrating-cs-across-curriculum/blob/f8c05b8db96e976fd36fa4422eb882fccf1fae58/innovative-unit-minecraft/formal-module/minecraft_cs_module_warner.tex#L3646-L3652)<br>
 The computing glossary illustrates an event with a chat command and distinguishes a trigger from a decision inside a program.
 
-<a id="reading-26"></a> **32** · [Functions and parameters · lines 3003–3020](https://github.com/pzg8794/ede498c-integrating-cs-across-curriculum/blob/f8c05b8db96e976fd36fa4422eb882fccf1fae58/innovative-unit-minecraft/formal-module/minecraft_cs_module_warner.tex#L3003-L3020)<br>
+<a id="reading-26"></a> **32** · [Functions and parameters · lines 3003–3020 · LaTeX source (.tex)](https://github.com/pzg8794/ede498c-integrating-cs-across-curriculum/blob/f8c05b8db96e976fd36fa4422eb882fccf1fae58/innovative-unit-minecraft/formal-module/minecraft_cs_module_warner.tex#L3003-L3020)<br>
 A separate lesson design uses a repeating arch to introduce function calls, then proposes a height parameter.
 
 <a id="reading-28"></a> **41** · [Camp showcase and participant feedback · PDF p. 4](https://github.com/pzg8794/EDE448-Module2_Journal/blob/ecd8413c3fd9a8198aa549b4fd93bc48609c44a2/readers/EDE448-module-2-dignity-consent-and-neurodiversity.pdf#page=4)<br>

@@ -74,27 +74,33 @@ Use the course codes in the page footers to locate the corresponding course in t
 
 Trace the contributions of unit design, a story lesson, camp revisions and practicum preparation.
 
-**In the text**  [15 · Binary Literacy — From Bits to Cultural Communication](#item-15) · [3 · Understanding Our Classmates — Everyone Has a Story](#item-3) · [30 · Invisible Invaders · post-camp revisions](#item-30) · [39 · Digitally-rich teaching practicum · EDF490](#item-39)
-
-## Evidence by number
-
-Pages follow the printed numbering. “Related” marks an additional connection. For portfolio-only items, the linked reading is a separate source.
-
-| No. | Source | Page | What to look for |
+| Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| <a id="item-3"></a>**3** | [Understanding Our Classmates — Everyone Has a Story](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view) | 24 | The planned EQUITAS lesson invites children to offer two interpretations of a fictional scene. Drawing, writing and bilingual sentence frames give them ways to explain which detail matters. |
-| <a id="item-15"></a>**15** | [Binary Literacy — From Bits to Cultural Communication](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf) | 24 | Follow the four-day plan from physical cards to Python and a partner explanation. Compare the closing prompt with the correction in A.6, where different strategies yield the same five-bit pattern. |
-| <a id="item-30"></a>**30** | **Invisible Invaders · post-camp revisions**<br>[p. 2](https://github.com/pzg8794/EDU486/blob/828e303c893b1801d356894d5094f9486cf956fc/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2) | 24 | The author helped plan and teach this camp. Requests for more microscope time led the author to reconsider how quickly groups should rotate through activities. |
-| <a id="item-39"></a>**39** | **Digitally-rich teaching practicum · EDF490**<br>*Portfolio only*<br>[Course entry](Courses.md#ref-186) | 24 | This entry locates the practicum in the preparation sequence. The classroom examples in A.4 come from the separate computer science student teaching placement. |
+| 15 | [Binary Literacy — From Bits to Cultural Communication.pdf](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf) | PDF | Source file |
+| 15 | [Binary Literacy — From Bits to Cultural Communication.pdf · p. 6](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=6) | PDF | Source file |
+| 3 | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view) | PDF | Source file |
+| 30 | [Invisible Invaders · post-camp revisions.pdf · p. 2](https://github.com/pzg8794/EDU486/blob/828e303c893b1801d356894d5094f9486cf956fc/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2) | PDF | Source file |
+| 39 | [Digitally-rich teaching practicum · EDF490 — catalogue context.md](https://github.com/pzg8794/DataScience/blob/18739ef417cf0d3b0e84e1f63e9ee78a5b9d67c4/Evidence/UofR/EDF490/README.md) | Markdown document (.md) | Catalogue entry · Authorized access |
 
-## Further reading
+## Artifact index
 
-The numbers connect each public passage to an item above. These readings offer additional context and may come from a different lesson or edition.
+Select an artifact title to open the file. PDF transcript readers contain the stated excerpts. Access required identifies an original that retains its existing restrictions.
+
+| No. | Artifact — opens the file | Format | Portfolio page | What it supports |
+|:--|:--|:--|:--|:--|
+| <a id="item-3"></a>**3** | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view) | PDF | 24 | The planned EQUITAS lesson invites children to offer two interpretations of a fictional scene. Drawing, writing and bilingual sentence frames give them ways to explain which detail matters. |
+| <a id="item-15"></a>**15** | [Binary Literacy — From Bits to Cultural Communication.pdf](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf)<br>[Binary Literacy — From Bits to Cultural Communication.pdf · p. 6](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=6) | PDF | 24 | Follow the four-day plan from physical cards to Python and a partner explanation. Compare the closing prompt with the correction in A.6, where different strategies yield the same five-bit pattern. |
+| <a id="item-30"></a>**30** | [Invisible Invaders · post-camp revisions.pdf · p. 2](https://github.com/pzg8794/EDU486/blob/828e303c893b1801d356894d5094f9486cf956fc/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2) | PDF | 24 | The author helped plan and teach this camp. Requests for more microscope time led the author to reconsider how quickly groups should rotate through activities. |
+| <a id="item-39"></a>**39** | [Digitally-rich teaching practicum · EDF490 — catalogue context.md](https://github.com/pzg8794/DataScience/blob/18739ef417cf0d3b0e84e1f63e9ee78a5b9d67c4/Evidence/UofR/EDF490/README.md)<br>Access required | Markdown document (.md) | 24 | This entry locates the practicum in the preparation sequence. The classroom examples in A.4 come from the separate computer science student teaching placement. |
+
+## Supplementary academic work
+
+These are additional works. The source and format are given in each link.
 
 <a id="reading-5"></a> **15** · [Physical models in computer science · PDF p. 2](https://github.com/pzg8794/EDU437-Physical-Models-Reflection/blob/dc4d7aaadf82b67399fc7294ad430f941f2084f4/readers/EDU437-physical-models-in-computer-science-education.pdf#page=2)<br>
 The reflection asks when a physical model clarifies a relationship and when its analogy can mislead a learner.
 
-<a id="reading-24"></a> **3** · [Many Ways to Be a Good Classmate · lines 13–22](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/modules/Module1/assignments/teach-a-kit-for-kids-lesson/final.md?plain=1#L13-L22)<br>
+<a id="reading-24"></a> **3** · [Many Ways to Be a Good Classmate · lines 13–22 · Markdown document (.md)](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/modules/Module1/assignments/teach-a-kit-for-kids-lesson/final.md?plain=1#L13-L22)<br>
 A separate lesson simulation proposes four peer actions for approaching a classmate without presuming what support they want.
 
 <a id="reading-28"></a> **30** · [Camp showcase and participant feedback · PDF p. 4](https://github.com/pzg8794/EDE448-Module2_Journal/blob/ecd8413c3fd9a8198aa549b4fd93bc48609c44a2/readers/EDE448-module-2-dignity-consent-and-neurodiversity.pdf#page=4)<br>

@@ -2,7 +2,7 @@
 
 # References
 
-Publisher links identify the work. Access to a full article can depend on a library subscription. The [exhibits](Exhibits.md) connect classroom materials with the decisions discussed in the portfolio.
+The linked titles open the cited academic works or their publisher records. Access to a full article can depend on a library subscription. The [exhibits](Exhibits.md) connect classroom materials with the decisions discussed in the portfolio.
 
 ## Page 31
 

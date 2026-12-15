@@ -37,10 +37,20 @@ Trace a choice of tools through access, representation, assessment and the limit
 | Minecraft | [How does the first run inform assessment?](CS/P5.md) | [Which supports preserve the learner’s reasoning?](OT3/2.2.md) |
 | AI-supported projects | [Who decides what to keep?](CS/P10.md) | [How can a learner question a suggestion?](OT3/2.4.md) |
 
-## Using the evidence
+## Open an artifact
 
-Each index follows its manuscript and includes a lookup by evidence number. A number beside a term in the portfolio matches the same number within that portfolio’s guide. Page numbers follow the printed folios. Where a marker moves, **Docs** refers to the editable edition and **PDF** to the typeset edition.
+Each subsection in the portfolio guides lists its actual source files. The filename and format appear on the link. Select a PDF to open the document, or select a source file when you want the original editable text.
 
-**In the text** identifies the items cited in a passage. **Read alongside** suggests a connection. **Further reading** distinguishes additional public passages from the original classroom record. A lesson plan describes a design. An observation records a moment in practice. A proposal for revision describes a next step.
+| Placement / course | Artifact — opens the file | Format |
+|:--|:--|:--|
+| First placement · Sphero | [Block Coding with Sphero](Artifacts/First_Placement/block-coding-with-sphero.pdf) | PDF · original packet |
+| First placement · Sphero | [Square movement and loops](Artifacts/CS37-Sphero-Square-and-Loops-Reader.pdf) | PDF · transcript excerpts |
+| First placement · Sphero | [Square paths and maze navigation](Artifacts/CS38-Sphero-Square-and-Maze-Reader.pdf) | PDF · transcript excerpts |
+| First placement · Sphero | [Maze navigation planning](Artifacts/First_Placement/sphero-maze-navigation.pdf) | PDF · original packet |
+| First placement · Sphero | [Illuminating events](Artifacts/First_Placement/sphero-illuminating-events.pdf) | PDF · original packet |
+| First placement · Bees | [Block Coding with Bees](Artifacts/First_Placement/block-coding-with-bees.pdf) | PDF · original packet |
+| First placement · Circuits | [Intro Typing and Simple Circuits](Artifacts/First_Placement/intro-typing-and-simple-circuits.pdf) | PDF · original packet |
+| First placement · Patterns | [Repeating bead patterns](Artifacts/CS23-Repeating-Bead-Patterns-Transcript-Excerpts.pdf) | PDF · transcript excerpts |
+| ED452C | [OSERS transition discussion](Artifacts/CS43-OSERS-Transition-Discussion-Post.pdf) | PDF · complete discussion post |
 
-The public guide links to reader editions, selected excerpts, teaching materials and scholarly records. Restricted classroom records and private program exhibits stay with the authorized portfolio. Those items have descriptions here so readers can follow the reasoning without access to the original.
+The excerpt editions state their scope on the first page. The original packets retain their archived content. Source records with access restrictions remain labeled. Supplementary works have their own direct file links.
