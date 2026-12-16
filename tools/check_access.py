@@ -137,17 +137,6 @@ def check_pdf(path):
                 (b'wenner', b'campbell', b'teacher leadership', b'references')))
 
 
-def force_pdf_download(route):
-    # Keep the real PDF response, changing only how Chrome opens it.
-    if not route.request.is_navigation_request():
-        return route.continue_()
-    response = route.fetch(max_redirects=0, timeout=30000)
-    headers = response.headers.copy()
-    if 'application/pdf' in headers.get('content-type', ''):
-        headers['content-disposition'] = 'attachment; filename="reader.pdf"'
-    route.fulfill(response=response, headers=headers)
-
-
 def visit(page, url):
     from playwright.sync_api import Error
     target = url
@@ -206,32 +195,34 @@ def browser_checks():
     from playwright.sync_api import sync_playwright, Error
     results = {}
     with sync_playwright() as pw:
-        browser = pw.chromium.launch(channel='chrome', headless=False)
-        try:
-            for url, name in BROWSER.items():
-                for attempt in range(2):
-                    context = browser.new_context(accept_downloads=True)
-                    if url in (BOISE, WENNER):
-                        context.route('**/*', force_pdf_download)
+        for url, name in BROWSER.items():
+            attempts = []
+            for attempt in range(2):
+                with tempfile.TemporaryDirectory(prefix='reader-') as profile:
+                    default = Path(profile, 'Default')
+                    default.mkdir()
+                    (default / 'Preferences').write_text(json.dumps({
+                        'plugins': {'always_open_pdf_externally': True}
+                    }))
+                    context = pw.chromium.launch_persistent_context(
+                        profile, channel='chrome', headless=False, accept_downloads=True)
                     try:
                         page = context.new_page()
                         page.set_default_timeout(35000)
-                        results[url] = visit(page, url)
+                        attempts.append(visit(page, url))
                     except (Error, subprocess.TimeoutExpired, OSError) as exc:
-                        results[url] = 'unknown: ' + type(exc).__name__
+                        attempts.append('unknown: ' + type(exc).__name__)
                     finally:
                         context.close()
-                    if results[url] == 'verified':
-                        break
-                    if attempt:
-                        if results[url].startswith('failed:') and not previous.startswith('failed:'):
-                            results[url] = 'unknown: inconsistent responses'
-                        break
-                    previous = results[url]
+                if attempts[-1] == 'verified':
+                    break
+                if attempt == 0:
                     time.sleep(2)
-                print(name, results[url], flush=True)
-        finally:
-            browser.close()
+            result = attempts[-1]
+            if result.startswith('failed:') and not attempts[0].startswith('failed:'):
+                result = 'unknown: inconsistent responses'
+            results[url] = result
+            print(name, result, flush=True)
     return results
 
 
