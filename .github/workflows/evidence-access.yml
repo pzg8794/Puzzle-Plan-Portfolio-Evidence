@@ -1,0 +1,26 @@
+name: Signed-out evidence check
+on:
+  schedule:
+    - cron: '37 10 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: signed-out-evidence
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install PDF inspection tools
+        run: command -v pdfinfo || (sudo apt-get update && sudo apt-get install -y poppler-utils)
+      - name: Check section and fallback coverage
+        id: structure
+        run: python3 -B tools/check_site.py
+      - name: Test public destinations without credentials
+        if: "!cancelled() && steps.structure.outcome != 'skipped'"
+        run: python3 -B tools/check_access.py

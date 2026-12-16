@@ -55,6 +55,14 @@ A link may lead to a full article, a public excerpt, or a source passage. For PD
 
 [CS P2](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#P2/source-244) and [References](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#References/source-244) link to the Trinity College Dublin repository record for Susan Flynn’s article. The repository timed out during testing, so the manuscript download remains unverified. Both entries also offer the publisher’s public abstract as a fallback. Full article access at the publisher requires authorization. Restricted exhibits and entries without public files are listed separately in the [access notes](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/#library?view=scope).
 
+## Automated access checks
+
+[Signed-out evidence check](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/actions/workflows/evidence-access.yml) runs daily at 10:37 UTC and on demand via **Run workflow**. Review the job summary and annotations. No credentials are supplied to the reader requests. The workflow cannot update content or permissions.
+
+The check compares the live CS and OT3 indexes with Git, deduplicates destinations, and checks fragments separately. It includes newly listed links automatically and flags a drop below 288. Source numbers are zero-based indexes in each evidence.json, distinct from exhibit numbers. PDF pages and source lines are checked against the files. The checker also recognizes the water activity’s interactive routes.
+
+Missing or mislabeled Flynn and Wenner alternatives, invalid locators and failed destinations without a working alternative fail the job. Anti-bot challenges and throttling trigger warnings requiring signed-out browser review. A green run with warnings is not proof that every file opened. Check the publisher’s abstract and Boise State download manually when flagged. Flynn’s fallback covers only the abstract. Update PAIRS and its label and placement tests in tools/check_access.py when adding alternatives. The dated check above is a historical snapshot.
+
 ## Maintaining the reader
 
 GitHub Pages serves the `docs` directory of the default branch. No external build service, database or tracking script is required. The section pages in [CS](CS/README.md) and [OT3](OT3/README.md) own the public artifact links. The two `evidence.json` files carry their order, cross-references, summaries and access notes into the sites. Each site includes an HTML fallback for readers without JavaScript. Keep the existing identifiers stable for links from printed work.
