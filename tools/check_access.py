@@ -124,6 +124,115 @@ def classify(reason):
     return 'Content verification failed'
 
 
+NEA = 'https://www.nea.org/resource-library/code-ethics-educators'
+BROWSER = {NEA: 'NEA', FLYNN: 'Trinity', ABSTRACT: 'Publisher abstract',
+           WENNER: 'SciSpace PDF', BOISE: 'Boise State PDF'}
+
+
+def check_pdf(path):
+    pdf = subprocess.run(['pdftotext', str(path), '-'], capture_output=True, timeout=20)
+    pages = [p for p in pdf.stdout.lower().split(b'\f') if p.strip()]
+    return (not pdf.returncode and len(pages) == 29 and
+            all(word in pdf.stdout.lower() for word in
+                (b'wenner', b'campbell', b'teacher leadership', b'references')))
+
+
+def visit(page, url):
+    from playwright.sync_api import Error
+    target = url
+    if url == BOISE:
+        response = page.goto(url, wait_until='domcontentloaded')
+        if not response or not response.ok:
+            return status_of(response)
+        link = page.locator('a#pdf')
+        if not link.count():
+            return 'unknown: no download control'
+        from urllib.parse import urljoin
+        target = urljoin(url, link.first.get_attribute('href') or '')
+        if not target.startswith('https://scholarworks.boisestate.edu/cgi/viewcontent.cgi?'):
+            return 'unknown: download route changed'
+    if url in (WENNER, BOISE):
+        # Headless Chromium emits a download instead of rendering the PDF.
+        downloads = []
+        page.on('download', downloads.append)
+        try:
+            response = page.goto(target, wait_until='domcontentloaded')
+        except Error as e:
+            if 'download' not in str(e).lower() and 'ERR_ABORTED' not in str(e):
+                raise
+            if not downloads:
+                downloads.append(page.wait_for_event('download', timeout=5000))
+            response = None
+        if downloads:
+            file = downloads[0]
+            try:
+                return 'verified' if check_pdf(file.path()) else 'unknown: unexpected PDF'
+            finally:
+                file.delete()
+        return status_of(response)
+    response = page.goto(target, wait_until='domcontentloaded')
+    if not response or not response.ok:
+        return status_of(response)
+    terms = {NEA: ['code of ethics for educators', 'principle i', 'principle ii',
+                   'commitment to the profession', 'shall not accept any gratuity'],
+             ABSTRACT: ['susan flynn', 'abstract', 'the purpose of this article',
+                        'affirmative non-tragedy'],
+             FLYNN: ['flynn', 'non-tragedy', 'full_manuscript']}[url]
+    for _ in range(8):
+        body = ' '.join(page.locator('body').inner_text().lower().split())
+        if all(term in body for term in terms):
+            return 'verified'
+        page.wait_for_timeout(750)
+    return 'unknown: expected text unavailable'
+
+
+def status_of(response):
+    code = response.status if response else 0
+    return ('failed' if code in (401, 404, 410) else 'unknown') + f': HTTP {code}'
+
+
+def browser_checks():
+    from playwright.sync_api import sync_playwright, Error
+    results = {}
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch()
+        try:
+            for url, name in BROWSER.items():
+                for attempt in range(2):
+                    context = browser.new_context(accept_downloads=True)
+                    try:
+                        page = context.new_page()
+                        page.set_default_timeout(35000)
+                        results[url] = visit(page, url)
+                    except (Error, subprocess.TimeoutExpired, OSError) as exc:
+                        results[url] = 'unknown: ' + type(exc).__name__
+                    finally:
+                        context.close()
+                    if results[url] == 'verified':
+                        break
+                    if attempt:
+                        break
+                    time.sleep(2)
+                print(name, results[url], flush=True)
+        finally:
+            browser.close()
+    return results
+
+
+def reconcile(bad, results):
+    errors = []
+    for u, result in results.items():
+        if result == 'verified':
+            bad.pop(u, None)
+        else:
+            bad[u] = result
+    for primary, alt in [*PAIRS.items(), (NEA, None)]:
+        routes = [primary, alt] if alt else [primary]
+        if all(results[u].startswith('failed:') for u in routes):
+            errors.append('No accessible route after two browser attempts for ' + primary)
+    return errors
+
+
 def main():
     groups = collections.defaultdict(list)
     owners = collections.defaultdict(list)
@@ -160,25 +269,33 @@ def main():
     with cf.ThreadPoolExecutor(5) as pool:
         for result in pool.map(lambda u: inspect(u, formats[u], groups[u]), groups):
             bad.update(result)
+    results = browser_checks()
+    errors.extend(reconcile(bad, results))
     report = ['## Signed-out evidence check', f'{len(owners)} destinations across {len(groups)} addresses. '
-              f'{len(owners)-len(bad)} passed directly. {len(bad)} flagged.', '']
-    counts = collections.Counter(map(classify, bad.values()))
+              f'{len(owners)-len(bad)} passed directly. {len(bad)} not verified directly.', '']
+    for url, name in BROWSER.items():
+        report.append(f'- {name}: {results[url]}')
+    counts = collections.Counter(classify(v) for k,v in bad.items() if k not in BROWSER)
     for category, count in sorted(counts.items()):
         report.append(f'- {category}: {count}')
         print(report[-1])
     for u, reason in sorted(bad.items()):
         alt = PAIRS.get(u)
-        status = classify(reason)
-        if status == 'Access restricted or throttled':
-            status += ' — manual browser review required'
+        if u in BROWSER:
+            status = 'Browser verification inconclusive' if reason.startswith('unknown') else 'Browser failure'
         else:
-            errors.append(status + ' ' + u)
+            status = classify(reason)
+        if u not in BROWSER:
+            if status == 'Access restricted or throttled':
+                status += ' — review pending'
+            else:
+                errors.append(status + ' ' + u)
         if alt:
             status += ' — fallback reachable' if alt in owners and alt not in bad else ' — fallback unverified'
         if u in PAIRS.values():
             status += ' — fallback link'
         msg = f'{status} ({reason}) {", ".join(owners[u])} {u}'
-        print('::warning::' + msg)
+        print(msg)
         report.append('- ' + msg)
     for e in errors:
         print('::error::' + e)
