@@ -18,6 +18,12 @@
 .analysis .lead{margin:8px 0 24px}.analysis h3{font-size:clamp(1.55rem,3vw,2.05rem)}.analysis h4{font:600 1.26rem/1.25 var(--serif);margin:7px 0}.analysis .compare-ny{display:grid;grid-template-columns:1.13fr 1fr;gap:26px;align-items:start}.county-panel{padding:21px;background:#f1f6f4;border:1px solid var(--line);border-radius:10px}.county-row{margin:20px 0}.county-row>div:first-child{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}.county-row b{font:600 1.8rem var(--serif)}.ruler{width:100%;height:13px;background:#d3e0df;border-radius:3px;overflow:hidden;margin:7px 0}.ruler span{display:block;height:100%}.county-row p,.analysis .muted{font-size:.92rem}.analysis .rule{margin:24px 0 15px}.analysis-field{background:#f8faf9;border:1px solid var(--line);padding:18px;border-radius:10px}.analysis-field label,.field-results{display:flex;align-items:center;gap:10px 20px;flex-wrap:wrap}.analysis-field select{max-width:100%;min-width:0}.field-results{margin-top:16px}.field-results b{color:var(--teal)}.analysis-field table{max-width:760px;margin:0 auto}.analysis-field caption{text-align:left;font-weight:600;color:var(--muted);padding-bottom:7px}.finding-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px;margin:20px 0}.finding-grid article{border-top:2px solid var(--line);padding:14px 0;display:flex;flex-direction:column;align-items:start}.finding-grid p{margin:3px 0 12px}.finding-grid a{margin-top:auto;font-weight:600}.verdict{font-size:.77rem;letter-spacing:.06em;text-transform:uppercase;color:var(--teal);font-weight:700}.analysis .choice button{font-size:.88rem}
 @media(max-width:900px){.analysis .compare-ny,.finding-grid{grid-template-columns:1fr}.analysis-field,.county-panel{padding:14px}.analysis .muted{overflow-wrap:anywhere}}
 @media(max-width:450px){.map [data-area="2"]{top:29%!important;left:32%!important}.map [data-area="3"]{top:48%!important;left:52%!important}.map [data-area="0"]{left:56%!important}.map [data-area="1"]{left:85%!important}.map button{padding:3px 4px}.tabs button,.tabs button[aria-pressed=true]{font-size:.83rem}}
+.portfolio-links{display:grid;grid-template-columns:auto 1fr 1fr;gap:5px 24px;align-items:baseline;padding:12px 16px;background:var(--mint);border-radius:10px;margin:10px 0 16px;font-size:.93rem}
+.portfolio-links strong{grid-column:1/-1;color:var(--teal)}
+.portfolio-links span{font-weight:600}
+.portfolio-links a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media(max-width:850px){.portfolio-links{grid-template-columns:1fr;gap:4px}.portfolio-links span{margin-top:5px}.portfolio-links a{padding:3px 0}}
+@media print{.portfolio-links{display:none}}
 </style></head>
 <body>
 <a class="skip" href="#lab">Skip to data</a>
@@ -49,6 +55,15 @@
 <noscript>Enable JavaScript to explore the records and change the comparisons. The teaching guide and references below remain available.</noscript>
 <section id="lab" aria-label="Water data explorer">
 <div class="bar"><div class="over">01 &nbsp; / &nbsp; Explore the evidence</div><button id="reset">Reset view ↺</button></div>
+<div class="portfolio-links" role="navigation" aria-label="Related portfolio evidence">
+<strong>Portfolio evidence</strong>
+<span>CS &amp; Inclusion</span>
+<a href="../../cs/#P4">P4 · Content knowledge and application</a>
+<a href="../../cs/#P5">P5 · Assessment of learning</a>
+<span>Digitally-Rich Teaching</span>
+<a href="../../ot3/#2.3">§2.3 · Accessible representation</a>
+<a href="../../ot3/#2.5">§2.5 · Professional judgment</a>
+</div>
 <div id="tabs" class="tabs" role="group" aria-label="Choose a view"></div>
 <div class="tools"><label id="metricLabel">Measure<select id="metric"></select></label><div class="toggle" id="tap" role="group" aria-label="School sample label"><button data-tap="2">● Cold</button><button data-tap="3">■ Hot</button></div><span id="unit"></span></div>
 <div id="visual"></div>
