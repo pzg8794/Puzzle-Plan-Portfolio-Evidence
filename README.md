@@ -5,6 +5,8 @@ Computer science, inclusion and digitally-rich teaching
 
 [Interactive portfolios](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/) · [Computer Science and Inclusion](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/) · [Digitally-Rich Teaching](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/) · [Search both collections](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/#library)
 
+The December 16, 2026 signed-out check covered 288 destinations across 183 source addresses. Readers could open 287 directly. For Susan Flynn’s article, the [publisher’s abstract](https://www.tandfonline.com/doi/full/10.1080/09687599.2022.2070061) was accessible, while the Trinity manuscript download remained unverified. [Access details](SITE.md#signed-out-access)
+
 Original instructional designs, assessment tools, academic writing, timestamped classroom transcripts and anonymized media supporting the two portfolios. Artifact filenames below open the files directly.
 
 [Read the Puzzle Plan strategy](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/main/README.md)  ·  [Six educational branches](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/strategy/portfolio-strategy.md?plain=1#L14-L31)

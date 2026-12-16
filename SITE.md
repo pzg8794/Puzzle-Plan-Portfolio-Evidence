@@ -41,15 +41,19 @@ A number such as [CS #37](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Eviden
 | Reference entries indexed | 52 | 7 |
 | Course entries indexed | 13 | 16 |
 
-All 37 files in the public artifact collection appear in the two dashboards. The shared search lists 286 destinations across 181 source addresses. Separate passages, mirrors and public excerpts do not represent additional works.
+All 37 files in the public artifact collection appear in the two dashboards. The shared search lists 288 destinations across 183 source addresses. Separate passages, mirrors and public excerpts do not represent additional works.
 
 The public collection identifies the scope of each edition. CS #39 covers school materials without verified public originals. CS #46–48 belong to authorized program review. CS #51–52 are navigation aids. OT3 #28 is a restricted presentation. The report in #21 is a separate work. OT3 #39 identifies practicum context. The CS reference list also identifies four entries without public copies and a classroom exchange for which only a related reflection is available.
 
 ## Signed-out access
 
-The December 16, 2026 check covered 286 destinations across 181 addresses. A link may lead to a full article, a public excerpt, or a source passage. For PDFs, use the page number shown if the viewer opens on the first page. For the EDU442 HTML activity, the GitHub link opens the source lines for the discussion steps.
+The December 16, 2026 signed-out check covered 288 destinations across 183 source addresses. Readers could open 287 directly. For Susan Flynn’s article, the [publisher’s abstract](https://www.tandfonline.com/doi/full/10.1080/09687599.2022.2070061) was accessible, while the Trinity manuscript download remained unverified.
 
-CS P2 and References link to the Trinity College Dublin repository record for Susan Flynn’s article. The repository timed out during testing, so the manuscript download remains unverified. Both entries also offer the publisher’s public abstract as a fallback. Full article access at the publisher requires authorization. Restricted exhibits and entries without public files are listed separately in the [access notes](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/#library?view=scope).
+CS lists 245 destinations and OT3 lists 115. The two collections share 72, counted once in the total. Distinct page, line and section links can share one source address. Browser checks confirmed both 29-page Wenner and Campbell PDFs even though automated requests were blocked.
+
+A link may lead to a full article, a public excerpt, or a source passage. For PDFs, use the page number shown if the viewer opens on the first page. For the EDU442 HTML activity, the GitHub link opens the source lines for the discussion steps.
+
+[CS P2](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#P2/source-244) and [References](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#References/source-244) link to the Trinity College Dublin repository record for Susan Flynn’s article. The repository timed out during testing, so the manuscript download remains unverified. Both entries also offer the publisher’s public abstract as a fallback. Full article access at the publisher requires authorization. Restricted exhibits and entries without public files are listed separately in the [access notes](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/#library?view=scope).
 
 ## Maintaining the reader
 
