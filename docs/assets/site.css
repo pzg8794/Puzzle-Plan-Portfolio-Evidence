@@ -35,3 +35,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;background:#f0f2ec}footer
 
 
 @media(max-width:360px){.brand{font-size:1.07rem}.mast .top-search{font-size:.75rem}.mast img{width:29px}.mast{gap:8px}.hero h1{font-size:2.3rem}}
+
+@media(min-width:1200px){.hero h1{font-size:min(5.2vw,4.22rem)}}
+
+.alert{max-width:76ch;margin-bottom:24px}

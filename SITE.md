@@ -21,7 +21,9 @@ A number such as [CS #37](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Eviden
 | Reference entries indexed | 52 | 7 |
 | Course entries indexed | 13 | 16 |
 
-The public collection identifies the scope of each edition. CS #39 covers school materials without verified public originals. CS #46–48 belong to authorized program review. CS #51–52 are navigation aids. OT3 #28 is a restricted presentation. The report in #21 is a separate work. OT3 #39 identifies practicum context. The CS reference list also identifies seven entries without public copies and a classroom exchange for which only a related reflection is available.
+All 37 files in the public artifact collection appear in the two dashboards. The shared search lists 279 destinations across 180 source addresses. Separate passages, mirrors and public excerpts do not represent additional works.
+
+The public collection identifies the scope of each edition. CS #39 covers school materials without verified public originals. CS #46–48 belong to authorized program review. CS #51–52 are navigation aids. OT3 #28 is a restricted presentation. The report in #21 is a separate work. OT3 #39 identifies practicum context. The CS reference list also identifies four entries without public copies and a classroom exchange for which only a related reflection is available.
 
 ## Maintaining the reader
 

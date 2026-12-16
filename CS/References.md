@@ -48,7 +48,7 @@ Computer Science Teachers Association. (2026). [2026 CSTA PK–12 computer scien
 
 <a id="ref-260"></a>
 
-*Linguistic justice seminar* · Seminar discussion memo. No public copy linked.
+[Linguistic justice and classroom participation · seminar memo · MD](https://drive.google.com/file/d/1fokm8S1av-0Q3c0IfiscIqWKIAGmP6jk/view) · EDU442 · March 9, 2026. The memo draws on three anonymized seminar contributions about speech, language and participation.
 
 <a id="ref-261"></a>
 
@@ -118,11 +118,11 @@ Miao, F., & Holmes, W. (2023). [Guidance for generative AI in education and rese
 
 <a id="ref-277"></a>
 
-*Minecraft Education: Coding FUNdamentals* · Basic moves teaching packet. Classroom materials omitted.
+[Basic Moves · Grade 4 lesson plan · PDF](https://drive.google.com/file/d/1TIghhrXs6vJGDOHNOqCnhjbZnaUTzYTM/view#page=13) · EDF436 · The 29-page teaching packet contains lesson plans for grades 2–5. The Grade 4 plan begins on page 13.
 
 <a id="ref-278"></a>
 
-*Minecraft Education: Coding FUNdamentals* · Student worksheet for the first lesson. Classroom materials omitted.
+[Basic Moves · student planning sheet and exit tickets · MD](https://drive.google.com/file/d/1hDFvyUIJrc01d_kaDhowj4ZLZWH6i8nb/view) · EDF436 · March 17, 2026. Blank materials include the route planner, exit tickets and debugging questions.
 
 <a id="ref-279"></a>
 

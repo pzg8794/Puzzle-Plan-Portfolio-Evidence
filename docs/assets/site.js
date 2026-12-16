@@ -110,7 +110,7 @@ function bySection(d,s){
  let markup='';
  const items=s.id==='Courses'?d.courses:s.id==='References'?d.refs:[];
  for(const r of items){
-  markup+='<article class="ref" id="ref-'+r.id+'"><div>'+title(pgs(r.folio))+'<p>'+esc(r.title)+'</p>'+(r.match?'<small>'+esc(r.match)+'</small>':'')+'</div>'+(r.links.length?files(d,r.links):'<span class="flag">Public edition unverified</span>')+'</article>';
+  markup+='<article class="ref" id="ref-'+r.id+'"><div>'+title(pgs(r.folio))+'<p>'+esc(r.title)+'</p>'+(r.match?'<small>'+esc(r.match)+'</small>':'')+'</div>'+(r.links.length?files(d,r.links):'<span class="flag">Private · no public copy</span>')+'</article>';
   r.links.forEach(i=>seen.add(i));
  }
  const parts=s.parts.filter(p=>p.prompt||p.numbers.length||p.links.length);
@@ -154,7 +154,7 @@ function library(){
   if(mode!=='numbers')params.set('view',mode);
   history.replaceState(null,'','#library'+(params.size?'?'+params:''));
   for(const b of main.querySelectorAll('[data-mode]'))b.setAttribute('aria-pressed',mode===b.dataset.mode);
-  let rows=[],num=/^#?\d+$/.test(q)?Number(q.replace('#','')):null;
+  const distinct=new Set();let rows=[],num=/^#?\d+$/.test(q)?Number(q.replace('#','')):null;
   const match=s=>!q||q.split(/\s+/).every(w=>s.toLowerCase().includes(w));
   for(const d of docs){
    if(sec&&sec.split('/')[0]!==d.portfolio)continue;
@@ -163,7 +163,7 @@ function library(){
    if(mode==='numbers'||mode==='scope'){
     for(const r of d.records){
      if((s&&!r.sections.includes(s))||(pg&&!r.pages.includes(pg))||(format&&!r.links.some(i=>d.sources[i].format===format))||(mode==='scope'&&!r.status))continue;
-     if(num?num!==r.id:!match(entryText(r)+' '+r.links.map(i=>d.sources[i].title+' '+d.sources[i].format).join(' ')))continue;
+     if(num!==null?num!==r.id:!match(entryText(r)+' '+r.links.map(i=>d.sources[i].title+' '+d.sources[i].format).join(' ')))continue;
      rows.push(record(d,format?{...r,links:r.links.filter(i=>d.sources[i].format===format)}:r));
     }
    }else{
@@ -174,13 +174,13 @@ function library(){
      if(s&&!sections.some(a=>a.id===s))continue;
      if(pg&&!records.some(r=>r.pages.includes(pg))&&!sections.some(a=>{const [l,h]=a.folio.split('–');return pg===l||(+pg>=+l&&+pg<=+h)}))continue;
      const text=[f.title,f.format,locator(f.url),...sections.map(a=>a.id),...records.map(entryText)].join(' ');
-     if(num?!records.some(r=>r.id===num):!match(text))continue;
-     rows.push('<article class="hit">'+file(d,i)+'<div>'+title(label(d))+'<div class="pills">'+records.map(r=>pill(d,'item-'+r.id).replace('>item-','>#')).join('')+sections.map(a=>pill(d,a.id)).join('')+'</div></div></article>');
+     if(num!==null?!records.some(r=>r.id===num):!match(text))continue;
+     distinct.add(f.url);rows.push('<article class="hit">'+file(d,i)+'<div>'+title(label(d))+'<div class="pills">'+records.map(r=>pill(d,'item-'+r.id).replace('>item-','>#')).join('')+sections.map(a=>pill(d,a.id)).join('')+'</div></div></article>');
     }
    }
   }
-  document.querySelector('#count').textContent=rows.length+' '+(mode==='all'||mode==='media'?'file or passage links · page filter includes the full section':'evidence entries · page filter follows printed footers');
-  document.querySelector('#results').innerHTML=rows.join('')||'<div class="empty"><h3>No matches in this view</h3><p>Try a different search or open All files &amp; passages for supplementary work.</p></div>';
+  document.querySelector('#count').textContent=rows.length+' '+(mode==='all'||mode==='media'?'portfolio links · '+distinct.size+' distinct destinations · page filter includes the full section':'evidence entries · page filter follows printed footers');
+  document.querySelector('#results').innerHTML=(mode==='scope'?'<p class="alert">The numbered list covers restricted material, missing originals and navigation. For private works, related readings and excerpts in the bibliography, consult '+docs.map(d=>'<a href="'+goto(d,'References')+'">'+esc(label(d))+' references</a>').join(' and ')+'.</p>':'')+(rows.join('')||'<div class="empty"><h3>No matches in this view</h3><p>Try a different search or open All files &amp; passages for supplementary work.</p></div>');
  }
  form.oninput=e=>{if(e.target.name==='type'&&e.target.value&&mode==='numbers')mode='all';run()};form.onsubmit=e=>e.preventDefault();
  form.onreset=()=>{mode='numbers';setTimeout(run,0)};
