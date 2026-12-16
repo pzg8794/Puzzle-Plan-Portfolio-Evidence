@@ -47,7 +47,7 @@ The public collection identifies the scope of each edition. CS #39 covers school
 
 ## Signed-out access
 
-The December 16, 2026 check covered 286 destinations across 181 addresses. A link may lead to an abstract, a public excerpt, or a source passage. For PDFs, use the page number shown if the viewer opens on the first page. For the EDU442 HTML activity, the GitHub link opens the source lines for the discussion steps.
+The December 16, 2026 check covered 286 destinations across 181 addresses. A link may lead to a full article, a public excerpt, or a source passage. For PDFs, use the page number shown if the viewer opens on the first page. For the EDU442 HTML activity, the GitHub link opens the source lines for the discussion steps.
 
 CS P2 and References link to the Trinity College Dublin repository record for Susan Flynn’s article. The repository timed out during testing, so the manuscript download remains unverified. Restricted exhibits and entries without public files are listed separately in the [access notes](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/#library?view=scope).
 
@@ -72,3 +72,5 @@ Use the existing hyperlink package. A section fragment in a LaTeX URL needs an e
 \href{https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/}{The Puzzle Plan}
 ```
 
+
+CS References links to the existing ED452B journal PDF for Schelling and Rubenstein and the peer-reviewed author manuscript for Wenner and Campbell. If the manuscript viewer is blocked, use Download on the [Boise State record](https://scholarworks.boisestate.edu/cifs_facpubs/191/).
