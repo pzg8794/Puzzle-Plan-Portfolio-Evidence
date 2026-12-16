@@ -117,6 +117,7 @@ function stripReport(){
  const nPos=a=>a.filter(v=>typeof v==='number'?v>0:v==='10–25').length;
  return `${j===8?'':`<div class="field-results"><div><b>${nPos(school)} of 12</b> school entries above zero</div>
  <div><b>${nPos(home)} of 12</b> home entries above zero</div></div>`}
+ ${measurementFigure(j)}
  <div class="scroll" role="region" tabindex="0" aria-label="Recorded strip values"><table>
  <caption>${name} · ${j===8?'unitless':'recorded labels'}</caption>
  <thead><tr><th scope="col">Set</th>${colNames.map(c=>`<th scope="col">${c}</th>`).join('')}</tr></thead>
@@ -167,6 +168,170 @@ function analysis(){
  <div class="call"><h4>What should the class investigate next?</h4><p>Two strips on one sample could show whether readings agree. Establishing accuracy would require a trusted reference. Historical redlining, renovations and water access raise questions worth pursuing, but these sample records cannot test those explanations. Ask students which outlet they use, find the matching dated report, and explain what evidence would change their conclusion.</p></div>
  <div class="actions"><button data-csv>Download the 24 sample records ↓</button><a href="#notebook">Explain a finding in your own words</a></div></section>`;
 }
+
+'use strict';
+
+// Screen and download share panel geometry, scales, labels and source values.
+// Widths in the export correspond to a two-column journal width of 178 mm.
+function measurementFigure(j){return waterFigures.measurement(j)}
+function matrixFigure(){return waterFigures.matrix()}
+
+const waterFigures=(()=>{
+  const ink='#17364a',secondary='#415d6c',cold='#105a89',hot='#a5410d';
+  const font='Arial, Helvetica, sans-serif';
+  const label=(x,y,s,size=15,align='start',color=ink,weight=400)=>
+    `<text x="${x}" y="${y}" text-anchor="${align}" font-size="${size}" fill="${color}" font-weight="${weight}">${s}</text>`;
+  const rule=(x1,y1,x2,y2,color='#cddbdc',width=1)=>
+    `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${color}" stroke-width="${width}"/>`;
+  const symbol=(x,y,isHot,r=5)=>isHot?
+    `<rect x="${x-r}" y="${y-r}" width="${2*r}" height="${2*r}" fill="${hot}"/>`:
+    `<circle cx="${x}" cy="${y}" r="${r}" fill="white" stroke="${cold}" stroke-width="2.2"/>`;
+  const field=j=>[...metrics,...extraFields][j];
+  const source='EDE477 class investigation, October 2026';
+  const num=(v,j)=>j===8?v.toFixed(1):fmt(v);
+  const ends=v=>typeof v==='string'?v.split('–').map(Number):[v];
+
+  // Explicit ticks keep scales stable across both panels. Never clip a new value.
+  function scale(j,observations){
+    const vals=observations.flatMap(ends),max=Math.max(...vals);
+    if(max===0 && Math.min(...vals)===0)return null;
+    const ticks=[
+      [0,10,20,30,40,50,60], [0,25,50], [0,.25,.5], [0,2.5,5],
+      [0,5,10,15,20,25], [0,100,200,300,400,500], [0,40,80,120],
+      [0,40,80,120], [6,7,8,9]
+    ][j]||[0,max/2,max];
+    const min=ticks[0],top=ticks.at(-1);
+    if(Math.min(...vals)<min||max>top)throw Error('Check axis limits for '+field(j));
+    return {ticks,position:v=>(v-min)/(top-min)};
+  }
+
+  function paired(j,k,axis){
+    const title=k?'School':'Home',desc=[],x=v=>46+248*axis.position(v);
+    let g=label(8,21,title,18,'start',ink,700)+label(351,21,'12 samples',14,'end',secondary);
+    ids.forEach((id,i)=>{
+      const y=58+i*44;
+      if(i%2===0)g+=`<rect y="${y-22}" width="360" height="44" fill="#f1f5f5"/>`;
+      g+=label(16,y+5,id,16,'middle',ink,700);
+    });
+    for(const t of axis.ticks){
+      g+=rule(x(t),36,x(t),305)+label(x(t),323,fmt(t),15,'middle',secondary);
+    }
+    g+=rule(46,303,294,303,secondary);
+    ids.forEach((id,i)=>{
+      for(const h of [0,1]){
+        const y=48+i*44+20*h,v=value(i,2*k+h,j),[lo,hi]=ends(v);
+        const text=num(v,j),color=h?hot:cold;
+        desc.push(`${id} ${h?'hot':'cold'} ${text}`);
+        if(hi===undefined)g+=symbol(x(lo),y,h);
+        else g+=rule(x(lo),y,x(hi),y,color,2.5)+[lo,hi].map(n=>rule(x(n),y-6,x(n),y+6,color,2)).join('');
+        g+=label(x(hi??lo)+10,y+5,text,15,'start',color,600);
+      }
+    });
+    return {title,desc:desc.join(', '),g};
+  }
+
+  // Constant fields have no quantitative spread. Show each recorded zero once,
+  // without introducing a fictitious upper scale limit or regulatory threshold.
+  function zeros(k){
+    const title=k?'School':'Home';
+    let g=label(8,21,title,18,'start',ink,700)+label(351,21,'12 zero labels',14,'end',secondary);
+    g+=rule(8,35,351,35);
+    ids.forEach((id,i)=>{
+      const x=94+i*48;
+      g+=label(x,59,id,15,'middle',ink,700);
+      for(const h of [0,1])g+=symbol(x,87+h*37,h,6);
+    });
+    g+=label(8,92,'Cold',15,'start',cold,600)+label(8,129,'Hot',15,'start',hot,600);
+    return {title,desc:'All six sets recorded zero for both cold and hot samples.',g};
+  }
+
+  function schoolPanel(j){
+    const title=metrics[j],desc=[],axis=scale(j,[...values(2,j),...values(3,j)]);
+    const y=v=>149-104*axis.position(v);
+    let g=label(5,20,title,15,'start',ink,700);
+    for(const t of axis.ticks){
+      g+=rule(38,y(t),192,y(t),t===axis.ticks[0]?secondary:'#cddbdc');
+      g+=label(32,y(t)+5,fmt(t),13,'end',secondary);
+    }
+    ids.forEach((id,i)=>{
+      const x=50+i*26,lo=value(i,2,j),hi=value(i,3,j);
+      desc.push(`${id} cold ${num(lo,j)}, hot ${num(hi,j)}`);
+      g+=symbol(x-5.5,y(lo),false,3.9)+symbol(x+5.5,y(hi),true,4.2);
+      g+=label(x,173,id,14,'middle',ink,600);
+    });
+    return {title,desc:desc.join('. '),g};
+  }
+
+  function measurement(j,exporting=false){
+    const axis=scale(j,rows.flatMap(group=>group.map(r=>r[j])));
+    const title=field(j)+(j===0?' (°C)':j===8?' (unitless)':' · recorded strip labels');
+    const notes=!axis?['All 24 samples recorded zero. Each symbol represents one sample.',
+      'The strip detection limit is unverified. A zero label cannot establish absence.']:
+      j===0?['Each row compares cold and hot samples within one set. Times and outlets can differ.',
+        'Set E’s home cold reading of 0.56 °C is retained as recorded and flagged for review.']:
+      j===4?['The capped line shows the full recorded range of 10–25 for set D’s home cold sample.',
+        'Strip values are scale labels. No midpoint was substituted.']:
+      j===8?['Read both settings on the same pH axis, from 6 to 9. The pH scale is logarithmic.',
+        'Each symbol represents one sample. A matching pH does not imply identical composition.']:
+      ['Each row compares cold and hot samples within one set. Times and outlets can differ.',
+        'The numbers are strip labels. A zero label cannot establish absence.'];
+    return figure({title,notes,exporting,panels:[0,1].map(k=>axis?paired(j,k,axis):zeros(k)),
+      w:360,h:axis?334:147,cols:2,key:String(j),name:field(j).toLowerCase().replace(/[^a-z]+/g,'-').replace(/-$/,'')});
+  }
+  function matrix(exporting=false){
+    return figure({title:'School samples by set and strip measure',exporting,
+      notes:['Each panel shows the same 12 school samples, two per set. Compare values within a panel.',
+        'Vertical scales vary by measure. The first seven panels show strip labels. pH is unitless and logarithmic.'],
+      panels:metrics.slice(1).map((_,i)=>schoolPanel(i+1)),w:200,h:188,cols:4,key:'matrix',name:'school-strip-matrix'});
+  }
+
+  function figure({title,notes,panels,w,h,cols,key,name,exporting}){
+    const legend=symbol(0,0,false)+label(12,5,'Cold',15,'start',cold,600)+
+      symbol(77,0,true)+label(89,5,'Hot',15,'start',hot,600);
+    const style=`<style>
+      .record-figure{margin:18px auto 10px;padding:0;max-width:1040px;break-inside:avoid;container-type:inline-size}
+      .record-title,.record-legend{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}
+      .record-title{font-weight:680;font-size:1.08rem}
+      .record-legend{font-size:.88rem;color:var(--muted);margin:5px 0 14px}
+      .record-legend svg{width:136px}
+      .record-grid{display:grid;grid-template-columns:repeat(${cols},minmax(0,1fr));gap:14px 20px}
+      .record-figure figcaption{margin-top:9px;max-width:94ch}
+      .record-figure button{padding:6px 11px;font-size:.86rem;color:var(--teal)}
+      @container(max-width:740px){.record-grid{grid-template-columns:repeat(${cols/2},minmax(0,1fr))}}
+      @container(max-width:410px){.record-grid{grid-template-columns:1fr}}
+      .record-grid svg{max-width:${cols===4?290:505}px;justify-self:center}
+      @media print{.record-grid{grid-template-columns:repeat(${cols},minmax(0,1fr));gap:8px}.record-figure button{display:none}}
+    </style>`;
+    const vector=(width,height,heading,description,body,print=false)=>
+      `<svg xmlns="http://www.w3.org/2000/svg" ${print?'width="178mm" height="'+(178*height/width).toFixed(2)+'mm"':''}
+      viewBox="0 0 ${width} ${height}" role="img" aria-label="${heading}" font-family="${font}">
+      <title>${heading}</title><desc>${description}</desc>${body}</svg>`;
+    const panelHtml=panels.map(p=>vector(w,h,p.title,p.desc,p.g)).join('');
+    const caption=notes.join(' ');
+    // On small screens panels stack. Generate the static print layout only on export.
+    if(exporting){
+      const width=cols*(w+18)+18,foot=90+Math.ceil(panels.length/cols)*h,height=foot+62;
+      const body=`<rect width="${width}" height="${height}" fill="white"/>`+
+        label(18,28,title,21,'start',ink,700)+label(18,53,source,14,'start',secondary)+
+        `<g transform="translate(${width-144} 45)">${legend}</g>`+rule(18,66,width-18,66)+
+        panels.map((p,i)=>`<g transform="translate(${18+i%cols*(w+18)} ${78+Math.floor(i/cols)*h})">${p.g}</g>`).join('')+
+        rule(18,foot,width-18,foot)+notes.map((line,i)=>label(18,foot+22+20*i,line,14,'start',secondary)).join('');
+      return vector(width,height,title,caption+' '+panels.map(p=>p.title+'. '+p.desc).join('. '),body,true);
+    }
+    return `<figure class="record-figure" aria-label="${title}">${style}
+      <div class="record-title">${title}<button type="button" data-figure-svg="${key}" data-filename="${name}">Download figure (SVG)</button></div>
+      <div class="record-legend">${source}${vector(136,21,'Cold samples use circles. Hot samples use squares.','',`<g transform="translate(7 10)">${legend}</g>`)}</div>
+      <div class="record-grid">${panelHtml}</div><figcaption>${caption}</figcaption></figure>`;
+  }
+  document.addEventListener('click',event=>{
+    const target=event.target.closest('button[data-figure-svg]');
+    if(!target)return;
+    const {figureSvg,filename}=target.dataset;
+    const svg=figureSvg==='matrix'?matrix(true):measurement(Number(figureSvg),true);
+    download(filename+'.svg',svg,'image/svg+xml;charset=utf-8');
+  });
+  return {measurement,matrix};
+})();
 
 
 'use strict';
@@ -222,6 +387,7 @@ function pairs(){
 }
 function matrix(){
  return `<div class="panel"><h3>Eight strip measures · twelve school samples</h3><p>${tag}. Read across one row. Darker cells indicate a larger label within that measure. C = cold, H = hot.</p>
+ ${matrixFigure()}
  <div class="scroll" tabindex="0" role="region" aria-label="School strips, scroll across for all sets"><table class="matrix"><thead><tr><th>Measure</th>${ids.map(v=>`<th scope="colgroup" colspan="2">Set ${v}</th>`).join('')}</tr><tr><th>Label</th>${ids.map(()=>'<th>C</th><th>H</th>').join('')}</tr></thead><tbody>${metrics.slice(1).map((m,k)=>{
  let cells=rows.flatMap(r=>[r[2][k+1],r[3][k+1]]),top=Math.max(...cells),low=k===7?6:0;
  return `<tr><th scope="row">${m}</th>${cells.map(n=>`<td style="background:rgba(28,150,139,${(n-low)/(top-low||1)*.42})">${n}</td>`).join('')}</tr>`;
@@ -231,6 +397,7 @@ function matrix(){
 }
 function allRows(){
  return `<div class="panel"><h3>${metrics[metric]} · 24 samples</h3><p>${tag}. ${metric===0?'Table PG1.':metric===5?'Table PG2.':'Collection sheet.'} Select a letter to inspect its school fixtures below.</p>
+ ${measurementFigure(metric)}
  <div class="scroll" role="region" aria-label="All measurements" tabindex="0"><table><caption>${metrics[metric]}${metric===0?' in °C':metric===8?' (unitless)':' as scale labels'}</caption><thead><tr><th>Set</th>${colNames.map(n=>`<th scope="col">${n}</th>`).join('')}</tr></thead><tbody>${rows.map((group,i)=>`<tr class="${site===i?'pick':''}"><td><button data-site="${i}">${ids[i]}</button></td>${group.map(r=>`<td>${r[metric]}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
  <p>${rec(site,2,metric)}<br>${rec(site,3,metric)}</p>
  ${(metric===0||metric===4)?`<p class="call warn">${metric===0?'Set E’s flagged home cold reading is '+fmt(value(4,0,0))+' °C in both sources. Verify before using it to model home temperatures.':'Set D’s home cold reading is an interval from 10 to 25. Treating it as a midpoint would introduce an assumption.'}</p>`:''}

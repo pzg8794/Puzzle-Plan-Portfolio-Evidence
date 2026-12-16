@@ -16,6 +16,8 @@
 
 Open the [temperature table](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/#pg1), [sodium chloride table](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/#pg2), [paired readings](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/#pg12), [strip comparison](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/#pg13), [mean and median](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/#pg14) or [claim check](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/#pg15).
 
+Charts appear above the numeric tables. Use **Download figure (SVG)** for a 178 mm vector export with editable labels, a shape key, source and caption. All samples and Analysis share 17 measurement figures. The strip comparison adds an eight-panel school figure. Keep the original interval, recorded zeros and flagged temperature visible when reproducing these figures.
+
 Use the checked public export for `docs/activities/ede477-water/index.html`. Test the map, paper links and CSV against the recorded measurements. Keep names of participants, home locations, photographs and course-only links out of this export. The strip readings cannot establish drinking-water safety.
 
 ## How to read the evidence
