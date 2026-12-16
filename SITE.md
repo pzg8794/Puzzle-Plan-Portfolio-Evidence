@@ -10,9 +10,13 @@
 
 ## Supplementary teaching activity
 
-[EDE477 water investigation](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/) is a standalone HTML simulation for the computing branch. Learners compare fictional pairs, audit units and field names, explore sensitivity and explain limits. The six CRISP-DM phases connect evidence literacy with programming. This is a teaching model outside the numbered evidence lists. Only the regional geography is real.
+[EDE477 water investigation](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/) is an interactive companion to the collaborative paper. It uses the class’s 24 recorded samples, organized in sets A–F. School markers indicate broad areas. Only the course edition includes the restricted source links. This activity sits outside the numbered portfolio entries.
 
-Use only the reviewed simulation export for `docs/activities/ede477-water/index.html`. Confirm that the page and both downloads identify simulated values, that no private evidence is embedded, and that the hub and library links return correctly. Never use a course build as the public page.
+[Analysis](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/#analysis) checks the paper’s findings against the class data and compares two denominators from New York’s 2023–2025 school lead testing records. State results stay separate from the class CSV.
+
+Open the [temperature table](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/#pg1), [sodium chloride table](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/#pg2), [paired readings](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/#pg12), [strip comparison](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/#pg13), [mean and median](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/#pg14) or [claim check](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/#pg15).
+
+Use the checked public export for `docs/activities/ede477-water/index.html`. Test the map, paper links and CSV against the recorded measurements. Keep names of participants, home locations, photographs and course-only links out of this export. The strip readings cannot establish drinking-water safety.
 
 ## How to read the evidence
 
