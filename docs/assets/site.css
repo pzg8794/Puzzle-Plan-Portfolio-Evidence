@@ -39,3 +39,11 @@ footer{border-top:1px solid var(--line);padding:32px 0;background:#f0f2ec}footer
 @media(min-width:1200px){.hero h1{font-size:min(5.2vw,4.22rem)}}
 
 .alert{max-width:76ch;margin-bottom:24px}
+
+.source-entry{min-width:0;overflow-wrap:anywhere}
+.reuse{font-size:.83rem;color:var(--teal);margin:3px 0 7px 12px}
+.reuse summary{cursor:pointer;padding:4px 0}
+.reuse div{display:flex;flex-wrap:wrap;gap:4px 15px}
+.reuse a{padding:4px 0}
+#materials .file:target,#materials .file[id]{outline:2px solid var(--teal);outline-offset:2px;scroll-margin-top:6rem}
+#binary{scroll-margin-top:6rem}

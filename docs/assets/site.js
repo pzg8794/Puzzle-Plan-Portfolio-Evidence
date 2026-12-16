@@ -26,20 +26,38 @@ function locator(url){
  if(/^t-\d{6}/.test(hash))return hash.slice(2,8).match(/../g).join(':');
  return hash?hash.replace(/^\d+-/,'').replaceAll('-',' ').slice(0,64):'';
 }
+// Match the full URL, including any page, line or time locator.
+const uses=new Map();
+function indexUses(d){
+ for(const section of d.sections)for(const i of section.links){
+  const url=d.sources[i].url;
+  if(!uses.has(url))uses.set(url,[]);
+  uses.get(url).push({d,section,i});
+ }
+}
+function reuse(d,i){
+ const current=location.hash.slice(1).split('/')[0];
+ const links=(uses.get(d.sources[i].url)||[]).filter(x=>x.d!==d||x.section.id!==current).map(x=>{
+  const target=(home||x.d!==doc?base+x.d.portfolio.toLowerCase()+'/':'')+'#'+x.section.id+'/source-'+x.i;
+  const name=x.d.portfolio+' '+tag(x.section.id);
+  return '<a href="'+esc(target)+'" title="'+esc(x.section.title)+'">'+esc(name)+'</a>';
+ });
+ return links.length?'<details class="reuse"><summary>Also used in '+links.length+(links.length===1?' section':' sections')+'</summary><div>'+links.join('')+'</div></details>':'';
+}
 function file(d,i){
  const f=d.sources[i],loc=locator(f.url),format=f.format==='TEX'?'LaTeX':f.format;
  const txt=f.title.replace(/ · (?:p\. |lines? )\d+[–\d]*$/,'');
- return '<a class="file" href="'+esc(f.url)+'" target="_blank" rel="noopener noreferrer"><span class="format">'+esc(format)+'</span><span>'+esc(txt)+(loc?' <b>'+esc(loc)+'</b>':'')+'</span><span class="out" aria-label="opens in new tab">↗</span></a>';
+ return '<a data-source="'+i+'" class="file" href="'+esc(f.url)+'" target="_blank" rel="noopener noreferrer"><span class="format">'+esc(format)+'</span><span>'+esc(txt)+(loc?' <b>'+esc(loc)+'</b>':'')+'</span><span class="out" aria-label="opens in new tab">↗</span></a>';
 }
-function files(d,arr){return '<div class="files">'+uniq(arr).map(i=>file(d,i)).join('')+'</div>'}
+function files(d,arr){return '<div class="files">'+uniq(arr).map(i=>'<div class="source-entry">'+file(d,i)+reuse(d,i)+'</div>').join('')+'</div>'}
 function intro(k,h,p){
  return '<div class="intro"><div>'+title(k)+'<h2>'+esc(h)+'</h2></div><p>'+esc(p)+'</p></div>';
 }
 function crumbs(d,extra=''){
  return '<div class="crumb"><a href="'+base+'">Portfolios</a>'+(d?' <span>/</span> <a href="#start">'+esc(label(d))+'</a>':'')+(extra?' <span>/</span> '+esc(extra):'')+'</div>';
 }
-function quiz(){
- return '<div class="bits">'+title('Binary Literacy · try the lesson')+'<div class="sum"><span>Five bits</span><strong id="sum">13</strong></div><div class="weights">'+[16,8,4,2,1].map((n,i)=>'<button data-weight="'+n+'" aria-label="Place value '+n+'" aria-pressed="'+(!!(n&13))+'"><small>'+n+'</small><span>'+(n&13?1:0)+'</span></button>').join('')+'</div><p aria-live="polite" id="expr">01101 = 8 + 4 + 1 = 13</p><p class="hint">What changes when you switch off eight? Can you make 13 another way with these same five places?</p><div class="controls"><button id="reset">Reset to 13</button><a href="'+(home?'ot3/':cs?'../ot3/':'')+'#2.3">Read §2.3 →</a></div></div>';
+function quiz(inSection=false){
+ return '<div class="bits">'+title('Binary Literacy · try the lesson')+'<div class="sum"><span>Five bits</span><strong id="sum">13</strong></div><div class="weights">'+[16,8,4,2,1].map((n,i)=>'<button data-weight="'+n+'" aria-label="Place value '+n+'" aria-pressed="'+(!!(n&13))+'"><small>'+n+'</small><span>'+(n&13?1:0)+'</span></button>').join('')+'</div><p aria-live="polite" id="expr">01101 = 8 + 4 + 1 = 13</p><p class="hint">What changes when you switch off eight? Can you make 13 another way with these same five places?</p><div class="controls"><button id="reset">Reset to 13</button>'+(inSection&&!cs?'<a href="../cs/#P4/binary">CS P4 · Binary Literacy →</a>':'<a href="'+(cs?'../ot3/':'')+'#2.3/binary">OT3 §2.3 · Binary Literacy →</a>')+'</div></div>';
 }
 function bindQuiz(){
  const btn=[...main.querySelectorAll('[data-weight]')];
@@ -129,11 +147,12 @@ function chapterView(s){
  const nav='<nav class="pager" aria-label="Section pagination"><a href="#'+(prev?prev.id:'start')+'">← '+esc(prev?prev.title:'Portfolio')+'</a>'+link(next?'#'+next.id:'#start',next?next.title:'Back to portfolio','quiet')+'</nav>';
  main.innerHTML=crumbs(d,tag(s.id))+'<section class="lead">'+title(meta)+'<h1>'+esc(s.title)+'</h1><div class="pills">'+s.branches.map(n=>'<a href="'+base+'#B'+n+'" class="pill">B'+n+' · '+esc(short[n-1])+'</a>').join('')+'</div></section>'+
  (s.lesson?'<section class="story"><div>'+title(s.lesson)+'<h2>'+esc(s.question)+'</h2>'+link('#'+s.id+'/materials','Jump to evidence','quiet')+'</div><div>'+s.paragraphs.map(t=>'<p>'+esc(t)+'</p>').join('')+'</div></section>':'')+
- (s.id==='2.3'||s.id==='P4'?'<div class="activity"><div>'+title('Teaching demonstration')+'<h2>One pattern, several ways to find it</h2><p>Make thirteen by switching on eight, four and one. Now work backwards from thirty-one. Which two positions will you turn off? The sequence of choices can change while the final pattern stays the same.</p></div>'+quiz()+'</div>':'')+
+ (s.id==='2.3'||s.id==='P4'?'<div id="binary" class="activity"><div>'+title('Teaching demonstration')+'<h2>One pattern, several ways to find it</h2><p>Make thirteen by switching on eight, four and one. Now work backwards from thirty-one. Which two positions will you turn off? The sequence of choices can change while the final pattern stays the same.</p></div>'+quiz(true)+'</div>':'')+
  (['P3','P7','P8'].includes(s.id)?gallery(d,s):'')+
  '<section id="materials">'+intro('The evidence',s.id==='Courses'?'Course guide':s.id==='References'?'Works and reader editions':'Read the source material','File labels show the format. Numbers beginning with # correspond to the manuscript’s evidence footers. Files open in a new tab.')+bySection(d,s)+'</section>'+
  (records.length?'<details class="numbered"><summary>Numbered evidence and related readings ('+records.length+')</summary>'+records.map(r=>record(d,r)).join('')+'</details>':'')+
  (s.connection?'<aside class="connect">'+title('Connecting the pieces')+'<p>'+esc(s.connection)+'</p></aside>':'')+
+ (['P7','P5','2.1'].includes(s.id)?'<div class="actions">'+link('../#first-turn','Compare bee routes and Minecraft predictions','quiet')+'</div>':'')+
  '<div class="actions">'+link(git+d.portfolio+'/'+s.id+'.md','Source notes on GitHub','quiet')+link('#library','Search all evidence','quiet')+'</div>'+nav;
  bindQuiz();
 }
@@ -200,7 +219,7 @@ function hub(b=1){
  '<section id="branches">'+intro('The Puzzle Plan','Six educational branches','Each branch connects a question about teaching to examples in both portfolios. Select a branch to compare the lessons.')+
  '<div class="branch-map"><div>'+branches.map((n,i)=>'<a href="#B'+(i+1)+'" class="branch b'+(i+1)+'" '+(b===i+1?'aria-current="true"':'')+'>'+chapter('B'+(i+1))+esc(n)+arrow+'</a>').join('')+'</div><div class="branch-work">'+title('B'+b+'  /  '+short[b-1])+'<h2>'+esc(questions[b-1])+'</h2>'+docs.map(d=>'<h3>'+esc(label(d))+'</h3>'+d.sections.filter(s=>s.branches.includes(b)).map(s=>link(goto(d,s.id),tag(s.id)+' · '+s.lesson,'path')).join('')).join('')+'</div></div></section>'+
  '<section class="reading b4">'+title('EDE477  /  Computer science, STEM and ethical digital pedagogy')+'<h2>Which water samples belong together?</h2><p>Follow the EDE477 paper through 24 water samples collected in October 2026. Compare two outlets, trace a salt reading and check why a percentage of schools differs from a percentage of outlets. Six CRISP-DM phases guide the investigation.</p>'+link('activities/ede477-water/','Explore the water investigation')+'</section>'+
- '<section class="reading">'+title('A path across both portfolios')+'<h2>Who gets to explain the first turn?</h2><p>Start with the <a href="cs/#P7">bee route in P7</a>. A partner’s prediction makes direction visible before either learner runs a command. In <a href="ot3/#2.1">OT3 §2.1</a>, a Minecraft sketch serves a similar purpose while the program loads. The <a href="cs/#P5">assessment tools in P5</a> take the comparison one step further. What question could a teacher ask to learn why a partner chose that particular move?</p>'+link('#library','Search both collections')+'</section>';
+ '<section class="reading" id="first-turn" tabindex="-1">'+title('A path across both portfolios')+'<h2>Who gets to explain the first turn?</h2><p>Start with the <a href="cs/#P7">bee route in P7</a>. A partner’s prediction makes direction visible before either learner runs a command. In <a href="ot3/#2.1">OT3 §2.1</a>, a Minecraft sketch serves a similar purpose while the program loads. The <a href="cs/#P5">assessment tools in P5</a> take the comparison one step further. What question could a teacher ask to learn why a partner chose that particular move?</p>'+link('#library','Search both collections')+'</section>';
 }
 function render(initial=false){
  const path=location.hash.slice(1).split('?')[0], [id,sub]=path.split('/');
@@ -211,11 +230,16 @@ function render(initial=false){
   const isB=/^B[1-6]$/.test(id);
   hub(isB?+id[1]:1);
   if(isB)focus='branches';
+  if(id==='first-turn')focus='first-turn';
  }else if(/^item-\d+$/.test(id)&&doc.records[+id.slice(5)-1]){
   const r=doc.records[+id.slice(5)-1];
   main.innerHTML=crumbs(doc,'#'+r.id)+'<div class="lead">'+title('Evidence · '+tag(doc.portfolio))+'<h1>Entry '+r.id+'</h1></div>'+record(doc,r)+'<div class="actions">'+link('#library','Browse all evidence')+link('#start','Portfolio overview','quiet')+'</div>';
  }else if(byId(doc,id)){
   chapterView(byId(doc,id));focus=sub;
+  if(/^source-\d+$/.test(sub||'')){
+   const target=main.querySelector('#materials [data-source="'+sub.slice(7)+'"]');
+   if(target)target.id=sub;
+  }
  }else{
   dashboard();if(id==='chapters')focus='chapters';
  }
@@ -226,6 +250,18 @@ function render(initial=false){
  }else scrollTo(0,0);
 }
 Promise.all((home?['cs/','ot3/']:['']).map(p=>fetch(p+'evidence.json').then(r=>{if(!r.ok)throw Error('Evidence unavailable');return r.json()}))).then(all=>{
- docs=all;doc=home?null:docs[0];render(true);
+ docs=all;doc=home?null:docs[0];
+ docs.forEach(indexUses);
+ render(true);
+ // Keep search local and preserve open disclosures if the companion arrives later.
+ if(!home)fetch('../'+(cs?'ot3':'cs')+'/evidence.json').then(r=>r.json()).then(other=>{
+  indexUses(other);
+  for(const el of main.querySelectorAll('.source-entry')){
+   const old=el.querySelector('.reuse'),open=old?.open;
+   old?.remove();
+   el.insertAdjacentHTML('beforeend',reuse(doc,+el.querySelector('.file').dataset.source));
+   if(open)el.querySelector('.reuse').open=true;
+  }
+ }).catch(()=>console.warn('Cross-portfolio links unavailable.'));
  window.addEventListener('hashchange',()=>render());
 }).catch(e=>{console.error(e);main.innerHTML='<section class="lead"><h1>Open the evidence archive</h1><p>The interactive collection could not load. The original files are still available through the GitHub edition.</p>'+link(git+'README.md','Open GitHub')+'</section>'});

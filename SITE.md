@@ -24,6 +24,10 @@ Charts appear above the numeric tables. Use **Download figure (SVG)** for a 178 
 
 Use the checked public export for `docs/activities/ede477-water/index.html`. Test the map, paper links and CSV against the recorded measurements. Keep names of participants, home locations, photographs and course-only links out of this export. The strip readings cannot establish drinking-water safety.
 
+## Following shared work
+
+Expand **Also used in** beside an artifact to jump to the same destination in another section. The links match the full address, including page and line references. Binary Literacy connects CS P4 with OT3 §2.3. The class norms example connects CS P3 and OT3 §2.4. The prediction example connects CS P5 and OT3 §2.1. These examples supplement the numbered evidence.
+
 ## How to read the evidence
 
 A number such as [CS #37](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#item-37) identifies one entry within one portfolio. A file may support several entries. Page numbers in the search refer to printed manuscript pages. The files view uses the page span of the section for supplementary materials. Locators on a file link refer to the artifact itself. Some browser viewers open a PDF at the beginning, so the page label remains visible. A public excerpt contains only the selected part of a longer original.
@@ -37,7 +41,7 @@ A number such as [CS #37](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Eviden
 | Reference entries indexed | 52 | 7 |
 | Course entries indexed | 13 | 16 |
 
-All 37 files in the public artifact collection appear in the two dashboards. The shared search lists 284 destinations across 181 source addresses. Separate passages, mirrors and public excerpts do not represent additional works.
+All 37 files in the public artifact collection appear in the two dashboards. The shared search lists 286 destinations across 181 source addresses. Separate passages, mirrors and public excerpts do not represent additional works.
 
 The public collection identifies the scope of each edition. CS #39 covers school materials without verified public originals. CS #46–48 belong to authorized program review. CS #51–52 are navigation aids. OT3 #28 is a restricted presentation. The report in #21 is a separate work. OT3 #39 identifies practicum context. The CS reference list also identifies four entries without public copies and a classroom exchange for which only a related reflection is available.
 
