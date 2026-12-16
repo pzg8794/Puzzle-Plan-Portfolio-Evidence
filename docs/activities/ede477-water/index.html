@@ -24,6 +24,15 @@
 .portfolio-links a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 @media(max-width:850px){.portfolio-links{grid-template-columns:1fr;gap:4px}.portfolio-links span{margin-top:5px}.portfolio-links a{padding:3px 0}}
 @media print{.portfolio-links{display:none}}
+section.paper-example{background:white;border:1px solid var(--line);border-radius:14px;margin:24px 0}
+.paper-example:focus{outline-offset:2px}
+.norm-note{padding:14px 18px;margin:15px 0;background:var(--mint);border-left:4px solid var(--teal)}
+.norm-options{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0}
+.norm-options button{font-weight:400;line-height:1.45;text-align:left;padding:14px 18px}
+.norm-options strong{display:block;font-size:1.08rem;margin-bottom:4px}
+.norm-case{background:#f1f6f8;padding:16px 18px;border-radius:8px}
+.norm-case p{margin:4px 0 10px}.norm-case a{font-weight:600}
+@media(max-width:670px){.norm-options{grid-template-columns:1fr;gap:6px}.norm-options button{padding:9px 12px}.norm-options strong{margin-bottom:0}}
 </style></head>
 <body>
 <a class="skip" href="#lab">Skip to data</a>
@@ -48,9 +57,11 @@
 <div class="notice"><strong>EDE477 · Recorded measurements</strong><span id="context"></span></div>
 <div class="paper-links" aria-label="Open the paper’s data views">
 <strong>Follow the paper</strong>
-<a href="#pg1">PG1 · Temperatures</a><a href="#pg2">PG2 · Salt</a>
-<a href="#pg12">PG12 · Pairs</a><a href="#pg13">PG13 · Strips</a>
-<a href="#pg14">PG14 · Mean</a><a href="#pg15">PG15 · Claim</a><a href="#analysis">Analysis</a>
+<a href="#pg1">Table PG1 · Temperatures</a><a href="#pg2">Table PG2 · Salt</a>
+<a href="#figure-pg1">Fig. PG1 · Class norms</a>
+<a href="#pg12">Fig. PG12 · Pairs</a><a href="#pg13">Fig. PG13 · Strips</a>
+<a href="#pg14">Fig. PG14 · Mean</a><a href="#pg15">Fig. PG15 · Claim</a>
+<a href="#figure-pg16">Fig. PG16 · Predictions</a><a href="#analysis">Analysis</a>
 </div>
 <noscript>Enable JavaScript to explore the records and change the comparisons. The teaching guide and references below remain available.</noscript>
 <section id="lab" aria-label="Water data explorer">
@@ -83,6 +94,23 @@
 <p>Give pairs a silent first look. One learner traces a row while the other checks the source. Switch roles before discussing a claim. Invite a sketch, home-language annotation or spoken explanation. Keep the same expectation for every format. Identify the records, explain the comparison and give a reason to revise it.</p>
 <p>Ask which outlets students actually use. Record one challenge and what the class decided to change because of it. A learner who questions the grouping is doing mathematical work, even if a partner writes the code.</p>
 <p>For a computer science extension, predict the selected rows before running a filter. Trace one mismatch like a wrong turn in a Minecraft route. Ask what would count as a bad label in a classifier. The class must still justify every change with evidence.</p></details>
+</section>
+<section id="figure-pg1" tabindex="-1" aria-labelledby="norm-title" class="panel paper-example">
+<div class="over">Figure PG1 &nbsp; / &nbsp; Class norms</div>
+<h3 id="norm-title">What can a learner ask?</h3>
+<div class="norm-note"><strong>Recorded class norms · September 1</strong>
+<p>Allow time to process. Rephrase. Make room for a first attempt.</p></div>
+<p>Choose a question to try with the two school samples in set E.</p>
+<div class="norm-options" role="group" aria-label="Proposed questions">
+<button data-norm="0" aria-pressed="true"><strong>Access</strong>Where can I start or return to the task?</button>
+<button data-norm="1" aria-pressed="false"><strong>Reasoning</strong>Which records belong together and why?</button>
+<button data-norm="2" aria-pressed="false"><strong>Authority</strong>How did my evidence shape our decision?</button>
+</div>
+<div class="norm-case" aria-live="polite" aria-atomic="true" id="norm-case"></div>
+</section>
+<section id="figure-pg16" tabindex="-1" aria-label="Testing a prediction in two computer science lessons" class="panel paper-example">
+<div class="over">Figure PG16 &nbsp; / &nbsp; Teaching examples</div>
+<div id="prediction-cases"></div>
 </section>
 <section id="notebook"><div class="over">03 &nbsp; / &nbsp; Field notes</div><h2>What would you tell the class?</h2>
 <p id="record"></p><button id="capture">Use current view as evidence</button>
@@ -348,6 +376,103 @@ const waterFigures=(()=>{
   return {measurement,matrix};
 })();
 
+'use strict';
+
+// Both examples are reasoning prompts from Figure PG16. No classifier runs here.
+function pg16Route(blocks){
+  const x=24+blocks*34;
+  const result=blocks===4?'Both routes turn after four blocks.':`The Agent turns one block too ${blocks===3?'soon':'late'}.`;
+  const dots=Array.from({length:18},(_,i)=>
+    `<circle cx="${24+i%6*34}" cy="${29+34*Math.floor(i/6)}" r="2.5"/>`).join('');
+  return `<svg viewBox="0 0 320 133" role="img" aria-label="The sketch goes four blocks forward and two up. The Agent goes ${blocks} forward and two up. ${result}">
+    <g fill="#acbfbe">${dots}</g>
+    <g fill="none" stroke-width="5" stroke-linejoin="round">
+      <path stroke="#145e8b" d="M24 101 H164 V36 M218 47 H246"/>
+      <path stroke="#a34115" stroke-dasharray="8 4" d="M24 93 H${x-4} V36 M218 80 H246"/>
+    </g>
+    <path fill="#145e8b" d="M158 37 L164 24 L170 37Z"/>
+    <path fill="#a34115" d="M${x-10} 37 l6 -13 l6 13Z"/>
+    <circle cx="24" cy="97" r="6" fill="#17364a"/>
+    <circle cx="${x-4}" cy="93" r="6" fill="white" stroke="#a34115" stroke-width="4"/>
+    <g fill="#17364a" font-size="15">
+      <text x="8" y="123">Start</text><text x="252" y="52">Sketch</text><text x="252" y="85">Agent</text>
+    </g></svg>`;
+}
+
+function pg16Objects(review){
+  const bottle=(x,angle)=>`<g transform="translate(${x} 65) rotate(${angle})" fill="#09655e">
+    <path d="M-6 -26 H6 V-17 Q14 -14 14 -7 V21 Q14 25 10 25 H-10 Q-14 25 -14 21 V-7 Q-14 -14 -6 -17Z"/>
+    <rect x="-12" y="-5" width="24" height="16" fill="white"/></g>`;
+  return `<svg viewBox="0 0 320 133" role="img" aria-label="Training labels show a fish as Fish and a bottle as Not fish. The example model predicts Fish for a sideways bottle.">
+    <rect width="189" height="133" fill="#eef4f7"/>
+    <rect x="219" width="101" height="133" fill="#fbf1e9"/>
+    <path fill="#455e6b" d="M192 63 h15 v-5 l10 7 -10 7 v-5 h-15Z"/>
+    <g fill="#145e8b"><ellipse cx="55" cy="65" rx="26" ry="15"/>
+      <path d="M16 49 L42 65 L16 81Z"/><circle cx="69" cy="62" r="3" fill="white"/></g>
+    ${bottle(142,27)}${bottle(269,-62)}
+    <g fill="#17364a" font-size="15" text-anchor="middle">
+      <text x="94" y="22">Training labels</text><text x="269" y="22">Prediction</text>
+      <g font-weight="700"><text x="48" y="117">Fish</text><text x="142" y="117">Not fish</text>
+        <text x="269" y="117" fill="#a34115">Fish?</text></g></g>
+    ${review?`<g fill="none" stroke="#09655e" stroke-width="2.5">
+      <rect x="${review==='fish'?5:99}" y="30" width="86" height="97" rx="6"/>
+      <rect x="225" y="30" width="89" height="97" rx="6" stroke-dasharray="5 3"/></g>`:''}
+    </svg>`;
+}
+
+function pg16Markup(){
+  return `<style>
+    #figure-pg16 .cases16{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,325px),1fr));gap:20px 30px;margin:18px 0}
+    #figure-pg16 .cases16>div{min-width:0;border-top:2px solid var(--line);padding-top:10px}
+    #figure-pg16 h4{font-size:1.18rem}
+    #figure-pg16 svg{display:block;width:100%;max-width:420px;margin:12px auto}
+    #figure-pg16 .choice button{min-height:42px}
+    #figure-pg16 [role=status]{color:var(--muted)}
+  </style>
+  <h3>Where does the result differ from what we expected?</h3>
+  <p>These two proposed lessons illustrate how to check a prediction. They describe no student outcomes.</p>
+  <div class="cases16">
+    <div><h4>Minecraft</h4><p>Trace the first unexpected turn.</p>
+      <div id="pg16-route">${pg16Route(3)}</div>
+      <strong>How far should the Agent go before turning?</strong>
+      <div class="choice" role="group" aria-label="Forward command before turning">
+        ${[3,4,5].map(n=>`<button type="button" data-pg16-step="${n}" aria-pressed="${n===3}">${n} blocks</button>`).join('')}
+      </div>
+      <p role="status">The Agent turns one block too soon. Predict what will happen if you change the forward command, then try it.</p>
+    </div>
+    <div><h4>AI for Oceans</h4><p>Check the prediction against the labels.</p>
+      <div id="pg16-objects">${pg16Objects()}</div>
+      <strong>Which example would you compare first?</strong>
+      <div class="choice" role="group" aria-label="Training example to compare with the prediction">
+        <button type="button" data-pg16-review="fish" aria-pressed="false">Fish</button>
+        <button type="button" data-pg16-review="bottle" aria-pressed="false">Bottle</button>
+      </div>
+      <p role="status">The model called a bottle a fish. Choose a training example to compare. One error alone cannot tell us why it happened.</p>
+    </div>
+  </div>
+  <p class="call"><strong>Mark the mismatch.</strong> Use a sketch, a note in a familiar language or a spoken explanation. What would you change, and how would you check it?</p>`;
+}
+
+document.addEventListener('click',event=>{
+  const button=event.target.closest('#figure-pg16 button[data-pg16-step],#figure-pg16 button[data-pg16-review]');
+  if(!button)return;
+  const group=button.parentElement;
+  group.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+  const feedback=group.nextElementSibling;
+  if(button.dataset.pg16Step){
+    const n=Number(button.dataset.pg16Step);
+    document.getElementById('pg16-route').innerHTML=pg16Route(n);
+    feedback.textContent=n===4?'Both routes turn after four blocks and then go up two. What would you predict for a different sketch?':
+      `The Agent turns one block too ${n===3?'soon':'late'}. Count the horizontal spaces from Start to the turn in the sketch. Which command would you change?`;
+  }else{
+    const review=button.dataset.pg16Review;
+    document.getElementById('pg16-objects').innerHTML=pg16Objects(review);
+    feedback.textContent=review==='fish'?
+      'The fish and the sideways bottle both look long and horizontal. That gives us a hypothesis. How could we test whether orientation matters?':
+      'Both objects are bottles. The training label says “Not fish.” Try adding examples at different angles, then test a bottle the model has never seen. Would the error persist?';
+  }
+});
+
 
 'use strict';
 const $=id=>document.getElementById(id),{sites,rows}=data;
@@ -600,10 +725,31 @@ document.addEventListener('click',e=>{
 $('trail-label').textContent=tag+' · Set '+ids[4]+'. School hot reads '+value(4,3,0)+' °C. School cold reads '+value(4,2,0)+' °C.';
 $('trail-source').textContent='Read the times in order. The fountain came first at '+sites[4][6]+'. The other sample came from the '+sites[4][3].toLowerCase()+' at '+sites[4][5]+'.';
 $('trail-gap').textContent='The gap is '+fmt(value(4,3,0)-value(4,2,0))+' °C. The labels compare two outlets at different times. They cannot isolate the effect of a tap setting.';
+function selectNorm(i){
+ const record=(c)=>`${sites[4][c+3]} · ${sites[4][c+1]} · ${value(4,c,0)} °C`;
+ const [title,body,link,action]=[
+   ['Find a starting point',`${record(3)}<br>${record(2)}<br>Trace the two readings in row E. Mark which one you checked last so you can return to it.`,'pg1','Find row E in Table PG1'],
+   ['Choose the comparison',`The two readings differ by ${fmt(value(4,3,0)-value(4,2,0))} °C. We can describe the difference between samples. Both the outlet and the time changed. What would we need to hold constant to test the tap setting?`,'pg12','Check the times and fixtures'],
+   ['Decide what changes','Suppose a learner circles the two different outlets. The group could narrow its caption or collect a new pair at one tap. Which choice would you defend? Record how the learner’s evidence shaped that decision.','pg15','Test the group’s claim']
+ ][i];
+ marked('norm',i);
+ $('norm-case').innerHTML=`<strong>${title}</strong><p>${body}</p><a href="#${link}">${action} →</a>`;
+}
+$('figure-pg1').addEventListener('click',e=>{
+ const b=e.target.closest('button[data-norm]');
+ if(b)selectNorm(Number(b.dataset.norm));
+});
+selectNorm(0);
+$('prediction-cases').innerHTML=pg16Markup();
 // Stable links from the paper always restore the full comparison.
 const paperViews={analysis:[6,0],pg1:[3,0],pg2:[3,5],pg12:[1,0],pg13:[2,6],pg14:[4,5],pg15:[5,0]};
 function openPaperView(){
  const key=location.hash.slice(1).toLowerCase();
+ if(key==='figure-pg1'||key==='figure-pg16'){
+   $(key).focus({preventScroll:true});
+   $(key).scrollIntoView({block:'start'});
+   return;
+ }
  if(!Object.hasOwn(paperViews,key))return;
  [mode,metric]=paperViews[key];
  site=key==='pg14'||key==='pg13'?2:4;
