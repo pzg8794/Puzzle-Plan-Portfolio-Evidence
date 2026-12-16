@@ -1,6 +1,9 @@
 """Anonymous portfolio reader checks. No credentials, cookies or files persisted."""
 import concurrent.futures as cf
 import collections
+import hashlib
+import ssl
+import tempfile
 import json
 import os
 from pathlib import Path
@@ -18,20 +21,40 @@ WENNER = 'https://scispace.com/pdf/the-theoretical-and-empirical-basis-of-teache
 PAIRS = {FLYNN: ABSTRACT, WENNER: BOISE}
 
 
-def fetch(url):
+def repair_chain(url):
+    # NYSED supplies the leaf only. Authenticate the missing intermediate
+    # against both its fingerprint and the runner's existing trust roots.
+    issuer = 'https://secure.globalsign.com/cacert/gsgccr46ovtlsca2025.crt'
+    der = fetch(issuer)
+    if hashlib.sha256(der).hexdigest() != 'd160e2de4e56cb10b66c1cb0adcb79cf93c78dcd9db30c2018220262c04063f9':
+        raise ValueError('GlobalSign intermediate changed')
+    pem = ssl.DER_cert_to_PEM_cert(der).encode()
+    result = subprocess.run(['openssl', 'verify'], input=pem, capture_output=True)
+    if result.returncode:
+        raise ValueError('untrusted intermediate')
+    with tempfile.NamedTemporaryFile() as bundle:
+        bundle.write(Path(ssl.get_default_verify_paths().cafile).read_bytes() + b'\n' + pem)
+        bundle.flush()
+        return fetch(url, bundle.name)
+
+
+def fetch(url, bundle=None):
     for attempt in range(3):
-        r = subprocess.run(['curl', '-q', '-sL', '--proto', '=https', '--max-redirs', '6',
+        r = subprocess.run(['curl', '-q', *(['--cacert', bundle] if bundle else []), '-sL', '--proto', '=https', '--max-redirs', '6',
                             '--max-time', '25', '--max-filesize', '80000000',
                             '-w', '\n%{http_code} %{url_effective}', url],
                            stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+        if r.returncode == 60 and not bundle and urlsplit(url).hostname == 'www.nysed.gov':
+            print('Retrying NYSED with verified GlobalSign intermediate')
+            return repair_chain(url)
         data, _, meta = r.stdout.rpartition(b'\n')
         status = meta[:3].decode()
         if not r.returncode and status == '200' and data:
             if b'accounts.google.com/' in meta:
                 raise ValueError('login redirect')
-            if re.search(rb'<title[^>]*>[^<]*(sign in|request access|access denied|page not found|forbidden)', data[:65536], re.I):
+            if re.search(rb'<title[^>]*>[^<]*(sign in|request access|page not found)', data[:65536], re.I):
                 raise ValueError('login or error page')
-            if not re.search(rb'<title[^>]*>[^<]*(just a moment|captcha|attention required)', data[:65536], re.I):
+            if not re.search(rb'<title[^>]*>[^<]*(just a moment|captcha|attention required|access denied|forbidden)', data[:65536], re.I):
                 return data
             status = 'challenge'
         if status in ('404', '410', '401'):
@@ -89,6 +112,18 @@ def inspect(url, fmt, fragments):
         return dict.fromkeys(fragments, str(e))
 
 
+def classify(reason):
+    if reason in ('HTTP 403', 'HTTP challenge', 'HTTP 429', 'HTTP 202'):
+        return 'Access restricted or throttled'
+    if reason in ('HTTP 404', 'HTTP 410', 'missing locator'):
+        return 'Broken destination'
+    if reason in ('HTTP 401', 'login redirect', 'login or error page'):
+        return 'Login or error page'
+    if reason.startswith('curl ') or reason.startswith('HTTP 5'):
+        return 'Transport or server failure'
+    return 'Content verification failed'
+
+
 def main():
     groups = collections.defaultdict(list)
     owners = collections.defaultdict(list)
@@ -127,18 +162,21 @@ def main():
             bad.update(result)
     report = ['## Signed-out evidence check', f'{len(owners)} destinations across {len(groups)} addresses. '
               f'{len(owners)-len(bad)} passed directly. {len(bad)} flagged.', '']
+    counts = collections.Counter(map(classify, bad.values()))
+    for category, count in sorted(counts.items()):
+        report.append(f'- {category}: {count}')
+        print(report[-1])
     for u, reason in sorted(bad.items()):
         alt = PAIRS.get(u)
-        if alt and alt in owners and alt not in bad:
-            status = 'Fallback available'
-        elif reason in ('HTTP 403', 'HTTP challenge', 'HTTP 429', 'HTTP 202'):
-            status = 'Manual browser check required' + (' — no confirmed fallback' if not alt or alt in bad else '')
+        status = classify(reason)
+        if status == 'Access restricted or throttled':
+            status += ' — manual browser review required'
         else:
-            status = 'Failed'
+            errors.append(status + ' ' + u)
+        if alt:
+            status += ' — fallback reachable' if alt in owners and alt not in bad else ' — fallback unverified'
         if u in PAIRS.values():
-            status += ' — fallback unverified'
-        if status.startswith('Failed') or (alt in bad and reason not in ('HTTP 403', 'HTTP challenge', 'HTTP 429', 'HTTP 202')):
-            errors.append('No verified alternative for ' + u)
+            status += ' — fallback link'
         msg = f'{status} ({reason}) {", ".join(owners[u])} {u}'
         print('::warning::' + msg)
         report.append('- ' + msg)
