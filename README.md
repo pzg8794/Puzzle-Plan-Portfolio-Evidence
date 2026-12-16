@@ -3,6 +3,8 @@
 **Piter García**<br>
 Computer science, inclusion and digitally-rich teaching
 
+[Interactive portfolios](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/) · [Computer Science and Inclusion](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/) · [Digitally-Rich Teaching](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/) · [Search both collections](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/#library)
+
 Original instructional designs, assessment tools, academic writing, timestamped classroom transcripts and anonymized media supporting the two portfolios. Artifact filenames below open the files directly.
 
 [Read the Puzzle Plan strategy](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/main/README.md)  ·  [Six educational branches](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/strategy/portfolio-strategy.md?plain=1#L14-L31)
@@ -70,4 +72,10 @@ Open the artifact itself below. The reader folder is in the same UofR Drive fold
 
 [Browse the reader-copy archive in UofR Drive](https://drive.google.com/drive/folders/1zsOW0keYcGEFpZmpQ96SX9CNUcAbrJZ5). This folder is navigation; the artifact links above open individual files.
 
-The package currently contains **16 existing PDFs, one original Word unit, 16 transcript excerpts, one existing Markdown teaching resource, eight lesson photographs, two video stills and one general classroom video**. Transcript excerpts preserve source words and timestamps with privacy redactions; they are not newly written accounts of lessons. Private CPAST and coursework assessment records remain available through the adviser-shared portfolio rather than this public archive. School-owned source documents without reader access are explicitly identified, not represented as public evidence.
+The classroom gallery includes **13 lesson and camp photographs, four silent camp clips, two video stills and one general classroom video**. Each transcript excerpt preserves source words and timestamps with privacy redactions. The two student teaching evaluations and the coursework worksheet stay in the adviser edition. The [access notes](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/#library?view=scope) identify the eight numbered entries without a public artifact, including navigation entries. Consult each portfolio’s References page for additional source limitations.
+
+## Using the collection
+
+The two portfolios use independent numbering. Search by printed page, evidence number, section, topic or file format. The numbered view matches the manuscript footers. The files view includes supplementary work and alternate readers. A source linked at several passages can appear more than once. The two sites share the public files in this repository and at the original reader destinations.
+
+[Reader guide and maintenance checks](SITE.md)

@@ -45,6 +45,8 @@ Which branches come together when a learner explains a coding decision to a part
 
 ## 1.2 Recognizing Patterns Across Educational Contexts
 
+**Reading**  [Communication and Positive Behavioral Support portfolio plan · MD, lines 25–31](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/portfolio/portfolio-plan.md?plain=1#L25-L31)
+
 Compare what becomes visible when the same learner is invited to take on a different role.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
@@ -87,7 +89,7 @@ Select a filename to open its existing source. Access required or restricted ide
 | <a id="item-38"></a>**38** | [Sphero — moving from square paths to mazes — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-square-maze.md)<br>*Original classroom transcript · restricted* | Markdown excerpt (.md) | Related | The maze offered a further challenge while others continued with the square. The portfolio proposes testing one movement to distinguish the robot’s starting orientation from a programmed heading. |
 | <a id="item-42"></a>**42** | [Robotics · observation memo on classroom roles.md](https://drive.google.com/file/d/1qGPngorrE4GDnI5xe3R7aouEmg7PhOwD/view) | Markdown document (.md) | 1 | The memo compares two adult responses during the same lesson. An invitation to help with coding made a contribution visible that a focus on behavior alone could miss. |
 | <a id="item-49"></a>**49** | [Interdisciplinary research planning.pdf](https://docs.google.com/document/d/1-nq7yNRULRR0MRESSOHWBmL-xcnN8F9V8Im45dctAOk/export?format=pdf) | PDF | 1 | The proposal brings equitable bioinformatics and inclusive education together around what an analysis can overlook. The robotics observation gives that planning question a classroom application. |
-| <a id="item-50"></a>**50** | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | PDF | Docs 1, 2<br>PDF 1 | The six educational branches connect preparation, design and practice across the ten proficiencies. The feedback loop returns each teaching decision to what the learner can add or correct. |
+| <a id="item-50"></a>**50** | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | Markdown | Docs 1, 2<br>PDF 1 | The six educational branches connect preparation, design and practice across the ten proficiencies. The feedback loop returns each teaching decision to what the learner can add or correct. |
 
 ## Supplementary academic work
 

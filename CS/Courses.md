@@ -36,7 +36,7 @@ Use the course codes in the page footers to locate the corresponding course in t
 
 <a id="ref-310"></a>
 
-[EDE498A · Integrating Computer Science Standards across the Curriculum](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/registry/course-catalogue.md?plain=1#L22)
+[EDE498A · Integrating Computer Science Standards across the Curriculum A](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/registry/course-catalogue.md?plain=1#L22)
 
 <a id="ref-311"></a>
 

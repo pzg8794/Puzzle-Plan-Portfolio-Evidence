@@ -8,7 +8,7 @@ The linked titles open the cited academic works or their publisher records. Acce
 
 <a id="ref-250"></a>
 
-*AI ethics in healthcare: Critical analysis of diagnostic algorithms* · EDE484A case for critique. Authorship unresolved. Restricted.
+*AI ethics in healthcare: Critical analysis of diagnostic algorithms* · EDE484A case for critique. [Case text · TXT, authorship unresolved](https://drive.google.com/file/d/1M9d5Ovi0S2MvIqeeXxhX7GhiQlutdkQb/view).
 
 <a id="ref-251"></a>
 
@@ -28,7 +28,7 @@ CAST. (2024). [Universal Design for Learning guidelines](https://udlguidelines.c
 
 <a id="ref-255"></a>
 
-*Explaining when code runs* · Private classroom exchange.
+*Explaining when code runs* · Private classroom exchange. [Related classroom excerpt · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260318-grade-4-turtle-rescue.md#t-001239).
 
 <a id="ref-256"></a>
 
@@ -44,7 +44,7 @@ Computer Science Teachers Association. (2026). [2026 CSTA PK–12 computer scien
 
 <a id="ref-259"></a>
 
-*Robotics and routines* · Private observation memo. [Related journal excerpt on interpreting behavior in robotics, p. 3](https://github.com/pzg8794/EDE448-module1-Introduction_to-Autism_and_Other_Complex_Support_Need/blob/9d5d5324110ff6a7e4a761de80f5aadf8df1cd1b/readers/EDE448-module-1-developmental-differences-excerpt.pdf#page=3).
+*Robotics and routines* · Anonymized observation memo. [Related journal excerpt on interpreting behavior in robotics, p. 3](https://github.com/pzg8794/EDE448-module1-Introduction_to-Autism_and_Other_Complex_Support_Need/blob/9d5d5324110ff6a7e4a761de80f5aadf8df1cd1b/readers/EDE448-module-1-developmental-differences-excerpt.pdf#page=3). [Observation memo · MD](https://drive.google.com/file/d/1qGPngorrE4GDnI5xe3R7aouEmg7PhOwD/view).
 
 <a id="ref-260"></a>
 
@@ -60,7 +60,7 @@ Flynn, S. (2024). [Critical disability studies and the affirmative non-tragedy m
 
 <a id="ref-263"></a>
 
-*RNA Bias Detection Lab* · EDE498A lesson and implementation guide. [Related design reflection, p. 2](https://github.com/pzg8794/EDE498A-RNA-Bias-Detection-Reflection/blob/439e7b69928b44dbd3786cc190c3859a8e5e6a8f/readers/EDE498A-asynchronous-activity-reflection.pdf#page=2).
+*RNA Bias Detection Lab* · EDE498A lesson and implementation guide. [Related design reflection, p. 2](https://github.com/pzg8794/EDE498A-RNA-Bias-Detection-Reflection/blob/439e7b69928b44dbd3786cc190c3859a8e5e6a8f/readers/EDE498A-asynchronous-activity-reflection.pdf#page=2). [Implementation guide · PDF](https://drive.google.com/file/d/1x6uqH51l2N5UTXnjfR-zKVFa-3xqIKR5/view).
 
 <a id="ref-264"></a>
 
@@ -70,7 +70,7 @@ Flynn, S. (2024). [Critical disability studies and the affirmative non-tragedy m
 
 <a id="ref-265"></a>
 
-*From “Problem Student” to Contextual Learner* · EDU442 paper on bias in interpreting classroom observations. Course paper omitted for privacy.
+*From “Problem Student” to Contextual Learner* · EDU442 paper on bias in interpreting classroom observations. Course paper omitted for privacy. [Related bias paper · distinct PDF](https://drive.google.com/file/d/1BCawSaTVRlPuv4LY5iXedz4xGOzyIIPJ/view).
 
 <a id="ref-266"></a>
 
@@ -86,7 +86,7 @@ González, N., Moll, L. C., & Amanti, C. (Eds.). (2005). [Funds of knowledge: Th
 
 <a id="ref-269"></a>
 
-*JavaScript functions and inputs* · Private classroom lesson.
+*JavaScript functions and inputs* · Private classroom lesson. [Lesson excerpt · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260508-grade-5-javascript-functions-parameters.md#t-000000).
 
 <a id="ref-270"></a>
 
@@ -94,7 +94,7 @@ Karten, T. J. (2021). [Inclusion strategies and interventions, second edition: S
 
 <a id="ref-271"></a>
 
-*LEGO word wall* · Private discussion of a prototype.
+*LEGO word wall* · Private discussion of a prototype. [Discussion excerpt · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260212-grade-1-lego-wall.md#t-000034).
 
 <a id="ref-272"></a>
 
@@ -152,7 +152,7 @@ Paris, D., & Alim, H. S. (2014). [What are we seeking to sustain through cultura
 
 <a id="ref-285"></a>
 
-*Research paper topics: Integrating equitable bioinformatics with inclusive education* · Research proposal. [Related reflection on RNA analysis, p. 2](https://github.com/pzg8794/EDE477-Science_Experience_Reflection-Journal/blob/d6efbe34fe0ed3214ef4aaad7fdb3fc218ffc8da/readers/EDE477-science-experience-reflection.pdf#page=2).
+*Research paper topics: Integrating equitable bioinformatics with inclusive education* · Research proposal. [Related reflection on RNA analysis, p. 2](https://github.com/pzg8794/EDE477-Science_Experience_Reflection-Journal/blob/d6efbe34fe0ed3214ef4aaad7fdb3fc218ffc8da/readers/EDE477-science-experience-reflection.pdf#page=2). [Research proposal · PDF](https://docs.google.com/document/d/1-nq7yNRULRR0MRESSOHWBmL-xcnN8F9V8Im45dctAOk/export?format=pdf).
 
 <a id="ref-286"></a>
 
@@ -176,33 +176,33 @@ Shulman, L. S. (1986). [Those who understand: Knowledge growth in teaching](http
 
 <a id="ref-291"></a>
 
-Sphero. (n.d.). *Events*. Sphero Edu programming wiki.
+Sphero. (n.d.). *Events*. Sphero Edu programming wiki. [Official guide · web](https://sites.google.com/sphero.com/sphero-edu-javascript-wiki/events).
 
 <a id="ref-292"></a>
 
-*Sphero light-sensor programming* · Connecting the robot and building a response. Private lesson.
+*Sphero light-sensor programming* · Connecting the robot and building a response. Private lesson. [Lesson excerpt · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260303-grade-4-event-sensors.md#t-000000).
 
 <a id="ref-293"></a>
 
-*Sphero light-sensor programming* · Light thresholds and events. Private lesson.
+*Sphero light-sensor programming* · Light thresholds and events. Private lesson. [Lesson excerpt · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-sphero-class-review.md#t-001351).
 
 <a id="ref-294"></a>
 
-*Sphero loops* · Private classroom observation.
+*Sphero loops* · Private classroom observation. [Classroom excerpt · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260227-grade-3-sphero-loops.md).
 
 <a id="ref-295"></a>
 
-*Square paths and maze navigation* · Private Sphero lesson.
+*Square paths and maze navigation* · Private Sphero lesson. [Classroom excerpt · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-square-maze.md).
 
 ## Page 34
 
 <a id="ref-296"></a>
 
-*Debugging a square and investigating collisions* · Private co-taught Sphero lesson.
+*Debugging a square and investigating collisions* · Private co-taught Sphero lesson. [Co-taught lesson excerpt · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260313-grade-5-sphero-events-and-minecraft.md#t-001443).
 
 <a id="ref-297"></a>
 
-*Work Reuse Matrix* (Version 2.0) · Planning document. [Related journal excerpt on adaptation, p. 3](https://github.com/pzg8794/EDE484A-Module-1-Reflective-Journal/blob/2c9b91d011289e9d293ce7a2238f4fab62a8ffda/readers/EDE484A-module-1.pdf#page=3).
+*Work Reuse Matrix* (Version 2.0) · Planning document. [Related journal excerpt on adaptation, p. 3](https://github.com/pzg8794/EDE484A-Module-1-Reflective-Journal/blob/2c9b91d011289e9d293ce7a2238f4fab62a8ffda/readers/EDE484A-module-1.pdf#page=3). [Planning matrix · MD](https://drive.google.com/file/d/1VhrSSYmLXuFtjmKra9IOpyjlMox15YT3/view).
 
 <a id="ref-298"></a>
 

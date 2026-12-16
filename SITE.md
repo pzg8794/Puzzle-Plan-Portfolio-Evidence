@@ -1,0 +1,46 @@
+# The Puzzle Plan reader guide
+
+[Education, literacy and inclusion](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/) brings together two public companions to Piter García’s teaching portfolios. Both follow the same six educational branches. The proficiencies and section numbers belong to their respective manuscripts.
+
+| Start with | Follow the teaching decision | Open the materials |
+|---|---|---|
+| [Computer Science and Inclusion](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/) | [P3 · Learning Environments](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#P3) | Compare a sampling activity with the group’s initial and revised models, the showcase and participant feedback. |
+| [Digitally-Rich Teaching](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/) | [§2.3 · Purposeful technology and accessible representation](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#2.3) | Try the bit cards, then open the lesson design and the classroom excerpts. The interactive example illustrates a proposed revision. |
+| [Search both collections](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/#library) | [Access notes](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/#library?view=scope) | Filter by portfolio, section, printed page and format. Use the files view for additional work and alternate media viewers. |
+
+## How to read the evidence
+
+A number such as [CS #37](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#item-37) identifies one entry within one portfolio. A file may support several entries. Page numbers in the search refer to printed manuscript pages. The files view uses the page span of the section for supplementary materials. Locators on a file link refer to the artifact itself. Some browser viewers open a PDF at the beginning, so the page label remains visible. A public excerpt contains only the selected part of a longer original.
+
+| Coverage | CS and Inclusion | Digitally-Rich Teaching |
+|---|---:|---:|
+| Sections with their own reading paths | 18 | 14 |
+| Numbered records with a public artifact | 49 of 55 | 37 of 39 |
+| In-text evidence markers mapped | 182 | 112 |
+| Numbered footer occurrences mapped | 142 | 105 |
+| Reference entries indexed | 52 | 7 |
+| Course entries indexed | 13 | 16 |
+
+The public collection identifies the scope of each edition. CS #39 covers school materials without verified public originals. CS #46–48 belong to authorized program review. CS #51–52 are navigation aids. OT3 #28 is a restricted presentation. The report in #21 is a separate work. OT3 #39 identifies practicum context. The CS reference list also identifies seven entries without public copies and a classroom exchange for which only a related reflection is available.
+
+## Maintaining the reader
+
+GitHub Pages serves the `docs` directory of the default branch. No external build service, database or tracking script is required. The section pages in [CS](CS/README.md) and [OT3](OT3/README.md) own the public artifact links. The two `evidence.json` files carry their order, cross-references, summaries and access notes into the sites. Each site includes an HTML fallback for readers without JavaScript. Keep the existing identifiers stable for links from printed work.
+
+1. Review the relevant public edition and its reuse permissions. Keep personal records and unredacted material outside this collection.
+2. Update the section page, its entry in the corresponding site data and the fallback links in the same change. Source indexes in the JSON are zero-based. Numbered entries follow the manuscript.
+3. Run `python3 -B tools/check_site.py` from the repository root. It checks the section links, public file coverage, keys and fallback HTML. Check remote availability and read the relevant passage separately.
+4. Preview with `python3 -m http.server --bind 127.0.0.1 --directory docs`. Check desktop and mobile reading order, keyboard navigation, the public viewer and the limits of each source. Stop the preview server afterward.
+
+## Optional links for Overleaf
+
+Use the existing hyperlink package. A section fragment in a LaTeX URL needs an escaped number sign.
+
+```latex
+\href{https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/}{Computer Science and Inclusion evidence}
+\href{https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/\#P3}{P3 evidence}
+\href{https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/}{Digitally-Rich Teaching evidence}
+\href{https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/\#2.3}{Section 2.3 evidence}
+\href{https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/}{The Puzzle Plan}
+```
+

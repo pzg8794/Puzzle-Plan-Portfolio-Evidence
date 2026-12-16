@@ -1,0 +1,229 @@
+'use strict';
+const main = document.querySelector('main'), key = document.body.dataset.site;
+const home = key==='home', cs = key==='cs', base=home?'./':'../';
+const git='https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/main/';
+const branches=['Human development, identity and inclusion','Language, literacy and cultural responsiveness','Inclusive instructional design and assessment','Computer science, STEM and ethical digital pedagogy','Clinical practice, collaboration and community','Professional identity, reflection and advocacy'];
+const short=['Identity','Literacy','Design','Computing','Practice','Advocacy'];
+const questions=['Whose thinking is easiest to miss?','How can learners make their ideas understood?','What would count as evidence of understanding?','What do our tools reveal and what can they hide?','Who gets to decide what the team tries next?','How does listening change a teacher’s decision?'];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uniq=a=>Array.from(new Set(a));
+const byId=(d,id)=>d.sections.find(x=>x.id===id);
+const pgs=f=>f==='i'?'p. i':(String(f).includes('–')?'pp. ':'p. ')+f;
+const label=(d)=>d.portfolio==='CS'?'CS & Inclusion':'Digitally-Rich Teaching';
+const goto=(d,id)=>(home?d.portfolio.toLowerCase()+'/':'')+'#'+id;
+const tag=(id)=>/^2\./.test(id)?'§'+id:id;
+const pill=(d,id)=>'<a class="pill" href="'+goto(d,id)+'">'+esc(tag(id))+'</a>';
+const title=s=>'<span class="kicker">'+esc(s)+'</span>';
+const arrow='<span class="arr" aria-hidden="true">→</span>';
+const link=(url,txt,clazz='action')=>'<a class="'+clazz+'" href="'+esc(url)+'">'+esc(txt)+arrow+'</a>';
+const chapter=(n)=>'<span class="piece" aria-hidden="true">'+esc(tag(n))+'</span>';
+let docs=[],doc;
+function locator(url){
+ const hash=url.split('#')[1]||'';
+ if(hash.startsWith('page='))return 'p. '+hash.slice(5);
+ if(/^L\d/.test(hash))return hash.replaceAll('-L','–').replace('L','l. ');
+ if(/^t-\d{6}/.test(hash))return hash.slice(2,8).match(/../g).join(':');
+ return hash?hash.replace(/^\d+-/,'').replaceAll('-',' ').slice(0,64):'';
+}
+function file(d,i){
+ const f=d.sources[i],loc=locator(f.url),format=f.format==='TEX'?'LaTeX':f.format;
+ const txt=f.title.replace(/ · (?:p\. |lines? )\d+[–\d]*$/,'');
+ return '<a class="file" href="'+esc(f.url)+'" target="_blank" rel="noopener noreferrer"><span class="format">'+esc(format)+'</span><span>'+esc(txt)+(loc?' <b>'+esc(loc)+'</b>':'')+'</span><span class="out" aria-label="opens in new tab">↗</span></a>';
+}
+function files(d,arr){return '<div class="files">'+uniq(arr).map(i=>file(d,i)).join('')+'</div>'}
+function intro(k,h,p){
+ return '<div class="intro"><div>'+title(k)+'<h2>'+esc(h)+'</h2></div><p>'+esc(p)+'</p></div>';
+}
+function crumbs(d,extra=''){
+ return '<div class="crumb"><a href="'+base+'">Portfolios</a>'+(d?' <span>/</span> <a href="#start">'+esc(label(d))+'</a>':'')+(extra?' <span>/</span> '+esc(extra):'')+'</div>';
+}
+function quiz(){
+ return '<div class="bits">'+title('Binary Literacy · try the lesson')+'<div class="sum"><span>Five bits</span><strong id="sum">13</strong></div><div class="weights">'+[16,8,4,2,1].map((n,i)=>'<button data-weight="'+n+'" aria-label="Place value '+n+'" aria-pressed="'+(!!(n&13))+'"><small>'+n+'</small><span>'+(n&13?1:0)+'</span></button>').join('')+'</div><p aria-live="polite" id="expr">01101 = 8 + 4 + 1 = 13</p><p class="hint">What changes when you switch off eight? Can you make 13 another way with these same five places?</p><div class="controls"><button id="reset">Reset to 13</button><a href="'+(home?'ot3/':cs?'../ot3/':'')+'#2.3">Read §2.3 →</a></div></div>';
+}
+function bindQuiz(){
+ const btn=[...main.querySelectorAll('[data-weight]')];
+ const update=v=>{
+  btn.forEach(b=>{const on=!!(v&+b.dataset.weight);b.setAttribute('aria-pressed',on);b.lastElementChild.textContent=+on});
+  document.querySelector('#sum').textContent=v;
+  const vals=btn.map(b=>+b.dataset.weight).filter(x=>v&x);
+  document.querySelector('#expr').textContent=v.toString(2).padStart(5,'0')+' = '+(vals.length>1?vals.join(' + ')+' = ':'')+v;
+ };
+ btn.forEach(b=>b.onclick=()=>update(Number(document.querySelector('#sum').textContent)^Number(b.dataset.weight)));
+ if(btn.length)document.querySelector('#reset').onclick=()=>update(13);
+}
+const photos=[
+ ['lego-sail-car-assembly.jpg','P8','Fitting the sail','LEGO sail cars','How can a teacher help without taking over?'],
+ ['bee-route-direction-cards.jpg','P7','Predicting a turn','Block Coding with Bees','Which way will the bee face after this command?'],
+ ['03-microscope-view.jpg','P3','Investigating a sample','Invisible Invaders','How can a team share the work of observing?'],
+ ['squishy-circuits-airplane.jpg','P8','Testing a connection','Squishy Circuits','What will the builders test next?']
+];
+const mediaFile=(d,n)=>d.sources.find(s=>s.url.endsWith('/'+n));
+function heroPhoto(d){
+ return '<figure class="feature"><div id="scene"></div><div class="turn"><button aria-label="Previous classroom photograph" id="prev">←</button><span id="position"></span><button aria-label="Next classroom photograph" id="next">→</button></div></figure>';
+}
+function bindPhoto(){
+ if(!document.querySelector('#scene'))return;
+ let j=0;
+ const set=n=>{
+  j=(n+photos.length)%photos.length;
+  let [name,section,alt,topic,prompt]=photos[j],f=mediaFile(doc,name);
+  document.querySelector('#scene').innerHTML='<a href="#'+section+'"><img src="'+esc(f.url)+'" alt="'+esc(alt)+'"><figcaption aria-live="polite">'+title(section+' · '+topic)+'<strong>'+esc(prompt)+'</strong></figcaption></a>';
+  document.querySelector('#position').textContent=(j+1)+' / '+photos.length;
+ };
+ document.querySelector('#prev').onclick=()=>set(j-1);
+ document.querySelector('#next').onclick=()=>set(j+1);
+ set(0);
+}
+function chapterCard(p){
+ const id=p.id;
+ return '<a class="card b'+p.branches[0]+'" href="#'+id+'"><div class="row">'+chapter(id)+'<span class="sr">'+tag(id)+'</span><span class="meta">'+pgs(p.folio)+'</span>'+arrow+'</div><h3>'+esc(p.title)+'</h3><p>'+esc(p.lesson)+'</p><div class="tags">'+p.branches.map(i=>'<span>B'+i+' · '+short[i-1]+'</span>').join('')+'</div></a>';
+}
+function front(d){
+ return '<section class="supplement">'+intro('Read alongside the manuscript','From vision to exhibits','Open the introduction, supporting work, scholarship and course guide in their printed order.')+'<div class="list">'+d.sections.filter(s=>!d.primary.includes(s.id)).map(s=>'<a href="#'+s.id+'"><span class="meta">'+pgs(s.folio)+'</span><strong>'+esc(s.title)+'</strong>'+arrow+'</a>').join('')+'</div></section>';
+}
+function finder(b=0){
+ const sel=doc.primary.map(id=>byId(doc,id)).filter(p=>!b||p.branches.includes(b));
+ return '<div class="tabs" role="group" aria-label="Filter by educational branch">'+['All',...short].map((s,i)=>'<button aria-pressed="'+(i===b)+'" data-branch="'+i+'">'+(i?'B'+i+' · ':'')+s+'</button>').join('')+'</div><div class="branch-intro" aria-live="polite">'+(b?'<strong>'+esc(branches[b-1])+'</strong> '+esc(questions[b-1]):'')+'</div><div class="cards">'+sel.map(chapterCard).join('')+'</div>';
+}
+function dashboard(){
+ const d=doc;
+ main.innerHTML='<section class="hero"><div>'+title(cs?'Portfolio I  /  Teacher preparation':'Portfolio II  /  OT3')+'<h1>'+(cs?'Computer Science <br><em>&amp; Inclusion</em>':'Digitally-Rich <br><em>Teaching</em>')+'</h1><p>'+(cs?'What can a teacher learn from a wrong turn? Follow Piter García from a robot’s first square to the decisions learners make for themselves.':'How does a tool change whose thinking a teacher can see? Follow a prediction from a planning sheet to a program, a conversation and an assessment.')+'</p><div class="actions">'+link('#'+d.primary[0],cs?'Begin with P1':'Begin with §2.1')+link('#library','Explore evidence','quiet')+'</div></div>'+(cs?heroPhoto(d):quiz())+'</section>'+
+ '<nav class="stats" aria-label="Browse this portfolio">'+[[d.primary.length,cs?'Proficiencies':'Core sections','#chapters'],[d.records.length,'Evidence entries','#library'],[d.refs.length,'References','#References'],[d.courses.length,'Courses','#Courses']].map(([n,s,u])=>'<a href="'+u+'"><strong>'+n+'</strong>'+s+arrow+'</a>').join('')+'</nav>'+
+ '<section id="chapters">'+intro('Reading path',cs?'Ten teaching proficiencies':'Five connected questions','Read in sequence or choose a branch of the Puzzle Plan to follow one idea across lessons.')+'<div id="finder">'+finder()+'</div></section>'+front(d);
+ const f=document.querySelector('#finder');
+ f.onclick=e=>{const btn=e.target.closest('[data-branch]');if(!btn)return;f.innerHTML=finder(+btn.dataset.branch);f.querySelector('[data-branch="'+btn.dataset.branch+'"]').focus({preventScroll:true})};
+ bindPhoto();bindQuiz();
+}
+function gallery(d,p){
+ const rows=p.links.map(i=>d.sources[i]).filter(s=>s.url.startsWith('https://raw.githubusercontent.com/')&&['JPG','MP4'].includes(s.format));
+ if(!rows.length)return '';
+ return '<section class="media">'+intro('Classroom archive',p.id==='P3'?'Five days at Invisible Invaders':'A closer look',p.id==='P3'?'July 24–30 · Five photographs and four silent clips. The final showcase is documented by a photograph and transcript.':'Photographs show the materials and arrangements learners used. A still image cannot establish how a team reached its decision.')+'<div class="media-grid">'+rows.map(s=>{
+  const alt=esc(s.title),url=esc(s.url),day=p.id==='P3'?'Day '+Number(s.url.split('/').pop().slice(0,2))+' · ':'';
+  return '<figure>'+(s.format==='MP4'?'<video controls muted playsinline preload="metadata" aria-label="'+alt+' · no audio" src="'+url+'"></video>':'<a href="'+url+'" target="_blank" rel="noopener"><img loading="lazy" alt="'+alt+'" src="'+url+'"></a>')+'<figcaption>'+title(day+s.format)+'<a href="'+url+'" target="_blank" rel="noopener">'+alt+' ↗</a></figcaption></figure>';
+ }).join('')+'</div></section>';
+}
+function record(d,r){
+ return '<article class="record"><div class="n"><a title="Link to this entry" href="'+goto(d,'item-'+r.id)+'">#'+r.id+'</a></div><div><div class="meta">'+esc(label(d))+' · '+(r.pages.length>1?'pp. ':'p. ')+esc(r.pages.join(', '))+'</div><h3>'+esc(r.title)+'</h3>'+(r.status||r.edition?'<span class="flag">'+esc(r.status||r.edition)+'</span>':'')+'<p>'+esc(r.note)+'</p><div class="pills">'+r.sections.map(id=>pill(d,id)).join('')+'</div></div>'+files(d,r.links)+'</article>';
+}
+function bySection(d,s){
+ const seen=new Set();
+ let markup='';
+ const items=s.id==='Courses'?d.courses:s.id==='References'?d.refs:[];
+ for(const r of items){
+  markup+='<article class="ref" id="ref-'+r.id+'"><div>'+title(pgs(r.folio))+'<p>'+esc(r.title)+'</p>'+(r.match?'<small>'+esc(r.match)+'</small>':'')+'</div>'+(r.links.length?files(d,r.links):'<span class="flag">Public edition unverified</span>')+'</article>';
+  r.links.forEach(i=>seen.add(i));
+ }
+ const parts=s.parts.filter(p=>p.prompt||p.numbers.length||p.links.length);
+ if(parts.length)markup+='<div class="parts">'+parts.map((p,j)=>{
+  p.links.forEach(i=>seen.add(i));
+  return '<article id="part-'+(j+1)+'"><div><h3><a href="#'+s.id+'/part-'+(j+1)+'">'+esc(p.h)+'</a></h3>'+(p.prompt?'<p>'+esc(p.prompt)+'</p>':'')+'<div class="pills">'+p.numbers.map(n=>'<a class="pill" href="#item-'+n+'">#'+n+'</a>').join('')+'</div></div>'+files(d,p.links)+'</article>';
+ }).join('')+'</div>';
+ const more=s.links.filter(i=>!seen.has(i));
+ return markup+(more.length?'<h3 class="extra">'+(seen.size?'Additional materials':'Files and passages')+'</h3><div class="more">'+files(d,more)+'</div>':'');
+}
+function chapterView(s){
+ const d=doc,idx=d.sections.indexOf(s),next=d.sections[idx+1],prev=d.sections[idx-1],primary=d.primary.includes(s.id);
+ const meta=[primary?tag(s.id):'',pgs(s.folio)].filter(Boolean).join('   /   ');
+ const records=uniq(s.numbers).map(n=>d.records[n-1]);
+ const nav='<nav class="pager" aria-label="Section pagination"><a href="#'+(prev?prev.id:'start')+'">← '+esc(prev?prev.title:'Portfolio')+'</a>'+link(next?'#'+next.id:'#start',next?next.title:'Back to portfolio','quiet')+'</nav>';
+ main.innerHTML=crumbs(d,tag(s.id))+'<section class="lead">'+title(meta)+'<h1>'+esc(s.title)+'</h1><div class="pills">'+s.branches.map(n=>'<a href="'+base+'#B'+n+'" class="pill">B'+n+' · '+esc(short[n-1])+'</a>').join('')+'</div></section>'+
+ (s.lesson?'<section class="story"><div>'+title(s.lesson)+'<h2>'+esc(s.question)+'</h2>'+link('#'+s.id+'/materials','Jump to evidence','quiet')+'</div><div>'+s.paragraphs.map(t=>'<p>'+esc(t)+'</p>').join('')+'</div></section>':'')+
+ (s.id==='2.3'||s.id==='P4'?'<div class="activity"><div>'+title('Teaching demonstration')+'<h2>One pattern, several ways to find it</h2><p>Make thirteen by switching on eight, four and one. Now work backwards from thirty-one. Which two positions will you turn off? The sequence of choices can change while the final pattern stays the same.</p></div>'+quiz()+'</div>':'')+
+ (['P3','P7','P8'].includes(s.id)?gallery(d,s):'')+
+ '<section id="materials">'+intro('The evidence',s.id==='Courses'?'Course guide':s.id==='References'?'Works and reader editions':'Read the source material','File labels show the format. Numbers beginning with # correspond to the manuscript’s evidence footers. Files open in a new tab.')+bySection(d,s)+'</section>'+
+ (records.length?'<details class="numbered"><summary>Numbered evidence and related readings ('+records.length+')</summary>'+records.map(r=>record(d,r)).join('')+'</details>':'')+
+ (s.connection?'<aside class="connect">'+title('Connecting the pieces')+'<p>'+esc(s.connection)+'</p></aside>':'')+
+ '<div class="actions">'+link(git+d.portfolio+'/'+s.id+'.md','Source notes on GitHub','quiet')+link('#library','Search all evidence','quiet')+'</div>'+nav;
+ bindQuiz();
+}
+
+function library(){
+ const formats=uniq(docs.flatMap(d=>d.sources.map(s=>s.format))).sort();
+ const opt=(v,t)=>'<option value="'+esc(v)+'">'+esc(t)+'</option>';
+ const filters=new URLSearchParams(location.hash.split('?')[1]||'');
+ main.innerHTML=crumbs(doc,'Evidence library')+'<section class="lead">'+title(home?'Both portfolios':label(doc))+'<h1>Evidence library</h1><p>Look up a footer number or printed page, or search across individual files and passages. Each portfolio has its own numbering.</p></section>'+
+ '<form id="search"><label>Search evidence<input type="search" name="q" placeholder="e.g. Minecraft, #37, transcript"></label><label>Portfolio or section<select name="section"><option value="">All sections</option>'+docs.map(d=>'<optgroup label="'+esc(label(d))+'">'+(home?opt(d.portfolio,label(d)):'')+d.sections.map(p=>opt(d.portfolio+'/'+p.id,(d.primary.includes(p.id)?tag(p.id)+' · ':'')+p.title)).join('')+'</optgroup>').join('')+'</select></label><label>Printed page<input name="page" placeholder="e.g. 8"></label><label>File type<select name="type"><option value="">All types</option>'+formats.map(v=>opt(v,v)).join('')+'</select></label><button type="reset">Clear</button></form>'+
+ '<div class="tabs" id="modes" role="group" aria-label="Evidence view"><button data-mode="numbers">Numbered entries</button><button data-mode="all">All files & passages</button><button data-mode="media">Photos & videos</button><button data-mode="scope">Access notes</button></div><p class="meta" role="status" id="count"></p><div id="results"></div>';
+ const form=document.querySelector('#search');
+ for(const f of form.elements)if(f.name&&filters.has(f.name))f.value=filters.get(f.name);
+ let mode=filters.get('view')||'numbers';
+ if(!['numbers','all','media','scope'].includes(mode))mode='numbers';
+ function run(){
+  const data=new FormData(form),q=data.get('q').trim().toLowerCase(),sec=data.get('section')||'',pg=data.get('page').trim().toLowerCase(),format=data.get('type');
+  const params=new URLSearchParams();for(const [k,v] of data)if(v)params.set(k,v);
+  if(mode!=='numbers')params.set('view',mode);
+  history.replaceState(null,'','#library'+(params.size?'?'+params:''));
+  for(const b of main.querySelectorAll('[data-mode]'))b.setAttribute('aria-pressed',mode===b.dataset.mode);
+  let rows=[],num=/^#?\d+$/.test(q)?Number(q.replace('#','')):null;
+  const match=s=>!q||q.split(/\s+/).every(w=>s.toLowerCase().includes(w));
+  for(const d of docs){
+   if(sec&&sec.split('/')[0]!==d.portfolio)continue;
+   const s=sec.split('/')[1];
+   const entryText=r=>[r.title,r.note,r.status,r.edition,r.sections.join(' ')].join(' ');
+   if(mode==='numbers'||mode==='scope'){
+    for(const r of d.records){
+     if((s&&!r.sections.includes(s))||(pg&&!r.pages.includes(pg))||(format&&!r.links.some(i=>d.sources[i].format===format))||(mode==='scope'&&!r.status))continue;
+     if(num?num!==r.id:!match(entryText(r)+' '+r.links.map(i=>d.sources[i].title+' '+d.sources[i].format).join(' ')))continue;
+     rows.push(record(d,format?{...r,links:r.links.filter(i=>d.sources[i].format===format)}:r));
+    }
+   }else{
+    for(const [i,f] of d.sources.entries()){
+     if((mode==='media'&&!['MP4','JPG'].includes(f.format))||(format&&f.format!==format))continue;
+     const sections=d.sections.filter(a=>a.links.includes(i));
+     const records=d.records.filter(r=>r.links.includes(i));
+     if(s&&!sections.some(a=>a.id===s))continue;
+     if(pg&&!records.some(r=>r.pages.includes(pg))&&!sections.some(a=>{const [l,h]=a.folio.split('–');return pg===l||(+pg>=+l&&+pg<=+h)}))continue;
+     const text=[f.title,f.format,locator(f.url),...sections.map(a=>a.id),...records.map(entryText)].join(' ');
+     if(num?!records.some(r=>r.id===num):!match(text))continue;
+     rows.push('<article class="hit">'+file(d,i)+'<div>'+title(label(d))+'<div class="pills">'+records.map(r=>pill(d,'item-'+r.id).replace('>item-','>#')).join('')+sections.map(a=>pill(d,a.id)).join('')+'</div></div></article>');
+    }
+   }
+  }
+  document.querySelector('#count').textContent=rows.length+' '+(mode==='all'||mode==='media'?'file or passage links · page filter includes the full section':'evidence entries · page filter follows printed footers');
+  document.querySelector('#results').innerHTML=rows.join('')||'<div class="empty"><h3>No matches in this view</h3><p>Try a different search or open All files &amp; passages for supplementary work.</p></div>';
+ }
+ form.oninput=e=>{if(e.target.name==='type'&&e.target.value&&mode==='numbers')mode='all';run()};form.onsubmit=e=>e.preventDefault();
+ form.onreset=()=>{mode='numbers';setTimeout(run,0)};
+ document.querySelector('#modes').onclick=e=>{if(e.target.dataset.mode){mode=e.target.dataset.mode;run()}};
+ run();
+}
+function hub(b=1){
+ const [a,z]=docs;
+ const example=mediaFile(a,'bee-route-direction-cards.jpg');
+ const sail=mediaFile(a,'lego-sail-car-assembly.jpg');
+ const camp=mediaFile(a,'05-protect-the-sea.jpg');
+ const cell=(d,t,ex,section)=>'<a class="portal" href="'+goto(d,'start')+'">'+title(d===a?'Portfolio I · Ten proficiencies':'Portfolio II · Five sections')+'<h2>'+esc(t)+'</h2><p>'+esc(ex)+'</p><strong>'+section+arrow+'</strong></a>';
+ main.innerHTML='<section class="hero hub"><div>'+title('Piter García  /  Teaching portfolios')+'<h1>Education, literacy <br><em>&amp; inclusion</em></h1><p>What might a learner already understand that a finished assignment leaves out? The Puzzle Plan brings computer science, classroom observation and learners’ own explanations together to answer that question.</p><div class="actions">'+link('cs/','CS & Inclusion')+link('ot3/','Digitally-Rich Teaching','quiet')+'</div></div><div class="collage">'+
+ [[sail,'P8','LEGO sail cars'],[camp,'P3','Invisible Invaders'],[example,'P7','Block Coding with Bees']].map(([f,id,t])=>'<a href="cs/#'+id+'"><img src="'+esc(f.url)+'" alt="'+esc(f.title)+'"><span>'+esc(t)+' ↗</span></a>').join('')+'</div></section>'+
+ '<section class="portals">'+cell(a,'Computer Science and Inclusion','Follow a learner’s explanation across a robot maze, a camp investigation and a team design challenge. Examine how Piter adjusts instruction while protecting the learner’s choices.','Explore Portfolio I')+cell(z,'Digitally-Rich Teaching','Trace what changes when a drawing becomes a program or when a teacher interprets an automated result. Try the five-bit lesson and examine its revision.','Explore Portfolio II')+'</section>'+
+ '<section id="branches">'+intro('The Puzzle Plan','Six educational branches','Each branch connects a question about teaching to examples in both portfolios. Select a branch to compare the lessons.')+
+ '<div class="branch-map"><div>'+branches.map((n,i)=>'<a href="#B'+(i+1)+'" class="branch b'+(i+1)+'" '+(b===i+1?'aria-current="true"':'')+'>'+chapter('B'+(i+1))+esc(n)+arrow+'</a>').join('')+'</div><div class="branch-work">'+title('B'+b+'  /  '+short[b-1])+'<h2>'+esc(questions[b-1])+'</h2>'+docs.map(d=>'<h3>'+esc(label(d))+'</h3>'+d.sections.filter(s=>s.branches.includes(b)).map(s=>link(goto(d,s.id),tag(s.id)+' · '+s.lesson,'path')).join('')).join('')+'</div></div></section>'+
+ '<section class="reading">'+title('A path across both portfolios')+'<h2>Who gets to explain the first turn?</h2><p>Start with the <a href="cs/#P7">bee route in P7</a>. A partner’s prediction makes direction visible before either learner runs a command. In <a href="ot3/#2.1">OT3 §2.1</a>, a Minecraft sketch serves a similar purpose while the program loads. The <a href="cs/#P5">assessment tools in P5</a> take the comparison one step further. What question could a teacher ask to learn why a partner chose that particular move?</p>'+link('#library','Search both collections')+'</section>';
+}
+function render(initial=false){
+ const path=location.hash.slice(1).split('?')[0], [id,sub]=path.split('/');
+ if(id==='main'){main.focus();return}
+ let focus=null;
+ if(id==='library')library();
+ else if(home){
+  const isB=/^B[1-6]$/.test(id);
+  hub(isB?+id[1]:1);
+  if(isB)focus='branches';
+ }else if(/^item-\d+$/.test(id)&&doc.records[+id.slice(5)-1]){
+  const r=doc.records[+id.slice(5)-1];
+  main.innerHTML=crumbs(doc,'#'+r.id)+'<div class="lead">'+title('Evidence · '+tag(doc.portfolio))+'<h1>Entry '+r.id+'</h1></div>'+record(doc,r)+'<div class="actions">'+link('#library','Browse all evidence')+link('#start','Portfolio overview','quiet')+'</div>';
+ }else if(byId(doc,id)){
+  chapterView(byId(doc,id));focus=sub;
+ }else{
+  dashboard();if(id==='chapters')focus='chapters';
+ }
+ document.title=(main.querySelector('h1')?.innerText.replaceAll('\n',' ')||'Teaching portfolios')+' · The Puzzle Plan · Piter García';
+ if(!initial)main.focus({preventScroll:true});
+ if(focus&&document.getElementById(focus)){
+  const el=document.getElementById(focus);el.tabIndex=-1;el.focus({preventScroll:true});el.scrollIntoView();
+ }else scrollTo(0,0);
+}
+Promise.all((home?['cs/','ot3/']:['']).map(p=>fetch(p+'evidence.json').then(r=>{if(!r.ok)throw Error('Evidence unavailable');return r.json()}))).then(all=>{
+ docs=all;doc=home?null:docs[0];render(true);
+ window.addEventListener('hashchange',()=>render());
+}).catch(e=>{console.error(e);main.innerHTML='<section class="lead"><h1>Open the evidence archive</h1><p>The interactive collection could not load. The original files are still available through the GitHub edition.</p>'+link(git+'README.md','Open GitHub')+'</section>'});

@@ -6,6 +6,8 @@ Authorized reviewers can use the three original links on the program exhibits pa
 
 ## B.1 Basis of the evidence
 
+**Reading**  [Functions · MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions) · [Sphero Events · programming guide](https://sites.google.com/sphero.com/sphero-edu-javascript-wiki/events)
+
 Follow one lesson through two proficiencies to see why it raises different teaching questions.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
