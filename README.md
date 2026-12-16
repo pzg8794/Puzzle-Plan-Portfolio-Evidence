@@ -3,7 +3,7 @@
 **Piter García**<br>
 Computer science, inclusion and digitally-rich teaching
 
-A learner can trace a route correctly even when the program takes an extra step. What would I need to ask before I changed the lesson? These two portfolios follow that question from the learner’s idea to the next teaching decision.
+Original instructional designs, assessment tools, academic writing, timestamped classroom transcripts and anonymized media supporting the two portfolios. Artifact filenames below open the files directly.
 
 [Read the Puzzle Plan strategy](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/main/README.md)  ·  [Six educational branches](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/strategy/portfolio-strategy.md?plain=1#L14-L31)
 

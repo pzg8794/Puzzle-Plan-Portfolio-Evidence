@@ -77,7 +77,6 @@ Trace the contributions of unit design, a story lesson, camp revisions and pract
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
 | 15 | [Binary Literacy — From Bits to Cultural Communication.docx](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view) | Word (.docx) | Source file |
-| 15 | [Binary Literacy — From Bits to Cultural Communication.docx](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view) | Word (.docx) | Source file |
 | 3 | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source file |
 | 30 | [Invisible Invaders · post-camp revisions.pdf · p. 2](https://github.com/pzg8794/EDU486/blob/828e303c893b1801d356894d5094f9486cf956fc/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2) | PDF | Source file |
 
@@ -88,7 +87,7 @@ Select a filename to open its existing source. Access required or restricted ide
 | No. | Artifact — opens the file | Format | Portfolio page | What it supports |
 |:--|:--|:--|:--|:--|
 | <a id="item-3"></a>**3** | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | 24 | The planned EQUITAS lesson invites children to offer two interpretations of a fictional scene. Drawing, writing and bilingual sentence frames give them ways to explain which detail matters. |
-| <a id="item-15"></a>**15** | [Binary Literacy — From Bits to Cultural Communication.docx](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view)<br>[Binary Literacy — From Bits to Cultural Communication.docx](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view) | Word (.docx) | 24 | Follow the four-day plan from physical cards to Python and a partner explanation. Compare the closing prompt with the correction in A.6, where different strategies yield the same five-bit pattern. |
+| <a id="item-15"></a>**15** | [Binary Literacy — From Bits to Cultural Communication.docx](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view)| Word (.docx) | 24 | Follow the four-day plan from physical cards to Python and a partner explanation. Compare the closing prompt with the correction in A.6, where different strategies yield the same five-bit pattern. |
 | <a id="item-30"></a>**30** | [Invisible Invaders · post-camp revisions.pdf · p. 2](https://github.com/pzg8794/EDU486/blob/828e303c893b1801d356894d5094f9486cf956fc/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2) | PDF | 24 | The author helped plan and teach this camp. Requests for more microscope time led the author to reconsider how quickly groups should rotate through activities. |
 
 ## Supplementary academic work
