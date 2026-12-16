@@ -20,6 +20,7 @@ const chapter=(n)=>'<span class="piece" aria-hidden="true">'+esc(tag(n))+'</span
 let docs=[],doc;
 function locator(url){
  const hash=url.split('#')[1]||'';
+ if(url.includes('/activities/ede477-water/'))return '';
  if(hash.startsWith('page='))return 'p. '+hash.slice(5);
  if(/^L\d/.test(hash))return hash.replaceAll('-L','–').replace('L','l. ');
  if(/^t-\d{6}/.test(hash))return hash.slice(2,8).match(/../g).join(':');

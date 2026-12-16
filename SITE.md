@@ -14,6 +14,8 @@
 
 [Analysis](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/#analysis) checks the paper’s findings against the class data and compares two denominators from New York’s 2023–2025 school lead testing records. State results stay separate from the class CSV.
 
+Follow the investigation through [P4 · Measurements](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#P4), [P5 · Assessment](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#P5), [§2.3 · Representation](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#2.3) and [§2.5 · Judgment](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#2.5). These supplementary connections leave the manuscript evidence numbers unchanged.
+
 Open the [temperature table](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/#pg1), [sodium chloride table](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/#pg2), [paired readings](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/#pg12), [strip comparison](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/#pg13), [mean and median](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/#pg14) or [claim check](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/#pg15).
 
 Charts appear above the numeric tables. Use **Download figure (SVG)** for a 178 mm vector export with editable labels, a shape key, source and caption. All samples and Analysis share 17 measurement figures. The strip comparison adds an eight-panel school figure. Keep the original interval, recorded zeros and flagged temperature visible when reproducing these figures.
@@ -33,7 +35,7 @@ A number such as [CS #37](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Eviden
 | Reference entries indexed | 52 | 7 |
 | Course entries indexed | 13 | 16 |
 
-All 37 files in the public artifact collection appear in the two dashboards. The shared search lists 279 destinations across 180 source addresses. Separate passages, mirrors and public excerpts do not represent additional works.
+All 37 files in the public artifact collection appear in the two dashboards. The shared search lists 284 destinations across 181 source addresses. Separate passages, mirrors and public excerpts do not represent additional works.
 
 The public collection identifies the scope of each edition. CS #39 covers school materials without verified public originals. CS #46–48 belong to authorized program review. CS #51–52 are navigation aids. OT3 #28 is a restricted presentation. The report in #21 is a separate work. OT3 #39 identifies practicum context. The CS reference list also identifies four entries without public copies and a classroom exchange for which only a related reflection is available.
 
