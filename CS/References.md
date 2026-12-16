@@ -56,7 +56,7 @@ Computer Science Teachers Association. (2026). [2026 CSTA PK–12 computer scien
 
 <a id="ref-262"></a>
 
-Flynn, S. (2024). [Critical disability studies and the affirmative non-tragedy model: Presenting a theoretical frame for disability and child protection](https://api.openalex.org/works/W4225158364?select=title,biblio,doi). *Disability & Society, 39*(2), 269–290. Citation details only (JSON). Full text could not be verified without a security check.
+Flynn, S. (2024). [Critical disability studies and the affirmative non-tragedy model: Presenting a theoretical frame for disability and child protection](https://www.tara.tcd.ie/items/ff13380a-190a-44b3-9f38-c6cf5aca32c6). *Disability & Society, 39*(2), 269–290. Trinity College Dublin repository record. Manuscript download unverified.
 
 <a id="ref-263"></a>
 
