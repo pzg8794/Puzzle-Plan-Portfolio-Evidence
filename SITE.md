@@ -45,6 +45,12 @@ All 37 files in the public artifact collection appear in the two dashboards. The
 
 The public collection identifies the scope of each edition. CS #39 covers school materials without verified public originals. CS #46–48 belong to authorized program review. CS #51–52 are navigation aids. OT3 #28 is a restricted presentation. The report in #21 is a separate work. OT3 #39 identifies practicum context. The CS reference list also identifies four entries without public copies and a classroom exchange for which only a related reflection is available.
 
+## Signed-out access
+
+The December 16, 2026 check covered 286 destinations across 181 addresses. A link may lead to an abstract, a public excerpt, or a source passage. For PDFs, use the page number shown if the viewer opens on the first page. For the EDU442 HTML activity, the GitHub link opens the source lines for the discussion steps.
+
+The Flynn article in CS P2 and References links to citation metadata. The publisher and repository required security checks during testing. Full-text access remains unverified. Restricted exhibits and entries without public files are listed separately in the [access notes](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/#library?view=scope).
+
 ## Maintaining the reader
 
 GitHub Pages serves the `docs` directory of the default branch. No external build service, database or tracking script is required. The section pages in [CS](CS/README.md) and [OT3](OT3/README.md) own the public artifact links. The two `evidence.json` files carry their order, cross-references, summaries and access notes into the sites. Each site includes an HTML fallback for readers without JavaScript. Keep the existing identifiers stable for links from printed work.
