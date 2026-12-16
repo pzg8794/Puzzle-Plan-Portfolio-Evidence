@@ -29,4 +29,6 @@ jobs:
           echo "$RUNNER_TEMP/reader/bin" >> "$GITHUB_PATH"
       - name: Test public destinations without credentials
         if: "!cancelled() && steps.structure.outcome != 'skipped'"
+        env:
+          MAC_READER_V1: ${{ vars.MAC_READER_V1 }}
         run: xvfb-run -a python3 -B tools/check_access.py

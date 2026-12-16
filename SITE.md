@@ -72,6 +72,12 @@ The check compares the live CS and OT3 indexes with Git, deduplicates destinatio
 
 Missing or mislabeled Flynn and Wenner alternatives, invalid locators, confirmed broken destinations, login redirects, transport errors and invalid files fail the job. A new temporary signed-out Chrome profile checks each of the four previously flagged destinations and the Boise State download. It checks PDF text and page count, the NEA principles, the public abstract and the Trinity record. A fallback can cover its primary. Repeated browser 401, 404 or 410 responses on every route for a work fail the check. Challenges, timeouts and unexpected content remain inconclusive in the summary without alerting. For NYSED certificate error 60, the checker retries only that host with a temporary bundle after checking the GlobalSign intermediate fingerprint and trust chain. No system trust settings change. Check the job summary for outstanding uncertainty even on green runs. Flynn’s fallback covers only the abstract. Update PAIRS and its label and placement tests in tools/check_access.py when adding alternatives. The dated check above is a historical snapshot.
 
+### Signed-out Mac cross-check
+
+A user LaunchAgent runs a locally reviewed copy of tools/mac_reader.py and tools/check_access.py at 04:10 and 16:10 local time while logged in. It uses an isolated Python environment with Playwright 1.55.0, installed Chrome, pdftotext and authenticated gh. Each browser attempt uses a disposable signed-out profile. The agent never pulls code or accepts runner jobs. Refresh the local snapshot only after review.
+
+The next Actions run reads the MAC_READER_V1 repository variable. It contains only a Unix timestamp and outcome codes keyed by SHA-256 of the four public URLs. A matching result up to 24 hours old can resolve an inconclusive hosted probe. Missing, stale and unmatched results cannot establish access. The summary shows both observations. A verified abstract establishes abstract access only. Results never change the evidence files or their permissions.
+
 ## Maintaining the reader
 
 GitHub Pages serves the `docs` directory of the default branch. No external build service, database or tracking script is required. The section pages in [CS](CS/README.md) and [OT3](OT3/README.md) own the public artifact links. The two `evidence.json` files carry their order, cross-references, summaries and access notes into the sites. Each site includes an HTML fallback for readers without JavaScript. Keep the existing identifiers stable for links from printed work.

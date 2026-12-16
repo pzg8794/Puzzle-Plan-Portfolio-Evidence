@@ -191,11 +191,15 @@ def status_of(response):
     return ('failed' if code in (401, 404, 410) else 'unknown') + f': HTTP {code}'
 
 
-def browser_checks():
+def reader_id(url):
+    return hashlib.sha256(url.encode()).hexdigest()
+
+
+def browser_checks(targets=BROWSER, headless=False):
     from playwright.sync_api import sync_playwright, Error
     results = {}
     with sync_playwright() as pw:
-        for url, name in BROWSER.items():
+        for url, name in targets.items():
             attempts = []
             for attempt in range(2):
                 with tempfile.TemporaryDirectory(prefix='reader-') as profile:
@@ -205,7 +209,7 @@ def browser_checks():
                         'plugins': {'always_open_pdf_externally': True}
                     }))
                     context = pw.chromium.launch_persistent_context(
-                        profile, channel='chrome', headless=False, accept_downloads=True)
+                        profile, channel='chrome', headless=headless, accept_downloads=True)
                     try:
                         page = context.new_page()
                         page.set_default_timeout(35000)
@@ -224,6 +228,32 @@ def browser_checks():
             results[url] = result
             print(name, result, flush=True)
     return results
+
+
+def apply_mac(results):
+    notes = []
+    try:
+        payload = json.loads(os.environ.get('MAC_READER_V1', ''))
+        age = time.time() - int(payload['at'])
+        states = payload['results']
+        if not 0 <= age <= 86400 or not isinstance(states, dict):
+            raise ValueError()
+    except (KeyError, TypeError, ValueError, OverflowError):
+        return ['Mac report stale, invalid or unavailable. Using hosted checks only.']
+    notes.append(f'Mac report age: {int(age // 60)} minutes')
+    for url, hosted in results.items():
+        if url == BOISE:
+            continue
+        state = states.get(reader_id(url))
+        if state not in ('ok', 'failed', 'unknown'):
+            state = 'unavailable'
+        notes.append(f'{BROWSER[url]} — hosted {hosted}, Mac {state}')
+        if hosted.startswith('unknown:'):
+            if state == 'ok':
+                results[url] = 'verified'
+            elif state == 'failed':
+                results[url] = 'failed: repeated Mac browser denial'
+    return notes
 
 
 def reconcile(bad, results):
@@ -277,11 +307,15 @@ def main():
         for result in pool.map(lambda u: inspect(u, formats[u], groups[u]), groups):
             bad.update(result)
     results = browser_checks()
+    mac_notes = apply_mac(results)
+    for line in mac_notes:
+        print(line)
     errors.extend(reconcile(bad, results))
     report = ['## Signed-out evidence check', f'{len(owners)} destinations across {len(groups)} addresses. '
               f'{len(owners)-len(bad)} passed directly. {len(bad)} not verified directly.', '']
     for url, name in BROWSER.items():
         report.append(f'- {name}: {results[url]}')
+    report.extend(["", "### Signed-out Mac cross-check", *mac_notes, ""])
     counts = collections.Counter(classify(v) for k,v in bad.items() if k not in BROWSER)
     for category, count in sorted(counts.items()):
         report.append(f'- {category}: {count}')
