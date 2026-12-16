@@ -35,8 +35,10 @@ When might a colleague notice a barrier that the person leading the lesson misse
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
 | 17 | [LEGO sail cars — construction, peer help and race — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md#t-000250) | Transcript excerpt (.md) | Public reader · de-identified excerpt |
+| 17 | [Fitting the paper sail (.jpg)](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-assembly.jpg) | JPEG | April 9 · Attaching the sail |
 | 18 | [Squishy Circuits — collaborative lesson preparation — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260305-kindergarten-circuits-summary.md#t-000310) | Markdown transcript excerpt (.md) | Public reader · de-identified excerpt |
 | 19 | [Squishy Circuits — conductors, insulators and classroom investigation — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260305-kindergarten-typing-circuits.md#t-001747) | Transcript excerpt (.md) | Public reader · de-identified excerpt |
+| 19 · extension | [Battery and dough contacts (.jpg)](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/squishy-circuits-battery.jpg) | JPEG | March 26 · Airplane challenge following the introductory circuits lesson |
 
 ## 2.4 My Commitments as an Educator
 

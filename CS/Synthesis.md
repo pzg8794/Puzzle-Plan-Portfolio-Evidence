@@ -42,7 +42,9 @@ Which next move belongs to the learner after a helper offers guidance?
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
 | 16 | [Bee routes — connecting paper coding with a screen puzzle — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260324-grade-4-kid-friendly-coding-puzzles-bookmarking-ai-plans.md#t-003509) | Transcript excerpt (.md) | Public reader · de-identified excerpt |
+| 15–16 | [Run, repeat, action and end (.jpg)](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/bee-route-command-blocks.jpg) | JPEG | March 9 · Action and repeat cards |
 | 17 | [LEGO sail cars — construction, peer help and race — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md#t-000250) | Transcript excerpt (.md) | Public reader · de-identified excerpt |
+| 17 | [Wheel arrangement (.jpg)](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-wheel-layout.jpg) | JPEG | April 9 · Wheel layout |
 
 ## Acting on what I hear
 

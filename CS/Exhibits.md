@@ -240,6 +240,14 @@ Which step in the route to a customer could settle a disagreement about the busi
 
 Compare what helpers left for learners to decide in a coding challenge, a build and a circuit test.
 
+| First-placement activity | Photographs · direct files |
+|:--|:--|
+| March 9 · Block Coding with Bees | [Bee route and arrows (.jpg)](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/bee-route-direction-cards.jpg) · [Run, repeat, action and end (.jpg)](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/bee-route-command-blocks.jpg) |
+| March 26 · Squishy Circuits airplane challenge | [Battery and dough contacts (.jpg)](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/squishy-circuits-battery.jpg) · [Motor and propeller (.jpg)](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/squishy-circuits-propeller.jpg) · [Airplane and power pack (.jpg)](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/squishy-circuits-airplane.jpg) |
+| April 9 · LEGO sail cars | [Fitting the paper sail (.jpg)](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-assembly.jpg) · [Mast and chassis (.jpg)](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-mast.jpg) · [Wheel arrangement (.jpg)](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-wheel-layout.jpg) |
+
+The bee photographs show the paper activity. The team competition is described on March 24. The circuit photographs show the later airplane builds, separate from the March 5 lesson below. The [April 9 race discussion (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md#t-003511) follows the sail-car build.
+
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
 | 16 | [Bee routes — connecting paper coding with a screen puzzle — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260324-grade-4-kid-friendly-coding-puzzles-bookmarking-ai-plans.md#t-003509) | Transcript excerpt (.md) | Public reader · de-identified excerpt |
