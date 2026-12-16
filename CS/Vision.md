@@ -32,8 +32,8 @@ What could a conversation about a finished program reveal that its output leaves
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 37 | [260227-grade-3-lamanaco-sphero-loops.txt](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260227-grade-3-lamanaco-sphero-loops.txt) | TXT | Original classroom transcript · restricted |
-| 38 | [260306-grade-3-lamanaco-square-maze.txt](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260306-grade-3-lamanaco-square-maze.txt) | TXT | Original classroom transcript · restricted |
+| 37 | [Sphero — pairing, aiming and square-path loops — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260227-grade-3-sphero-loops.md) | Markdown excerpt (.md) | Original classroom transcript · restricted |
+| 38 | [Sphero — moving from square paths to mazes — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-square-maze.md) | Markdown excerpt (.md) | Original classroom transcript · restricted |
 
 ## 1.1 Six Educational Branches
 
@@ -66,15 +66,15 @@ Follow the loop back to the first observation. What new question would the teach
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 28 | [Understanding Our Classmates — Everyone Has a Story.pdf · p. 4](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view#page=4) | PDF | Source file |
-| 28 | [Understanding Our Classmates — Everyone Has a Story.pdf · p. 6](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view#page=6) | PDF | Source file |
+| 28 | [Understanding Our Classmates — Everyone Has a Story.pdf · p. 4](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=4) | PDF | Source file |
+| 28 | [Understanding Our Classmates — Everyone Has a Story.pdf · p. 6](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=6) | PDF | Source file |
 
 **Figure 1.2 · Where I would pause in the classmates lesson**<br>
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 28 | [Understanding Our Classmates — Everyone Has a Story.pdf · p. 4](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view#page=4) | PDF | Source file |
-| 28 | [Understanding Our Classmates — Everyone Has a Story.pdf · p. 6](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view#page=6) | PDF | Source file |
+| 28 | [Understanding Our Classmates — Everyone Has a Story.pdf · p. 4](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=4) | PDF | Source file |
+| 28 | [Understanding Our Classmates — Everyone Has a Story.pdf · p. 6](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=6) | PDF | Source file |
 
 ## Artifact index
 
@@ -82,9 +82,9 @@ Select a filename to open its existing source. Access required or restricted ide
 
 | No. | Artifact — opens the file | Format | Portfolio page | What it supports |
 |:--|:--|:--|:--|:--|
-| <a id="item-28"></a>**28** | [Understanding Our Classmates — Everyone Has a Story.pdf · p. 4](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view#page=4)<br>[Understanding Our Classmates — Everyone Has a Story.pdf · p. 6](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view#page=6) | PDF | 2 | The planned EQUITAS lesson invites several readings of the same fictional situation. The exit task offers opportunities to draw, speak or write without having to disclose a personal experience. |
-| <a id="item-37"></a>**37** | [260227-grade-3-lamanaco-sphero-loops.txt](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260227-grade-3-lamanaco-sphero-loops.txt)<br>*Original classroom transcript · restricted* | TXT | Related | The author observed a cooperating teacher move from steering a robot to programming a square and repeating it with a loop. Planning the whole route changed what learners had to anticipate. |
-| <a id="item-38"></a>**38** | [260306-grade-3-lamanaco-square-maze.txt](https://github.com/pzg8794/teaching-placement/blob/2e793dfb28b2f4bf0fed5b0e043eb2db4b2ede4a/transcripts/grade-3/260306-grade-3-lamanaco-square-maze.txt)<br>*Original classroom transcript · restricted* | TXT | Related | The maze offered a further challenge while others continued with the square. The portfolio proposes testing one movement to distinguish the robot’s starting orientation from a programmed heading. |
+| <a id="item-28"></a>**28** | [Understanding Our Classmates — Everyone Has a Story.pdf · p. 4](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=4)<br>[Understanding Our Classmates — Everyone Has a Story.pdf · p. 6](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=6) | PDF | 2 | The planned EQUITAS lesson invites several readings of the same fictional situation. The exit task offers opportunities to draw, speak or write without having to disclose a personal experience. |
+| <a id="item-37"></a>**37** | [Sphero — pairing, aiming and square-path loops — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260227-grade-3-sphero-loops.md)<br>*Original classroom transcript · restricted* | Markdown excerpt (.md) | Related | The author observed a cooperating teacher move from steering a robot to programming a square and repeating it with a loop. Planning the whole route changed what learners had to anticipate. |
+| <a id="item-38"></a>**38** | [Sphero — moving from square paths to mazes — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-square-maze.md)<br>*Original classroom transcript · restricted* | Markdown excerpt (.md) | Related | The maze offered a further challenge while others continued with the square. The portfolio proposes testing one movement to distinguish the robot’s starting orientation from a programmed heading. |
 | <a id="item-42"></a>**42** | [Robotics · observation memo on classroom roles.md](https://drive.google.com/file/d/1qGPngorrE4GDnI5xe3R7aouEmg7PhOwD/view) | Markdown document (.md) | 1 | The memo compares two adult responses during the same lesson. An invitation to help with coding made a contribution visible that a focus on behavior alone could miss. |
 | <a id="item-49"></a>**49** | [Interdisciplinary research planning.pdf](https://docs.google.com/document/d/1-nq7yNRULRR0MRESSOHWBmL-xcnN8F9V8Im45dctAOk/export?format=pdf) | PDF | 1 | The proposal brings equitable bioinformatics and inclusive education together around what an analysis can overlook. The robotics observation gives that planning question a classroom application. |
 | <a id="item-50"></a>**50** | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | PDF | Docs 1, 2<br>PDF 1 | The six educational branches connect preparation, design and practice across the ten proficiencies. The feedback loop returns each teaching decision to what the learner can add or correct. |

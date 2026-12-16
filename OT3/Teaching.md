@@ -16,7 +16,7 @@ Where does a tool give learners another way to explain an idea, and where does i
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 3 | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view) | PDF | Source file |
+| 3 | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source file |
 | 10 | [Revised Minecraft unit and assessment tools.tex · lines 225–263](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L225-L263) | LaTeX source (.tex) | Source file |
 | 10 | [Revised Minecraft unit and assessment tools.tex · lines 561–569](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L561-L569) | LaTeX source (.tex) | Source file |
 | 10 | [Revised Minecraft unit and assessment tools.tex · lines 600–604](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L600-L604) | LaTeX source (.tex) | Source file |
@@ -27,7 +27,7 @@ Select a filename to open its existing source. Access required or restricted ide
 
 | No. | Artifact — opens the file | Format | Portfolio page | What it supports |
 |:--|:--|:--|:--|:--|
-| <a id="item-3"></a>**3** | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view) | PDF | Related | The planned EQUITAS lesson invites children to offer two interpretations of a fictional scene. Drawing, writing and bilingual sentence frames give them ways to explain which detail matters. |
+| <a id="item-3"></a>**3** | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Related | The planned EQUITAS lesson invites children to offer two interpretations of a fictional scene. Drawing, writing and bilingual sentence frames give them ways to explain which detail matters. |
 | <a id="item-10"></a>**10** | [Revised Minecraft unit and assessment tools.tex · lines 225–263](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L225-L263)<br>[Revised Minecraft unit and assessment tools.tex · lines 561–569](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L561-L569)<br>[Revised Minecraft unit and assessment tools.tex · lines 600–604](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L600-L604) | LaTeX source (.tex) | Related | Compare the linked assessment plan, planning sheet and partner-role source passages. Each helps distinguish getting into the program from predicting, testing or explaining a route. |
 
 ## Supplementary academic work

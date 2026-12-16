@@ -37,16 +37,28 @@ Trace a choice of tools through access, representation, assessment and the limit
 | Minecraft | [How does the first run inform assessment?](CS/P5.md) | [Which supports preserve the learner’s reasoning?](OT3/2.2.md) |
 | AI-supported projects | [Who decides what to keep?](CS/P10.md) | [How can a learner question a suggestion?](OT3/2.4.md) |
 
-## Existing artifacts
+## Original materials and reader copies
 
-Each filename opens an existing file in its original repository or Drive location. Formats and access restrictions appear beside the links.
+Open the artifact itself below. The reader folder is in the same UofR Drive folder as the two existing portfolios. Original sources remain unchanged; these are verified copies or clearly labeled transcript/media derivatives.
 
-| Artifact | Format | Source |
+| Artifact — direct file | Format | What to read |
 |:--|:--|:--|
-| [23-Block-Coding-with-Bees.pdf](https://drive.google.com/file/d/1yRF9F_xzi5J9-9kiDHd83PBl5zInSU6d/view) | PDF | Existing March 5 lesson design in the first-placement register. |
-| [Block Coding with Bees — original school lesson](https://docs.google.com/document/d/13J0aq0_N5AprbQqIk3j3jw6ups2z5XxIb6nwnABUcEM/preview) | Google document | School curriculum workbook, Grade 2, W4; retrieved text verified. |
-| [Minecraft reflection presentation.pdf](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_3_reflection_presentation/ED452B_Part3_Reflection_Presentation.pdf#page=3) | PDF | Existing ED452B reflection presentation. |
-| [DSCI633-Project-PiterGarcia-V2.pdf](https://drive.google.com/file/d/1R6NLciyevSHcyiBYvHjRX4jF8cGaqJuP/view) | PDF | Original revised course report. |
-| [OSERS transition discussion.md](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/discussions/osers-guide-transition-discussion-post.md) | Markdown (.md) | Existing ED452C discussion post. |
+| [EDU437_Innovative_Module_lesson_plan_1.pdf](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | EQUITAS lesson plan |
+| [Invisible-Invaders-print-artifacts.pdf](https://drive.google.com/file/d/11MXO0jt33UBCjTIIrRhoN7ONGBA79nut/view) | PDF | Camp instructional materials |
+| [ED452A_Part_3_LessonPlan_SWD.pdf](https://drive.google.com/file/d/1BncGgY8Jnmdt0ck0lAKEP4vlMdzSAXv5/view) | PDF | Binary Literacy lesson plan |
+| [ED452B_Minecraft_UnitPlan_V2.pdf](https://drive.google.com/file/d/1E2N6cGW7FAgmw8yWtYz8DRu5jGDb6sVW/view) | PDF | Minecraft revised unit and assessment tools |
+| [2026-11-16-Marketing-TEACHER-v7.pdf](https://drive.google.com/file/d/1KhezyH7U26why619eZdKBXRQ78eEWL4Q/view) | PDF | Marketing teacher guide |
+| [2026-11-16-Partner-Business-Speaking-Cheat-Sheet-v1.pdf](https://drive.google.com/file/d/1DSPXLodJHC0d-igu1qZaYrVw5VMuvr8g/view) | PDF | Blank partner-speaking scaffold |
+| [23-Block-Coding-with-Bees.pdf](https://drive.google.com/file/d/1bZoaPF2Ur4Yu429T9xcb0brkUAzvYzCV/view) | PDF | Bee coding lesson packet |
+| [magicschool-student-choice-ai-partner-project.pdf](https://drive.google.com/file/d/16TKpaEh9E8jz7cVnxEVijagOhVdoxSf7/view) | PDF | AI-partner project and rubric |
+| [DSCI633-Project-PiterGarcia-V2.pdf](https://drive.google.com/file/d/1RHLyW19uH10JMPUrm9DRNSsQjZ5JIsXt/view) | PDF | Research report |
+| [Sphero — pairing, aiming and square-path loops](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260227-grade-3-sphero-loops.md) | Markdown transcript excerpt (.md) | Timestamped source words, with names removed. |
+| [Nike inclusion campaign — classroom analysis and graph discussion](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/2026-10-21-nike-inclusion-campaign.md) | Markdown transcript excerpt (.md) | Timestamped source words, with names removed. |
+| [LEGO sail cars — construction, peer help and race](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md) | Markdown transcript excerpt (.md) | Timestamped source words, with names removed. |
+| [Classroom participation video (.mp4)](https://drive.google.com/file/d/1DP6gThtKL3qskbJdocBUFE7wBbtc1-Gg/view) | MP4 · 35 seconds | Existing classroom recording, identifying face region blurred and audio removed. General classroom context; not attributed to a specific competition or dated lesson. |
+| [Classroom still at 02 seconds (.jpg)](https://drive.google.com/file/d/11LbwQPJGKU7gkIX3EmbfvW18bBO8lss3/view) | JPEG | Frame from the same anonymized recording; not a separate event. |
+| [Classroom still at 24 seconds (.jpg)](https://drive.google.com/file/d/1OEutu37BLh9xo-KhnA0rdZVZ5gtVHI-g/view) | JPEG | Frame from the same anonymized recording; not a separate event. |
 
-The new reader PDFs and reconstructed packet copies added in the previous revision have been withdrawn. Protected classroom records remain at their existing sources. A school curriculum link establishes its recorded location; it does not establish that the linked contents are accessible.
+[Browse the reader-copy archive in UofR Drive](https://drive.google.com/drive/folders/1zsOW0keYcGEFpZmpQ96SX9CNUcAbrJZ5). This folder is navigation; the artifact links above open individual files.
+
+The package currently contains **16 existing PDFs, one original Word unit, 16 transcript excerpts, one existing Markdown teaching resource, two stills and one video**. Transcript excerpts preserve source words and timestamps with privacy redactions; they are not newly written accounts of lessons. Private CPAST and coursework assessment records remain available through the adviser-shared portfolio rather than this public archive. School-owned source documents without reader access are explicitly identified, not represented as public evidence.

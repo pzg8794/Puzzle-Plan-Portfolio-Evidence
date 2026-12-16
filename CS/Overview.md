@@ -34,8 +34,8 @@ Follow a question from a research plan to a classroom exchange and a change in i
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
 | 49 | [Interdisciplinary research planning.pdf](https://docs.google.com/document/d/1-nq7yNRULRR0MRESSOHWBmL-xcnN8F9V8Im45dctAOk/export?format=pdf) | PDF | Source file |
-| 28 | [Understanding Our Classmates — Everyone Has a Story.pdf · p. 4](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view#page=4) | PDF | Source file |
-| 28 | [Understanding Our Classmates — Everyone Has a Story.pdf · p. 6](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view#page=6) | PDF | Source file |
+| 28 | [Understanding Our Classmates — Everyone Has a Story.pdf · p. 4](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=4) | PDF | Source file |
+| 28 | [Understanding Our Classmates — Everyone Has a Story.pdf · p. 6](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=6) | PDF | Source file |
 
 ## Portfolio organization
 
@@ -71,7 +71,7 @@ Select a filename to open its existing source. Access required or restricted ide
 
 | No. | Artifact — opens the file | Format | Portfolio page | What it supports |
 |:--|:--|:--|:--|:--|
-| <a id="item-28"></a>**28** | [Understanding Our Classmates — Everyone Has a Story.pdf · p. 4](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view#page=4)<br>[Understanding Our Classmates — Everyone Has a Story.pdf · p. 6](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view#page=6) | PDF | Related | The planned EQUITAS lesson invites several readings of the same fictional situation. The exit task offers opportunities to draw, speak or write without having to disclose a personal experience. |
+| <a id="item-28"></a>**28** | [Understanding Our Classmates — Everyone Has a Story.pdf · p. 4](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=4)<br>[Understanding Our Classmates — Everyone Has a Story.pdf · p. 6](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=6) | PDF | Related | The planned EQUITAS lesson invites several readings of the same fictional situation. The exit task offers opportunities to draw, speak or write without having to disclose a personal experience. |
 | <a id="item-49"></a>**49** | [Interdisciplinary research planning.pdf](https://docs.google.com/document/d/1-nq7yNRULRR0MRESSOHWBmL-xcnN8F9V8Im45dctAOk/export?format=pdf) | PDF | Related | The proposal brings equitable bioinformatics and inclusive education together around what an analysis can overlook. The robotics observation gives that planning question a classroom application. |
 | <a id="item-50"></a>**50** | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | PDF | Related | The six educational branches connect preparation, design and practice across the ten proficiencies. The feedback loop returns each teaching decision to what the learner can add or correct. |
 

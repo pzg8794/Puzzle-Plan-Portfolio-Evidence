@@ -52,7 +52,7 @@ Which part of a classroom story invites more than one explanation?
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 3 | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view) | PDF | Source file |
+| 3 | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source file |
 
 ## Six strategy pieces · Organizing the work
 
@@ -62,7 +62,7 @@ The six strategy pieces organize the work. The six educational branches guide th
 |:--|:--|:--|:--|
 | 2 | [The six educational branches.md · lines 5–24](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/strategy/puzzle-plan.md?plain=1#L5-L24) | Markdown document (.md) | Source file |
 | 1 | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | Markdown document (.md) | Published strategy |
-| 3 | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view) | PDF | Source file |
+| 3 | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source file |
 
 **Figure 1.1 · The branches and the work they organize**
 
@@ -70,7 +70,7 @@ The six strategy pieces organize the work. The six educational branches guide th
 |:--|:--|:--|:--|
 | 2 | [The six educational branches.md · lines 5–24](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/strategy/puzzle-plan.md?plain=1#L5-L24) | Markdown document (.md) | Source file |
 | 1 | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | Markdown document (.md) | Published strategy |
-| 3 | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view) | PDF | Source file |
+| 3 | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source file |
 
 ## 1.1 Six educational branches
 
@@ -89,7 +89,7 @@ What disappears when a teacher sees only the selected answer or the finished pro
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 3 | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view) | PDF | Source file |
+| 3 | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source file |
 
 ## Strategic Academic Work Integration
 
@@ -117,7 +117,7 @@ Select a filename to open its existing source. Access required or restricted ide
 |:--|:--|:--|:--|:--|
 | <a id="item-1"></a>**1** | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md)<br>[Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md)<br>[Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md)<br>[Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | PDF | 1, 2 | Follow the path from academic preparation to classroom evidence on pages 3–4. Pages 6 and 8 connect decisions about reusing earlier work to the larger plan. |
 | <a id="item-2"></a>**2** | [The six educational branches.md · lines 5–24](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/strategy/puzzle-plan.md?plain=1#L5-L24) | Markdown document (.md) | 1 | Use the branch codes to read one lesson from several perspectives. A question about who can explain a solution connects language, assessment and instructional design. |
-| <a id="item-3"></a>**3** | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1JO7elm5zsQh3vdLNS93NcvoC-C2tDp7u/view) | PDF | 1, 2 | The planned EQUITAS lesson invites children to offer two interpretations of a fictional scene. Drawing, writing and bilingual sentence frames give them ways to explain which detail matters. |
+| <a id="item-3"></a>**3** | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | 1, 2 | The planned EQUITAS lesson invites children to offer two interpretations of a fictional scene. Drawing, writing and bilingual sentence frames give them ways to explain which detail matters. |
 | <a id="item-4"></a>**4** | [EQUITAS research topic plan.pdf](https://docs.google.com/document/d/1-nq7yNRULRR0MRESSOHWBmL-xcnN8F9V8Im45dctAOk/export?format=pdf) | PDF | 2 | The proposal brings bioinformatics and inclusive education together. Follow the question of whose experience a model represents into the later lesson on interpreting a graph. |
 | <a id="item-5"></a>**5** | [Inclusive classroom evidence map.md · lines 19–35](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/portfolio/puzzle-plan-evidence-map.md?plain=1#L19-L35)<br>[Inclusive classroom evidence map.md](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/portfolio/puzzle-plan-evidence-map.md) | Markdown document (.md) | 2 | Compare the Minecraft and AI entries. A finished product can hide a learner’s reasoning or give the learner credit for a decision a tool made. |
 

@@ -210,7 +210,7 @@ Talusan, L. A. (2022). [The identity-conscious educator: Building habits and ski
 
 <a id="ref-299"></a>
 
-*Two-plate Minecraft challenge* · Private classroom exchange. [Related reflection on the simultaneous activation goal, p. 3](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_3_reflection_presentation/ED452B_Part3_Reflection_Presentation.pdf#page=3).
+*Two-plate Minecraft challenge* · Private classroom exchange. [Related reflection on the simultaneous activation goal, p. 3](https://drive.google.com/file/d/1i_OWGjv6j9DvgDsrUndrSzSeo84K6ZBX/view#page=3).
 
 <a id="ref-300"></a>
 
