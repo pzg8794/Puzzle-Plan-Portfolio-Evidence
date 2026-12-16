@@ -8,6 +8,12 @@
 | [Digitally-Rich Teaching](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/) | [§2.3 · Purposeful technology and accessible representation](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#2.3) | Try the bit cards, then open the lesson design and the classroom excerpts. The interactive example illustrates a proposed revision. |
 | [Search both collections](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/#library) | [Access notes](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/#library?view=scope) | Filter by portfolio, section, printed page and format. Use the files view for additional work and alternate media viewers. |
 
+## Supplementary teaching activity
+
+[EDE477 water investigation](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/activities/ede477-water/) is a standalone HTML simulation for the computing branch. Learners compare fictional pairs, audit units and field names, explore sensitivity and explain limits. The six CRISP-DM phases connect evidence literacy with programming. This is a teaching model outside the numbered evidence lists. Only the regional geography is real.
+
+Use only the reviewed simulation export for `docs/activities/ede477-water/index.html`. Confirm that the page and both downloads identify simulated values, that no private evidence is embedded, and that the hub and library links return correctly. Never use a course build as the public page.
+
 ## How to read the evidence
 
 A number such as [CS #37](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#item-37) identifies one entry within one portfolio. A file may support several entries. Page numbers in the search refer to printed manuscript pages. The files view uses the page span of the section for supplementary materials. Locators on a file link refer to the artifact itself. Some browser viewers open a PDF at the beginning, so the page label remains visible. A public excerpt contains only the selected part of a longer original.
