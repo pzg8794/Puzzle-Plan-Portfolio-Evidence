@@ -55,6 +55,15 @@ A link may lead to a full article, a public excerpt, or a source passage. For PD
 
 [CS P2](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#P2/source-244) and [References](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#References/source-244) link to the Trinity College Dublin repository record for Susan Flynn’s article. The repository timed out during testing, so the manuscript download remains unverified. Both entries also offer the publisher’s public abstract as a fallback. Full article access at the publisher requires authorization. Restricted exhibits and entries without public files are listed separately in the [access notes](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/#library?view=scope).
 
+### Browser review of the four warnings · December 16, 2026
+
+The [automated check](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/actions/runs/49898064134) passed 284 of 288 destinations directly. Three of the four warnings opened without signing in, bringing the combined total to 287. The abstract is a separate destination and does not replace the full article.
+
+- [SciSpace](https://scispace.com/pdf/the-theoretical-and-empirical-basis-of-teacher-leadership-a-4g2hq3kap5.pdf) — Wenner and Campbell’s 29-page manuscript opened as a PDF.
+- [National Education Association](https://www.nea.org/resource-library/code-ethics-educators) — Both principles of the Code of Ethics for Educators were readable.
+- [Taylor & Francis](https://www.tandfonline.com/doi/full/10.1080/09687599.2022.2070061) — Flynn’s abstract was readable. The full article requires access.
+- [Trinity College Dublin](https://www.tara.tcd.ie/items/ff13380a-190a-44b3-9f38-c6cf5aca32c6) — The repository returned a host timeout (HTTP 522). The manuscript remains unverified.
+
 ## Automated access checks
 
 [Signed-out evidence check](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/actions/workflows/evidence-access.yml) runs daily at 10:37 UTC and on demand via **Run workflow**. Review the job summary and annotations. No credentials are supplied to the reader requests. The workflow cannot update content or permissions.
