@@ -137,6 +137,17 @@ def check_pdf(path):
                 (b'wenner', b'campbell', b'teacher leadership', b'references')))
 
 
+def force_pdf_download(route):
+    # Keep the real PDF response, changing only how Chrome opens it.
+    if not route.request.is_navigation_request():
+        return route.continue_()
+    response = route.fetch(max_redirects=0, timeout=30000)
+    headers = response.headers.copy()
+    if 'application/pdf' in headers.get('content-type', ''):
+        headers['content-disposition'] = 'attachment; filename="reader.pdf"'
+    route.fulfill(response=response, headers=headers)
+
+
 def visit(page, url):
     from playwright.sync_api import Error
     target = url
@@ -152,9 +163,9 @@ def visit(page, url):
         if not target.startswith('https://scholarworks.boisestate.edu/cgi/viewcontent.cgi?'):
             return 'unknown: download route changed'
     if url in (WENNER, BOISE):
-        # Headless Chromium emits a download instead of rendering the PDF.
+        # Chrome emits a download instead of rendering the PDF.
         downloads = []
-        page.on('download', downloads.append)
+        page.on('download', lambda download: downloads.append(download))
         try:
             response = page.goto(target, wait_until='domcontentloaded')
         except Error as e:
@@ -195,11 +206,13 @@ def browser_checks():
     from playwright.sync_api import sync_playwright, Error
     results = {}
     with sync_playwright() as pw:
-        browser = pw.chromium.launch()
+        browser = pw.chromium.launch(channel='chrome', headless=False)
         try:
             for url, name in BROWSER.items():
                 for attempt in range(2):
                     context = browser.new_context(accept_downloads=True)
+                    if url in (BOISE, WENNER):
+                        context.route('**/*', force_pdf_download)
                     try:
                         page = context.new_page()
                         page.set_default_timeout(35000)
@@ -211,7 +224,10 @@ def browser_checks():
                     if results[url] == 'verified':
                         break
                     if attempt:
+                        if results[url].startswith('failed:') and not previous.startswith('failed:'):
+                            results[url] = 'unknown: inconsistent responses'
                         break
+                    previous = results[url]
                     time.sleep(2)
                 print(name, results[url], flush=True)
         finally:

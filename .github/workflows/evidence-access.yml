@@ -25,8 +25,8 @@ jobs:
         run: |
           python3 -m venv "$RUNNER_TEMP/reader"
           "$RUNNER_TEMP/reader/bin/pip" install --no-cache-dir playwright==1.55.0
-          "$RUNNER_TEMP/reader/bin/playwright" install chromium --only-shell
+          google-chrome --version
           echo "$RUNNER_TEMP/reader/bin" >> "$GITHUB_PATH"
       - name: Test public destinations without credentials
         if: "!cancelled() && steps.structure.outcome != 'skipped'"
-        run: python3 -B tools/check_access.py
+        run: xvfb-run -a python3 -B tools/check_access.py
