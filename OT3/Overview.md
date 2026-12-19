@@ -14,7 +14,7 @@ I was still demonstrating when a third grader explained what I had repeated. Lis
 
 ## Reading the portfolio
 
-I begin with what I can see, examine how my tools shape that view, then reconsider what I would change.
+When a child noticed a pattern before I finished my demonstration, I had a choice about who would lead the next part of the lesson. That moment connects all three sections to Computer Science and Inclusion.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
@@ -22,12 +22,14 @@ I begin with what I can see, examine how my tools shape that view, then reconsid
 
 ## What I bring to this work
 
-In a lesson on binary numbers a learner can check a prediction. A story asks children to reconsider a first impression. Both give me a reason to revisit my own judgment.
+The EQUITAS story asks what I can infer about a child. In Binary Literacy, I follow an idea from cards into code. The LEGO race made me reconsider how much time I give a team to try again.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| Related | [Binary Literacy — From Bits to Cultural Communication](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view) | DOCX | Four-day unit |
 | Related | [Understanding Our Classmates — Everyone Has a Story](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source document |
+| Related | [Nike film · images, sound and inclusion · October 21 · L25–403](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/2026-10-21-nike-inclusion-campaign.md?plain=1#L25-L403) | MD | Edited transcript |
+| Related | [Binary Literacy — From Bits to Cultural Communication](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view) | DOCX | Four-day unit |
+| Related | [LEGO sail cars · April 9 · L13–445](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md?plain=1#L13-L445) | MD | Edited transcript |
 | Related | <a id="item-2"></a>[The six educational branches · L5–24](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/strategy/puzzle-plan.md?plain=1#L5-L24) | MD | Published strategy |
 
 ### Further reading

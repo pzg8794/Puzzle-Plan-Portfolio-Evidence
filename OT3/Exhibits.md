@@ -66,7 +66,7 @@ My cooperating teacher demonstrated the light response. I helped learners build 
 
 ## A.5 Assessed reflection · simplifying without losing the purpose
 
-Read the November 28 reflection and December 4 journal separately. In April I saw what a long demonstration could cost a learner who already recognized a pattern.
+Read the November 28 reflection and December 4 journal separately. In April my demonstration continued after a child had recognized a pattern. The sail-car race left no time for redesign. Both lessons make me ask when to hand the work back to learners.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
@@ -76,6 +76,7 @@ Read the November 28 reflection and December 4 journal separately. In April I sa
 | <a id="item-43"></a>43 | [Morse code · April 16 debrief · L321–345](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260416-grade-3-morse-code-pattern-recognition-planning.md?plain=1#L321-L345) | MD | Edited transcript |
 | <a id="item-40"></a>40 | [Bead patterns · April 17 · L121–205](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260417-grade-3-software-morse-code-loop-patterns-beads.md?plain=1#L121-L205) | MD | Edited transcript |
 | <a id="item-15"></a>15 | [Binary Literacy — From Bits to Cultural Communication](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view) | DOCX | Four-day unit |
+| <a id="item-45"></a>45 | [LEGO sail cars · April 9 · L13–445](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md?plain=1#L13-L445) | MD | Edited transcript |
 
 <a id="exhibit-6"></a>
 

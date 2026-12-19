@@ -10,6 +10,15 @@
 * [2.4 Assessment, active learning and professional responsibility](2.4.md)
 * [2.5 Professional judgment across six examples](2.5.md)
 
+## Follow a prediction from cards to code
+
+In Binary Literacy I ask what changes when partners turn over different cards. Open the four-day plan and the Human Bits activity, then compare the card labels with the correction in A.6. The bee puzzle and exit ticket offer other ways to hear a learner explain an earlier choice.
+
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| Related | [Binary Literacy — From Bits to Cultural Communication](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view) | DOCX | Four-day unit |
+| Related | [Binary Literacy · Human Bits lesson · p. 6](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=6) | PDF | Four-day unit |
+
 ## What does the tool let me see?
 
 The code I delete often tells me more about how I learned than my final program does. In these two lessons a paper route and an exit ticket make it possible to revisit an earlier decision.

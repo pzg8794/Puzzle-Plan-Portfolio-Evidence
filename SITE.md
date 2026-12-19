@@ -36,8 +36,8 @@ A number such as [CS #37](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Eviden
 |---|---:|---:|
 | Sections with their own reading paths | 18 | 14 |
 | Numbered records with an academic artifact | 49 of 55 | 45 of 46 |
-| In-text evidence markers mapped | 182 | 123 |
-| Numbered footer occurrences mapped | 142 | 115 |
+| In-text evidence markers mapped | 182 | 126 |
+| Numbered footer occurrences mapped | 142 | 118 |
 | Reference entries indexed | 52 | 7 |
 | Course entries indexed | 13 | 16 |
 
