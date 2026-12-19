@@ -2,6 +2,8 @@
 
 # Digitally-rich teaching synthesis
 
+**2 · Examining the tool**
+
 * [2.1 Technology is never neutral](2.1.md)
 * [2.2 What the assessed coursework asks me to improve](2.2.md)
 * [2.3 Purposeful technology and accessible representation](2.3.md)
@@ -10,32 +12,32 @@
 
 ## What does the tool let me see?
 
-Where does a tool give learners another way to explain an idea, and where does it obscure their thinking?
-
-**Supporting artifacts**
+The code I delete often tells me more about how I learned than my final program does. In these two lessons a paper route and an exit ticket make it possible to revisit an earlier decision.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 3 | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source file |
-| 10 | [Revised Minecraft unit and assessment tools.tex · lines 225–263](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L225-L263) | LaTeX source (.tex) | Source file |
-| 10 | [Revised Minecraft unit and assessment tools.tex · lines 561–569](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L561-L569) | LaTeX source (.tex) | Source file |
-| 10 | [Revised Minecraft unit and assessment tools.tex · lines 600–604](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L600-L604) | LaTeX source (.tex) | Source file |
+| Related | [Block Coding with Bees](https://drive.google.com/file/d/1bZoaPF2Ur4Yu429T9xcb0brkUAzvYzCV/view) | PDF | Lesson plan |
+| Related | [Classroom exit ticket · what I chose to leave out · L37–47](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Instructional-Materials/classroom-implementation-materials.md?plain=1#L37-L47) | MD | Teacher materials |
 
-## Artifact index
+## When did the instruction run?
 
-Select a filename to open its existing source. Access required or restricted identifies an original that retains its existing permissions.
+Two moments in Turtle Rescue show why I would ask a learner to point out the first unexpected movement. An earlier Sphero exchange distinguishes setup from the light response.
 
-| No. | Artifact — opens the file | Format | Portfolio page | What it supports |
-|:--|:--|:--|:--|:--|
-| <a id="item-3"></a>**3** | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Related | The planned EQUITAS lesson invites children to offer two interpretations of a fictional scene. Drawing, writing and bilingual sentence frames give them ways to explain which detail matters. |
-| <a id="item-10"></a>**10** | [Revised Minecraft unit and assessment tools.tex · lines 225–263](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L225-L263)<br>[Revised Minecraft unit and assessment tools.tex · lines 561–569](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L561-L569)<br>[Revised Minecraft unit and assessment tools.tex · lines 600–604](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L600-L604) | LaTeX source (.tex) | Related | Compare the linked assessment plan, planning sheet and partner-role source passages. Each helps distinguish getting into the program from predicting, testing or explaining a route. |
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| Related | [Turtle Rescue · an alternative turn · 00:12:39](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260318-grade-4-turtle-rescue.md#t-001239)<br>[Turtle Rescue · tracing an extra step to two commands · 00:13:00](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260318-grade-4-turtle-rescue.md#t-001300) | MD | Edited transcript |
+| Related | [Sphero · restarting the computer · 00:13:51](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-sphero-class-review.md#t-001351) | MD | Edited transcript |
+| Related | [JavaScript · interpreting a scrolling-text function · 00:08:18](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260508-grade-5-javascript-functions-parameters.md#t-000818) | MD | Edited transcript |
 
-## Supplementary academic work
+### Further reading
 
-These are additional works. The source and format are given in each link.
+These related works have their numbered citations elsewhere in the portfolio.
 
-<a id="reading-24"></a> **3** · [Many Ways to Be a Good Classmate · lines 13–22 · Markdown document (.md)](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/modules/Module1/assignments/teach-a-kit-for-kids-lesson/final.md?plain=1#L13-L22)<br>
-A separate lesson simulation proposes four peer actions for approaching a classmate without presuming what support they want.
+<a id="item-3"></a>[Understanding Our Classmates — Everyone Has a Story · PDF](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) · Source document
+
+<a id="item-10"></a>[Minecraft · May 2 assessment plan · p. 10 · PDF](https://drive.google.com/file/d/1ehlLUZwdryAxCAPGk4Ka4V1YgEmckgyz/view#page=10) · May 2 revision
+
+<a id="reading-24"></a> Related reading · [Many Ways to Be a Good Classmate · separate activity · L13–22 · MD](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/modules/Module1/assignments/teach-a-kit-for-kids-lesson/final.md?plain=1#L13-L22)
 
 ---
 

@@ -35,21 +35,21 @@ A number such as [CS #37](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Eviden
 | Coverage | CS and Inclusion | Digitally-Rich Teaching |
 |---|---:|---:|
 | Sections with their own reading paths | 18 | 14 |
-| Numbered records with a public artifact | 49 of 55 | 37 of 39 |
-| In-text evidence markers mapped | 182 | 112 |
-| Numbered footer occurrences mapped | 142 | 105 |
+| Numbered records with an academic artifact | 49 of 55 | 45 of 46 |
+| In-text evidence markers mapped | 182 | 123 |
+| Numbered footer occurrences mapped | 142 | 115 |
 | Reference entries indexed | 52 | 7 |
 | Course entries indexed | 13 | 16 |
 
-All 37 files in the public artifact collection appear in the two dashboards. The shared search lists 288 destinations across 183 source addresses. Separate passages, mirrors and public excerpts do not represent additional works.
+All 37 files in the public artifact collection appear in the two dashboards. The shared search lists 306 destinations across 197 source addresses. Separate passages, mirrors and public excerpts do not represent additional works.
 
-The public collection identifies the scope of each edition. CS #39 covers school materials without verified public originals. CS #46–48 belong to authorized program review. CS #51–52 are navigation aids. OT3 #28 is a restricted presentation. The report in #21 is a separate work. OT3 #39 identifies practicum context. The CS reference list also identifies four entries without public copies and a classroom exchange for which only a related reflection is available.
+The OT3 check on December 19 covered all 147 links across 105 addresses without signing in. It checked file formats and page, line, time and section targets. The 46 numbered entries include 45 with academic material and one institutional listing. The public collection identifies the scope of each edition. CS #39 covers school materials without verified public originals. CS #46–48 belong to authorized program review. CS #51–52 are navigation aids. OT3 #28 opens the read-only presentation at slide 4. The report in #21 is a separate work. OT3 #39 links to the program requirements only. The classroom and reflection records for the sail cars are #45 and #46. The CS reference list also identifies four entries without public copies and a classroom exchange for which only a related reflection is available.
 
 ## Signed-out access
 
 The December 16, 2026 signed-out check covered 288 destinations across 183 source addresses. Readers could open 287 directly. For Susan Flynn’s article, the [publisher’s abstract](https://www.tandfonline.com/doi/full/10.1080/09687599.2022.2070061) was accessible, while the Trinity manuscript download remained unverified.
 
-CS lists 245 destinations and OT3 lists 115. The two collections share 72, counted once in the total. Distinct page, line and section links can share one source address. Browser checks confirmed both 29-page Wenner and Campbell PDFs even though automated requests were blocked.
+CS lists 245 destinations and OT3 lists 147. The two collections share 86, counted once in the total. Distinct page, line and section links can share one source address. Browser checks confirmed both 29-page Wenner and Campbell PDFs even though automated requests were blocked.
 
 A link may lead to a full article, a public excerpt, or a source passage. For PDFs, use the page number shown if the viewer opens on the first page. For the EDU442 HTML activity, the GitHub link opens the source lines for the discussion steps.
 

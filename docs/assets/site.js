@@ -21,6 +21,7 @@ let docs=[],doc;
 function locator(url){
  const hash=url.split('#')[1]||'';
  if(url.includes('/activities/ede477-water/'))return '';
+ if(hash==='3629')return '';
  if(hash.startsWith('page='))return 'p. '+hash.slice(5);
  if(/^L\d/.test(hash))return hash.replaceAll('-L','–').replace('L','l. ');
  if(/^t-\d{6}/.test(hash))return hash.slice(2,8).match(/../g).join(':');
@@ -46,8 +47,9 @@ function reuse(d,i){
 }
 function file(d,i){
  const f=d.sources[i],loc=locator(f.url),format=f.format==='TEX'?'LaTeX':f.format;
+ const thumb=d.portfolio==='OT3'&&f.format==='JPG'&&f.url.startsWith('https://raw.githubusercontent.com/')?'<img src="'+esc(f.url)+'" loading="lazy" alt="" style="display:block;max-height:110px;max-width:100%;margin-bottom:.6em">':'';
  const txt=f.title.replace(/ · (?:p\. |lines? )\d+[–\d]*$/,'');
- return '<a data-source="'+i+'" class="file" href="'+esc(f.url)+'" target="_blank" rel="noopener noreferrer"><span class="format">'+esc(format)+'</span><span>'+esc(txt)+(loc?' <b>'+esc(loc)+'</b>':'')+'</span><span class="out" aria-label="opens in new tab">↗</span></a>';
+ return '<a data-source="'+i+'" class="file" href="'+esc(f.url)+'" target="_blank" rel="noopener noreferrer"><span class="format">'+esc(format)+'</span><span>'+thumb+esc(txt)+(loc?' <b>'+esc(loc)+'</b>':'')+'</span><span class="out" aria-label="opens in new tab">↗</span></a>';
 }
 function files(d,arr){return '<div class="files">'+uniq(arr).map(i=>'<div class="source-entry">'+file(d,i)+reuse(d,i)+'</div>').join('')+'</div>'}
 function intro(k,h,p){
@@ -106,7 +108,7 @@ function finder(b=0){
 }
 function dashboard(){
  const d=doc;
- main.innerHTML='<section class="hero"><div>'+title(cs?'Portfolio I  /  Teacher preparation':'Portfolio II  /  OT3')+'<h1>'+(cs?'Computer Science <br><em>&amp; Inclusion</em>':'Digitally-Rich <br><em>Teaching</em>')+'</h1><p>'+(cs?'What can a teacher learn from a wrong turn? Follow Piter García from a robot’s first square to the decisions learners make for themselves.':'How does a tool change whose thinking a teacher can see? Follow a prediction from a planning sheet to a program, a conversation and an assessment.')+'</p><div class="actions">'+link('#'+d.primary[0],cs?'Begin with P1':'Begin with §2.1')+link('#library','Explore evidence','quiet')+'</div></div>'+(cs?heroPhoto(d):quiz())+'</section>'+
+ main.innerHTML='<section class="hero"><div>'+title(cs?'Portfolio I  /  Teacher preparation':'Portfolio II  /  OT3')+'<h1>'+(cs?'Computer Science <br><em>&amp; Inclusion</em>':'Digitally-Rich <br><em>Teaching</em>')+'</h1><p>'+(cs?'What can a teacher learn from a wrong turn? Follow Piter García from a robot’s first square to the decisions learners make for themselves.':'How does a tool change whose thinking a teacher can see? Start with a child who spotted a pattern in a bracelet. Follow the paper bee route, a circuit test and the chance to redesign a sail car.')+'</p><div class="actions">'+link('#'+d.primary[0],cs?'Begin with P1':'Begin with §2.1')+link('#library','Explore evidence','quiet')+'</div></div>'+(cs?heroPhoto(d):quiz())+'</section>'+
  '<nav class="stats" aria-label="Browse this portfolio">'+[[d.primary.length,cs?'Proficiencies':'Core sections','#chapters'],[d.records.length,'Evidence entries','#library'],[d.refs.length,'References','#References'],[d.courses.length,'Courses','#Courses']].map(([n,s,u])=>'<a href="'+u+'"><strong>'+n+'</strong>'+s+arrow+'</a>').join('')+'</nav>'+
  '<section id="chapters">'+intro('Reading path',cs?'Ten teaching proficiencies':'Five connected questions','Read in sequence or choose a branch of the Puzzle Plan to follow one idea across lessons.')+'<div id="finder">'+finder()+'</div></section>'+front(d);
  const f=document.querySelector('#finder');
@@ -121,8 +123,8 @@ function gallery(d,p){
   return '<figure>'+(s.format==='MP4'?'<video controls muted playsinline preload="metadata" aria-label="'+alt+' · no audio" src="'+url+'"></video>':'<a href="'+url+'" target="_blank" rel="noopener"><img loading="lazy" alt="'+alt+'" src="'+url+'"></a>')+'<figcaption>'+title(day+s.format)+'<a href="'+url+'" target="_blank" rel="noopener">'+alt+' ↗</a></figcaption></figure>';
  }).join('')+'</div></section>';
 }
-function record(d,r){
- return '<article class="record"><div class="n"><a title="Link to this entry" href="'+goto(d,'item-'+r.id)+'">#'+r.id+'</a></div><div><div class="meta">'+esc(label(d))+' · '+(r.pages.length>1?'pp. ':'p. ')+esc(r.pages.join(', '))+'</div><h3>'+esc(r.title)+'</h3>'+(r.status||r.edition?'<span class="flag">'+esc(r.status||r.edition)+'</span>':'')+'<p>'+esc(r.note)+'</p><div class="pills">'+r.sections.map(id=>pill(d,id)).join('')+'</div></div>'+files(d,r.links)+'</article>';
+function record(d,r,summary=false){
+ return '<article class="record"><div class="n"><a title="Link to this entry" href="'+goto(d,'item-'+r.id)+'">#'+r.id+'</a></div><div><div class="meta">'+esc(label(d))+' · '+(r.pages.length>1?'pp. ':'p. ')+esc(r.pages.join(', '))+'</div><h3>'+esc(r.title)+'</h3>'+(r.status||r.edition?'<span class="flag">'+esc(r.status||r.edition)+'</span>':'')+'<p>'+esc(r.note)+'</p><div class="pills">'+r.sections.map(id=>pill(d,id)).join('')+'</div></div>'+(summary?'':files(d,r.links))+'</article>';
 }
 function bySection(d,s){
  const seen=new Set();
@@ -150,7 +152,7 @@ function chapterView(s){
  (s.id==='2.3'||s.id==='P4'?'<div id="binary" class="activity"><div>'+title('Teaching demonstration')+'<h2>One pattern, several ways to find it</h2><p>Make thirteen by switching on eight, four and one. Now work backwards from thirty-one. Which two positions will you turn off? The sequence of choices can change while the final pattern stays the same.</p></div>'+quiz(true)+'</div>':'')+
  (['P3','P7','P8'].includes(s.id)?gallery(d,s):'')+
  '<section id="materials">'+intro('The evidence',s.id==='Courses'?'Course guide':s.id==='References'?'Works and reader editions':'Read the source material','File labels show the format. Numbers beginning with # correspond to the manuscript’s evidence footers. Files open in a new tab.')+bySection(d,s)+'</section>'+
- (records.length?'<details class="numbered"><summary>Numbered evidence and related readings ('+records.length+')</summary>'+records.map(r=>record(d,r)).join('')+'</details>':'')+
+ (records.length?'<details class="numbered"><summary>Numbered evidence and related readings ('+records.length+')</summary>'+records.map(r=>record(d,r,d.portfolio==='OT3')).join('')+'</details>':'')+
  (s.connection?'<aside class="connect">'+title('Connecting the pieces')+'<p>'+esc(s.connection)+'</p></aside>':'')+
  (['P7','P5','2.1'].includes(s.id)?'<div class="actions">'+link('../#first-turn','Compare bee routes and Minecraft predictions','quiet')+'</div>':'')+
  '<div class="actions">'+link(git+d.portfolio+'/'+s.id+'.md','Source notes on GitHub','quiet')+link('#library','Search all evidence','quiet')+'</div>'+nav;
@@ -182,7 +184,7 @@ function library(){
    const entryText=r=>[r.title,r.note,r.status,r.edition,r.sections.join(' ')].join(' ');
    if(mode==='numbers'||mode==='scope'){
     for(const r of d.records){
-     if((s&&!r.sections.includes(s))||(pg&&!r.pages.includes(pg))||(format&&!r.links.some(i=>d.sources[i].format===format))||(mode==='scope'&&!r.status))continue;
+     if((s&&!r.sections.includes(s))||(pg&&!r.pages.includes(pg))||(format&&!r.links.some(i=>d.sources[i].format===format))||(mode==='scope'&&!r.status&&!(d.portfolio==='OT3'&&[19,28,39].includes(r.id))))continue;
      if(num!==null?num!==r.id:!match(entryText(r)+' '+r.links.map(i=>d.sources[i].title+' '+d.sources[i].format).join(' ')))continue;
      rows.push(record(d,format?{...r,links:r.links.filter(i=>d.sources[i].format===format)}:r));
     }
@@ -200,7 +202,7 @@ function library(){
    }
   }
   document.querySelector('#count').textContent=rows.length+' '+(mode==='all'||mode==='media'?'portfolio links · '+distinct.size+' distinct destinations · page filter includes the full section':'evidence entries · page filter follows printed footers');
-  document.querySelector('#results').innerHTML=(mode==='scope'?'<p class="alert"><strong>Signed-out check · December 16, 2026</strong><br>Across both portfolios, 287 of 288 destinations opened directly (183 source addresses in total). Trinity timed out (HTTP 522). For Flynn (2024), the <a href="https://www.tandfonline.com/doi/full/10.1080/09687599.2022.2070061">publisher’s abstract only</a> is the verified fallback in <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#P2/source-244">P2</a> and <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#References/source-244">References</a>.</p><details><summary>GitHub Actions, Mac and final browser results</summary><p>GitHub Actions and the Mac verified 285 of 288 destinations, including the NEA code on the Mac. Manual review covered the remaining three. SciSpace opened, and Flynn’s public abstract was verified in an earlier signed-out check. Trinity timed out. Overall, 287 destinations had verified reader access.</p><ul><li><a href="https://scispace.com/pdf/the-theoretical-and-empirical-basis-of-teacher-leadership-a-4g2hq3kap5.pdf">SciSpace</a> — Wenner and Campbell’s 29-page manuscript opened as a PDF.</li><li><a href="https://www.nea.org/resource-library/code-ethics-educators">National Education Association</a> — Both principles of the Code of Ethics for Educators were readable.</li><li><a href="https://www.tandfonline.com/doi/full/10.1080/09687599.2022.2070061">Taylor & Francis</a> — The public fallback is the abstract only. The final browser session displayed full text through University of Rochester access.</li><li><a href="https://www.tara.tcd.ie/items/ff13380a-190a-44b3-9f38-c6cf5aca32c6">Trinity College Dublin</a> — The repository returned a host timeout (HTTP 522). The manuscript remains unverified.</li></ul></details><p>The numbered list covers restricted material, missing originals and navigation. For private works, related readings and excerpts in the bibliography, consult '+docs.map(d=>'<a href="'+goto(d,'References')+'">'+esc(label(d))+' references</a>').join(' and ')+'.</p>':'')+(rows.join('')||'<div class="empty"><h3>No matches in this view</h3><p>Try a different search or open All files &amp; passages for supplementary work.</p></div>');
+  document.querySelector('#results').innerHTML=(mode==='scope'?'<p class="alert"><strong>Prior check of both portfolios · December 16, 2026</strong><br>Across both portfolios, 287 of 288 destinations opened directly (183 source addresses in total). Trinity timed out (HTTP 522). For Flynn (2024), the <a href="https://www.tandfonline.com/doi/full/10.1080/09687599.2022.2070061">publisher’s abstract only</a> is the verified fallback in <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#P2/source-244">P2</a> and <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#References/source-244">References</a>.</p><details><summary>GitHub Actions, Mac and final browser results</summary><p>GitHub Actions and the Mac verified 285 of 288 destinations, including the NEA code on the Mac. Manual review covered the remaining three. SciSpace opened, and Flynn’s public abstract was verified in an earlier signed-out check. Trinity timed out. Overall, 287 destinations had verified reader access.</p><ul><li><a href="https://scispace.com/pdf/the-theoretical-and-empirical-basis-of-teacher-leadership-a-4g2hq3kap5.pdf">SciSpace</a> — Wenner and Campbell’s 29-page manuscript opened as a PDF.</li><li><a href="https://www.nea.org/resource-library/code-ethics-educators">National Education Association</a> — Both principles of the Code of Ethics for Educators were readable.</li><li><a href="https://www.tandfonline.com/doi/full/10.1080/09687599.2022.2070061">Taylor & Francis</a> — The public fallback is the abstract only. The final browser session displayed full text through University of Rochester access.</li><li><a href="https://www.tara.tcd.ie/items/ff13380a-190a-44b3-9f38-c6cf5aca32c6">Trinity College Dublin</a> — The repository returned a host timeout (HTTP 522). The manuscript remains unverified.</li></ul></details><p>The numbered list covers restricted material, missing originals and navigation. For private works, related readings and excerpts in the bibliography, consult '+docs.map(d=>'<a href="'+goto(d,'References')+'">'+esc(label(d))+' references</a>').join(' and ')+'.</p>':'')+(rows.join('')||'<div class="empty"><h3>No matches in this view</h3><p>Try a different search or open All files &amp; passages for supplementary work.</p></div>');
  }
  form.oninput=e=>{if(e.target.name==='type'&&e.target.value&&mode==='numbers')mode='all';run()};form.onsubmit=e=>e.preventDefault();
  form.onreset=()=>{mode='numbers';setTimeout(run,0)};
@@ -219,7 +221,7 @@ function hub(b=1){
  '<section id="branches">'+intro('The Puzzle Plan','Six educational branches','Each branch connects a question about teaching to examples in both portfolios. Select a branch to compare the lessons.')+
  '<div class="branch-map"><div>'+branches.map((n,i)=>'<a href="#B'+(i+1)+'" class="branch b'+(i+1)+'" '+(b===i+1?'aria-current="true"':'')+'>'+chapter('B'+(i+1))+esc(n)+arrow+'</a>').join('')+'</div><div class="branch-work">'+title('B'+b+'  /  '+short[b-1])+'<h2>'+esc(questions[b-1])+'</h2>'+docs.map(d=>'<h3>'+esc(label(d))+'</h3>'+d.sections.filter(s=>s.branches.includes(b)).map(s=>link(goto(d,s.id),tag(s.id)+' · '+s.lesson,'path')).join('')).join('')+'</div></div></section>'+
  '<section class="reading b4">'+title('EDE477  /  Computer science, STEM and ethical digital pedagogy')+'<h2>Which water samples belong together?</h2><p>Follow the EDE477 paper through 24 water samples collected in October 2026. Compare two outlets, trace a salt reading and check why a percentage of schools differs from a percentage of outlets. Six CRISP-DM phases guide the investigation.</p>'+link('activities/ede477-water/','Explore the water investigation')+'</section>'+
- '<section class="reading" id="first-turn" tabindex="-1">'+title('A path across both portfolios')+'<h2>Who gets to explain the first turn?</h2><p>Start with the <a href="cs/#P7">bee route in P7</a>. A partner’s prediction makes direction visible before either learner runs a command. In <a href="ot3/#2.1">OT3 §2.1</a>, a Minecraft sketch serves a similar purpose while the program loads. The <a href="cs/#P5">assessment tools in P5</a> take the comparison one step further. What question could a teacher ask to learn why a partner chose that particular move?</p>'+link('#library','Search both collections')+'</section>';
+ '<section class="reading" id="first-turn" tabindex="-1">'+title('A path across both portfolios')+'<h2>Who gets to explain the first turn?</h2><p>Start with the <a href="cs/#P7">bee route in P7</a>. A partner’s prediction makes direction visible before either learner runs a command. In <a href="ot3/#2.1">OT3 §2.1</a>, the class revisits the paper arrows after trying the screen puzzle. The <a href="cs/#P5">assessment tools in P5</a> take the comparison one step further. What question could a teacher ask to learn why a partner chose that particular move?</p>'+link('#library','Search both collections')+'</section>';
 }
 function render(initial=false){
  const path=location.hash.slice(1).split('?')[0], [id,sub]=path.split('/');
@@ -235,6 +237,10 @@ function render(initial=false){
   const r=doc.records[+id.slice(5)-1];
   main.innerHTML=crumbs(doc,'#'+r.id)+'<div class="lead">'+title('Evidence · '+tag(doc.portfolio))+'<h1>Entry '+r.id+'</h1></div>'+record(doc,r)+'<div class="actions">'+link('#library','Browse all evidence')+link('#start','Portfolio overview','quiet')+'</div>';
  }else if(byId(doc,id)){
+  if(doc.portfolio==='OT3'&&id==='2.5'){
+   const former={'source-58':'source-58','source-104':'source-58','source-59':'source-103','source-103':'source-103','source-105':'source-106','source-106':'source-106'};
+   if(Object.hasOwn(former,sub)){location.replace('#Scope/'+former[sub]);return}
+  }
   chapterView(byId(doc,id));focus=sub;
   if(/^source-\d+$/.test(sub||'')){
    const target=main.querySelector('#materials [data-source="'+sub.slice(7)+'"]');

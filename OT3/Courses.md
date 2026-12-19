@@ -52,7 +52,7 @@ Use the course codes in the page footers to locate the corresponding course in t
 
 <a id="ref-186"></a>
 
-[EDF490 · Practicum in K–12 Digitally-Rich Teaching](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/registry/course-catalogue.md?plain=1#L50) · The public catalogue identifies the course only. Practicum documentation remains private.
+<a id="item-39"></a>[Warner School · EDF490 internship requirement · Web](https://www.warner.rochester.edu/degree/coursework/advanced-certificate-digitally-rich-teaching-k-12-schools#3629) · Program context only
 
 <a id="ref-187"></a>
 
@@ -72,42 +72,19 @@ Use the course codes in the page footers to locate the corresponding course in t
 
 ## How the four courses come together
 
-Trace the contributions of unit design, a story lesson, camp revisions and practicum preparation.
+The practicum listing describes the program. The other files show a unit, a classroom story and the camp team’s revision.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 15 | [Binary Literacy — From Bits to Cultural Communication.docx](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view) | Word (.docx) | Source file |
-| 3 | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source file |
-| 30 | [Invisible Invaders · post-camp revisions.pdf · p. 2](https://github.com/pzg8794/EDU486/blob/828e303c893b1801d356894d5094f9486cf956fc/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2) | PDF | Source file |
+| <a id="item-15"></a>15 | [Binary Literacy — From Bits to Cultural Communication](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view) | DOCX | Four-day unit |
+| <a id="item-3"></a>3 | [Understanding Our Classmates — Everyone Has a Story](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source document |
+| <a id="item-30"></a>30 | [Invisible Invaders · post-camp revisions · p. 2](https://github.com/pzg8794/EDU486/blob/828e303c893b1801d356894d5094f9486cf956fc/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2) | PDF | Camp team |
 
-## Artifact index
+<a id="reading-5"></a> Related reading · [Physical models in computer science · p. 2 · PDF](https://github.com/pzg8794/EDU437-Physical-Models-Reflection/blob/dc4d7aaadf82b67399fc7294ad430f941f2084f4/readers/EDU437-physical-models-in-computer-science-education.pdf#page=2)
 
-Select a filename to open its existing source. Access required or restricted identifies an original that retains its existing permissions.
+<a id="reading-24"></a> Related reading · [Many Ways to Be a Good Classmate · separate activity · L13–22 · MD](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/modules/Module1/assignments/teach-a-kit-for-kids-lesson/final.md?plain=1#L13-L22)
 
-| No. | Artifact — opens the file | Format | Portfolio page | What it supports |
-|:--|:--|:--|:--|:--|
-| <a id="item-3"></a>**3** | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | 24 | The planned EQUITAS lesson invites children to offer two interpretations of a fictional scene. Drawing, writing and bilingual sentence frames give them ways to explain which detail matters. |
-| <a id="item-15"></a>**15** | [Binary Literacy — From Bits to Cultural Communication.docx](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view)| Word (.docx) | 24 | Follow the four-day plan from physical cards to Python and a partner explanation. Compare the closing prompt with the correction in A.6, where different strategies yield the same five-bit pattern. |
-| <a id="item-30"></a>**30** | [Invisible Invaders · post-camp revisions.pdf · p. 2](https://github.com/pzg8794/EDU486/blob/828e303c893b1801d356894d5094f9486cf956fc/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2) | PDF | 24 | The author helped plan and teach this camp. Requests for more microscope time led the author to reconsider how quickly groups should rotate through activities. |
-
-## Supplementary academic work
-
-These are additional works. The source and format are given in each link.
-
-<a id="reading-5"></a> **15** · [Physical models in computer science · PDF p. 2](https://github.com/pzg8794/EDU437-Physical-Models-Reflection/blob/dc4d7aaadf82b67399fc7294ad430f941f2084f4/readers/EDU437-physical-models-in-computer-science-education.pdf#page=2)<br>
-The reflection asks when a physical model clarifies a relationship and when its analogy can mislead a learner.
-
-<a id="reading-24"></a> **3** · [Many Ways to Be a Good Classmate · lines 13–22 · Markdown document (.md)](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/modules/Module1/assignments/teach-a-kit-for-kids-lesson/final.md?plain=1#L13-L22)<br>
-A separate lesson simulation proposes four peer actions for approaching a classmate without presuming what support they want.
-
-<a id="reading-28"></a> **30** · [Camp showcase and participant feedback · PDF p. 4](https://github.com/pzg8794/EDE448-Module2_Journal/blob/ecd8413c3fd9a8198aa549b4fd93bc48609c44a2/readers/EDE448-module-2-dignity-consent-and-neurodiversity.pdf#page=4)<br>
-The journal describes several ways to present evidence to visitors and records requests for more time to investigate.
-
-### Context records
-
-<a id="item-39"></a>
-
-**39 · EDF490 course context.** The owning course register states that no course-specific artifact has been verified. The course entry establishes context and is excluded from the artifact table.
+<a id="reading-28"></a> Related reading · [Dignity, consent and neurodiversity · camp showcase and feedback · p. 4 · PDF](https://github.com/pzg8794/EDE448-Module2_Journal/blob/ecd8413c3fd9a8198aa549b4fd93bc48609c44a2/readers/EDE448-module-2-dignity-consent-and-neurodiversity.pdf#page=4)
 
 ---
 

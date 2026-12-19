@@ -2,92 +2,77 @@
 
 # Bringing digitally-rich teaching together
 
-## Returning to the four pieces
+**3 · Reconsidering the next lesson**
 
-How can a learner’s interpretation change the tool, the pace or the teacher’s next question?
+## What would I change before a second race?
 
-### Page 15
-
-| Evidence | Artifact — opens the file | Format | Edition / access |
-|:--|:--|:--|:--|
-| 21 | [DSCI633-Project-PiterGarcia-V2.pdf](https://drive.google.com/file/d/1RHLyW19uH10JMPUrm9DRNSsQjZ5JIsXt/view#page=14) | PDF | Original report · pp. 14 and 130 |
-| 10 | [Revised Minecraft unit and assessment tools.tex · lines 225–263](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L225-L263) | LaTeX source (.tex) | Source file |
-| 10 | [Revised Minecraft unit and assessment tools.tex · lines 561–569](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L561-L569) | LaTeX source (.tex) | Source file |
-| 10 | [Revised Minecraft unit and assessment tools.tex · lines 600–604](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L600-L604) | LaTeX source (.tex) | Source file |
-| 15 | [Binary Literacy — From Bits to Cultural Communication.docx](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view) | Word (.docx) | Source file |
-| 3 | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source file |
-| 25 | [Teaching AI as a Learning Partner.pdf · p. 3](https://drive.google.com/file/d/16TKpaEh9E8jz7cVnxEVijagOhVdoxSf7/view#page=3) | PDF | Source file |
-| 25 | [Teaching AI as a Learning Partner.pdf](https://drive.google.com/file/d/16TKpaEh9E8jz7cVnxEVijagOhVdoxSf7/view) | PDF | Source file |
-### Page 16
+We reached the race but ran out of time for redesign. My ED452C reflection asks why the part teams could direct was the first thing we dropped.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 30 | [Invisible Invaders · post-camp revisions.pdf · p. 2](https://github.com/pzg8794/EDU486/blob/828e303c893b1801d356894d5094f9486cf956fc/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2) | PDF | Source file |
-| 29 | [Invisible Invaders · revised teaching framework.pdf · p. 3](https://github.com/pzg8794/EDU486/blob/828e303c893b1801d356894d5094f9486cf956fc/public-submissions/grounding-frameworks-part2.pdf#page=3) | PDF | Source file |
-| 31 | [Communication and Positive Behavioral Support portfolio plan.md · lines 25–31](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/portfolio/portfolio-plan.md?plain=1#L25-L31) | Markdown document (.md) | Source file |
-| 23 | [Minecraft — code execution and Turtle Rescue — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260318-grade-4-turtle-rescue.md#t-001239) | Transcript excerpt (.md) | Public reader · de-identified excerpt |
+| <a id="item-45"></a>45 | [LEGO sail cars · April 9 · L13–445](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md?plain=1#L13-L445) | MD | Edited transcript |
+| 45 | [Fitting the paper sail](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-assembly.jpg) | JPG | April 9 assembly |
+| 45 | [Mast and chassis](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-mast.jpg) | JPG | April 9 assembly |
+| 45 | [Wheel arrangement](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-wheel-layout.jpg) | JPG | April 9 assembly |
+| <a id="item-46"></a>46 | [Why did redesign come last? · ED452C · L10–14](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/discussions/session-04-discussion-post.md#L10-L14) | MD | ED452C · Session 4 |
 
-## Explore the lessons
+## Why keep an earlier attempt?
 
-Follow a specific decision from the teaching synthesis to its lesson materials.
-
-**Supporting artifacts**
+Recalculating recall helped me see what a final answer can hide. I would invite learners to show an earlier representation, interpretation or suggestion they chose to change.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 10 | [Revised Minecraft unit and assessment tools.tex · lines 225–263](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L225-L263) | LaTeX source (.tex) | Source file |
-| 10 | [Revised Minecraft unit and assessment tools.tex · lines 561–569](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L561-L569) | LaTeX source (.tex) | Source file |
-| 10 | [Revised Minecraft unit and assessment tools.tex · lines 600–604](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L600-L604) | LaTeX source (.tex) | Source file |
-| 3 | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source file |
-| 25 | [Teaching AI as a Learning Partner.pdf · p. 3](https://drive.google.com/file/d/16TKpaEh9E8jz7cVnxEVijagOhVdoxSf7/view#page=3) | PDF | Source file |
-| 25 | [Teaching AI as a Learning Partner.pdf](https://drive.google.com/file/d/16TKpaEh9E8jz7cVnxEVijagOhVdoxSf7/view) | PDF | Source file |
-| 34 | [Sphero — light sensors and event-driven programming — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-sphero-class-review.md#t-001351) | Transcript excerpt (.md) | Public reader · de-identified excerpt |
-| 8 | [Digitally-Rich Teaching as a Justice-Centered Puzzle · December 4, 2025.pdf](https://github.com/pzg8794/EDE484A-Final-Reflection-Journal/blob/28bdcd916eaef0ee55631e22296dd62a56551c00/readers/EDE484A-final-reflection-journal.pdf) | PDF | Excerpt |
-| 8 | [Digitally-Rich Teaching as a Justice-Centered Puzzle · December 4, 2025.pdf · p. 2](https://github.com/pzg8794/EDE484A-Final-Reflection-Journal/blob/28bdcd916eaef0ee55631e22296dd62a56551c00/readers/EDE484A-final-reflection-journal.pdf#page=2) | PDF | Excerpt |
-| 15 | [Binary Literacy — From Bits to Cultural Communication.docx](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view) | Word (.docx) | Source file |
+| <a id="item-21"></a>21 | [Hospital readmission analysis · revised report](https://drive.google.com/file/d/1RHLyW19uH10JMPUrm9DRNSsQjZ5JIsXt/view) | PDF | Revised report |
+| <a id="item-15"></a>15 | [Binary Literacy — From Bits to Cultural Communication](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view) | DOCX | Four-day unit |
+| <a id="item-3"></a>3 | [Understanding Our Classmates — Everyone Has a Story](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source document |
+| <a id="item-25"></a>25 | [MagicSchool · project planning questions · p. 3](https://drive.google.com/file/d/16TKpaEh9E8jz7cVnxEVijagOhVdoxSf7/view#page=3) | PDF | Project plan |
 
-## Artifact index
+## Invisible Invaders · what the group asked us to change
 
-Select a filename to open its existing source. Access required or restricted identifies an original that retains its existing permissions.
+Our camp team planned the sand investigation. The microscope photograph shows the view. The July 31 feedback explains why young people wanted more time and why we reconsidered the fish activity.
 
-| No. | Artifact — opens the file | Format | Portfolio page | What it supports |
-|:--|:--|:--|:--|:--|
-| <a id="item-3"></a>**3** | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | 15 | The planned EQUITAS lesson invites children to offer two interpretations of a fictional scene. Drawing, writing and bilingual sentence frames give them ways to explain which detail matters. |
-| <a id="item-8"></a>**8** | [Digitally-Rich Teaching as a Justice-Centered Puzzle · December 4, 2025.pdf](https://github.com/pzg8794/EDE484A-Final-Reflection-Journal/blob/28bdcd916eaef0ee55631e22296dd62a56551c00/readers/EDE484A-final-reflection-journal.pdf)<br>*Excerpt*<br>[Digitally-Rich Teaching as a Justice-Centered Puzzle · December 4, 2025.pdf · p. 2](https://github.com/pzg8794/EDE484A-Final-Reflection-Journal/blob/28bdcd916eaef0ee55631e22296dd62a56551c00/readers/EDE484A-final-reflection-journal.pdf#page=2)<br>*Excerpt* | PDF | Related | This final journal excerpt proposes two ways to begin a task and two ways to share an idea. The option to respond anonymously gives learners a choice about taking a public risk. |
-| <a id="item-10"></a>**10** | [Revised Minecraft unit and assessment tools.tex · lines 225–263](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L225-L263)<br>[Revised Minecraft unit and assessment tools.tex · lines 561–569](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L561-L569)<br>[Revised Minecraft unit and assessment tools.tex · lines 600–604](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L600-L604) | LaTeX source (.tex) | 15 | Compare the linked assessment plan, planning sheet and partner-role source passages. Each helps distinguish getting into the program from predicting, testing or explaining a route. |
-| <a id="item-15"></a>**15** | [Binary Literacy — From Bits to Cultural Communication.docx](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view)| Word (.docx) | 15 | Follow the four-day plan from physical cards to Python and a partner explanation. Compare the closing prompt with the correction in A.6, where different strategies yield the same five-bit pattern. |
-| <a id="item-21"></a>**21** | [DSCI633-Project-PiterGarcia-V2.pdf](https://drive.google.com/file/d/1RHLyW19uH10JMPUrm9DRNSsQjZ5JIsXt/view#page=14)<br>[DSCI633-Project-PiterGarcia-V2.pdf](https://drive.google.com/file/d/1RHLyW19uH10JMPUrm9DRNSsQjZ5JIsXt/view#page=130)<br>[DSCI633-Project-PiterGarcia-V2.pdf](https://drive.google.com/file/d/1RHLyW19uH10JMPUrm9DRNSsQjZ5JIsXt/view) | PDF | 15 | Compare the binary outcome code on original page 14 with the aggregate counts on original page 130. The model identified 204 of 535 early readmissions (38.13%), while 61.67% is the mean of the two class recall rates. |
-| <a id="item-23"></a>**23** | [Minecraft — code execution and Turtle Rescue — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260318-grade-4-turtle-rescue.md#t-001239) | Transcript excerpt (.md) | 16 | The author pointed out that movement instructions in two places could produce extra steps. The cooperating teacher distinguished actions at startup from those triggered by a chat command. |
-| <a id="item-25"></a>**25** | [Teaching AI as a Learning Partner.pdf · p. 3](https://drive.google.com/file/d/16TKpaEh9E8jz7cVnxEVijagOhVdoxSf7/view#page=3)<br>[Teaching AI as a Learning Partner.pdf](https://drive.google.com/file/d/16TKpaEh9E8jz7cVnxEVijagOhVdoxSf7/view) | PDF | 15 | The planned routine asks learners to check a suggestion and justify what they keep, change or reject. The planning and midpoint questions leave time to reconsider a choice. |
-| <a id="item-29"></a>**29** | [Invisible Invaders · revised teaching framework.pdf · p. 3](https://github.com/pzg8794/EDU486/blob/828e303c893b1801d356894d5094f9486cf956fc/public-submissions/grounding-frameworks-part2.pdf#page=3) | PDF | 16 | On page 3, follow the arrow back to planning. It gives learner feedback a role in deciding how much time to allow for the next investigation. |
-| <a id="item-30"></a>**30** | [Invisible Invaders · post-camp revisions.pdf · p. 2](https://github.com/pzg8794/EDU486/blob/828e303c893b1801d356894d5094f9486cf956fc/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2) | PDF | 16 | The author helped plan and teach this camp. Requests for more microscope time led the author to reconsider how quickly groups should rotate through activities. |
-| <a id="item-31"></a>**31** | [Communication and Positive Behavioral Support portfolio plan.md · lines 25–31](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/portfolio/portfolio-plan.md?plain=1#L25-L31) | Markdown document (.md) | 16 | The plan lists a daily recap among communication resources. The classroom board is a proposed adaptation. A follow-up question in the portfolio asks which format helps learners return to an earlier investigation. |
-| <a id="item-34"></a>**34** | [Sphero — light sensors and event-driven programming — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-sphero-class-review.md#t-001351) | Transcript excerpt (.md) | Related | The cooperating teacher demonstrated the response. The author helped learners connect to the correct robot, build the light-triggered behavior and consider what counts as an event. |
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| Related | [Sand investigation guide](https://drive.google.com/file/d/1gn0-Nh0TenbAvxtAMLPp2irXRw3VcNHz/view) | PDF | Camp team |
+| Related | [Sand investigation · microscope display](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/03-microscope-view.jpg) | JPG | Camp photograph |
+| <a id="item-30"></a>30 | [Camp feedback · time for hands-on investigation](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-31-day6-youth-retrospective.md#1-more-time-and-more-hands-on-investigation)<br>[Camp feedback · sensory concerns](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-31-day6-youth-retrospective.md#2-sensory-feedback-about-the-fish-activity) | MD | Edited camp record |
+| 30 | [Invisible Invaders · post-camp revisions · p. 2](https://github.com/pzg8794/EDU486/blob/828e303c893b1801d356894d5094f9486cf956fc/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2) | PDF | Camp team |
+| <a id="item-29"></a>29 | [Invisible Invaders · revised teaching framework · p. 3](https://github.com/pzg8794/EDU486/blob/828e303c893b1801d356894d5094f9486cf956fc/public-submissions/grounding-frameworks-part2.pdf#page=3) | PDF | Camp team |
+| <a id="item-31"></a>31 | [Communication and Positive Behavioral Support portfolio plan · L25–31](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/portfolio/portfolio-plan.md?plain=1#L25-L31) | MD | Source document |
 
-## Supplementary academic work
+## Returning to the beads
 
-These are additional works. The source and format are given in each link.
+I would leave the bracelet open and ask the learner to show me the part that repeats. The camp model and its revision offer a second way to see an idea change.
 
-<a id="reading-5"></a> **15** · [Physical models in computer science · PDF p. 2](https://github.com/pzg8794/EDU437-Physical-Models-Reflection/blob/dc4d7aaadf82b67399fc7294ad430f941f2084f4/readers/EDU437-physical-models-in-computer-science-education.pdf#page=2)<br>
-The reflection asks when a physical model clarifies a relationship and when its analogy can mislead a learner.
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| <a id="item-40"></a>40 | [Bead patterns · April 17 · L121–205](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260417-grade-3-software-morse-code-loop-patterns-beads.md?plain=1#L121-L205) | MD | Edited transcript |
+| Related | [Particle movement · the group’s initial model](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/02-shared-model.jpg) | JPG | Camp photograph |
+| Related | [Revising the group’s model of particle movement](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-29-day4-model-policy-advocacy.md#2-evidence-to-action-model-revision) | MD | Edited camp record |
+| <a id="reading-29"></a>Related | [Invisible Invaders · revising a model · p. 6](https://github.com/pzg8794/EDE477-Science_Major_Project-Journal/blob/1fde0090776b4bd8c637b054a843040682ca0980/readers/EDE477-science-major-project-invisible-invaders.pdf#page=6) | PDF | Related work |
+| <a id="reading-28"></a>Related | [Dignity, consent and neurodiversity · camp showcase and feedback · p. 4](https://github.com/pzg8794/EDE448-Module2_Journal/blob/ecd8413c3fd9a8198aa549b4fd93bc48609c44a2/readers/EDE448-module-2-dignity-consent-and-neurodiversity.pdf#page=4) | PDF | Related work |
 
-<a id="reading-22"></a> **25** · [Teaching AI as a learning partner · lines 25–29 · Markdown document (.md)](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/portfolio/puzzle-plan-evidence-map.md?plain=1#L25-L29)<br>
-The author’s course map names the five steps of the AI routine and connects them to privacy, access and student authorship.
+### Further reading
 
-<a id="reading-24"></a> **3** · [Many Ways to Be a Good Classmate · lines 13–22 · Markdown document (.md)](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/modules/Module1/assignments/teach-a-kit-for-kids-lesson/final.md?plain=1#L13-L22)<br>
-A separate lesson simulation proposes four peer actions for approaching a classmate without presuming what support they want.
+These related works have their numbered citations elsewhere in the portfolio.
 
-<a id="reading-25"></a> **23, 34** · [Conditions, functions and events · lines 3646–3652 · LaTeX source (.tex)](https://github.com/pzg8794/ede498c-integrating-cs-across-curriculum/blob/f8c05b8db96e976fd36fa4422eb882fccf1fae58/innovative-unit-minecraft/formal-module/minecraft_cs_module_warner.tex#L3646-L3652)<br>
-The computing glossary illustrates an event with a chat command and distinguishes a trigger from a decision inside a program.
+<a id="item-8"></a>[Digitally-Rich Teaching as a Justice-Centered Puzzle · December 4, 2025 · PDF](https://github.com/pzg8794/EDE484A-Final-Reflection-Journal/blob/28bdcd916eaef0ee55631e22296dd62a56551c00/readers/EDE484A-final-reflection-journal.pdf) · Reader excerpt
 
-<a id="reading-28"></a> **30** · [Camp showcase and participant feedback · PDF p. 4](https://github.com/pzg8794/EDE448-Module2_Journal/blob/ecd8413c3fd9a8198aa549b4fd93bc48609c44a2/readers/EDE448-module-2-dignity-consent-and-neurodiversity.pdf#page=4)<br>
-The journal describes several ways to present evidence to visitors and records requests for more time to investigate.
+<a id="item-10"></a>[Minecraft · May 2 assessment plan · p. 10 · PDF](https://drive.google.com/file/d/1ehlLUZwdryAxCAPGk4Ka4V1YgEmckgyz/view#page=10) · May 2 revision
 
-<a id="reading-29"></a> **29** · [Invisible Invaders · revising a model · PDF p. 6](https://github.com/pzg8794/EDE477-Science_Major_Project-Journal/blob/1fde0090776b4bd8c637b054a843040682ca0980/readers/EDE477-science-major-project-invisible-invaders.pdf#page=6)<br>
-A later adaptation of the camp asks learners to distinguish an observation, an explanation and an uncertainty before revising a model.
+<a id="item-23"></a>[Minecraft · when the Agent moves · March 18 · L13–43 · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260318-grade-4-turtle-rescue.md?plain=1#L13-L43) · Edited transcript
 
-<a id="reading-35"></a> **21** · [Who is missing from a graph? · PDF p. 2](https://github.com/pzg8794/EDE498B-Data-Inquiry-Reflective-Journal/blob/37d29b0b760473fc6ff254d4d6cfc2704cd9d77b/readers/EDE498B-data-inquiry-reflective-journal.pdf#page=2)<br>
-The journal uses a separate hospital-data example to examine missing observations and the limits of a graph.
+<a id="item-34"></a>[Sphero · ambient light and events · March 6 · L31–199 · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260306-grade-3-sphero-class-review.md?plain=1#L31-L199) · Edited transcript
+
+<a id="reading-5"></a> Related reading · [Physical models in computer science · p. 2 · PDF](https://github.com/pzg8794/EDU437-Physical-Models-Reflection/blob/dc4d7aaadf82b67399fc7294ad430f941f2084f4/readers/EDU437-physical-models-in-computer-science-education.pdf#page=2)
+
+<a id="reading-22"></a> Related reading · [Inclusive classroom evidence map · using AI in project planning · L25–29 · MD](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/portfolio/puzzle-plan-evidence-map.md?plain=1#L25-L29)
+
+<a id="reading-24"></a> Related reading · [Many Ways to Be a Good Classmate · separate activity · L13–22 · MD](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/modules/Module1/assignments/teach-a-kit-for-kids-lesson/final.md?plain=1#L13-L22)
+
+<a id="reading-25"></a> Related reading · [Conditions, functions and events · module source · L3646–3652 · TEX](https://github.com/pzg8794/ede498c-integrating-cs-across-curriculum/blob/f8c05b8db96e976fd36fa4422eb882fccf1fae58/innovative-unit-minecraft/formal-module/minecraft_cs_module_warner.tex#L3646-L3652)
+
+<a id="reading-35"></a> Related reading · [CRISP in Practice: Data, Equity, and Computational Thinking · p. 2 · PDF](https://github.com/pzg8794/EDE498B-Data-Inquiry-Reflective-Journal/blob/37d29b0b760473fc6ff254d4d6cfc2704cd9d77b/readers/EDE498B-data-inquiry-reflective-journal.pdf#page=2)
 
 ---
 

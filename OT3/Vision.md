@@ -2,7 +2,7 @@
 
 # An integrated educational vision
 
-## Six educational branches
+**1 · Understanding the context**
 
 The six strategy pieces describe how I organize my work. The branches identify what I am learning to notice as a teacher.
 
@@ -24,115 +24,50 @@ The six strategy pieces describe how I organize my work. The branches identify w
 <a id="branch-6"></a> **B6 · Professional identity, reflection and advocacy**<br>
 [§2.1](2.1.md) · [§2.5](2.5.md)
 
-## The Puzzle Plan
-
-How can a researcher’s concern with uncertainty help a teacher interpret an unexpected response?
-
-**Supporting artifacts**
-
-| Evidence | Artifact — opens the file | Format | Edition / access |
-|:--|:--|:--|:--|
-| 1 | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | Markdown document (.md) | Published strategy |
-
-## Understand context before judging the result.
-
-What information about the task would help explain the result?
-
-**Supporting artifacts**
-
-| Evidence | Artifact — opens the file | Format | Edition / access |
-|:--|:--|:--|:--|
-| 2 | [The six educational branches.md · lines 5–24](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/strategy/puzzle-plan.md?plain=1#L5-L24) | Markdown document (.md) | Source file |
-
-## EQUITAS · An educational application
-
-Which part of a classroom story invites more than one explanation?
-
-**Supporting artifacts**
-
-| Evidence | Artifact — opens the file | Format | Edition / access |
-|:--|:--|:--|:--|
-| 3 | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source file |
-
-## Six strategy pieces · Organizing the work
-
-The six strategy pieces organize the work. The six educational branches guide the questions asked of it.
-
-| Evidence | Artifact — opens the file | Format | Edition / access |
-|:--|:--|:--|:--|
-| 2 | [The six educational branches.md · lines 5–24](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/strategy/puzzle-plan.md?plain=1#L5-L24) | Markdown document (.md) | Source file |
-| 1 | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | Markdown document (.md) | Published strategy |
-| 3 | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source file |
-
-**Figure 1.1 · The branches and the work they organize**
-
-| Evidence | Artifact — opens the file | Format | Edition / access |
-|:--|:--|:--|:--|
-| 2 | [The six educational branches.md · lines 5–24](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/strategy/puzzle-plan.md?plain=1#L5-L24) | Markdown document (.md) | Source file |
-| 1 | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | Markdown document (.md) | Published strategy |
-| 3 | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source file |
-
 ## 1.1 Six educational branches
 
-Read a single coding task through two branches. How do language and assessment each affect what becomes visible?
+The six branches describe what I attend to as an educator. The six strategy pieces describe how I organize and revisit the work.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 1 | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | Markdown document (.md) | Published strategy |
-| 4 | [EQUITAS research topic plan.pdf](https://docs.google.com/document/d/1-nq7yNRULRR0MRESSOHWBmL-xcnN8F9V8Im45dctAOk/export?format=pdf) | PDF | Source file |
-| 5 | [Inclusive classroom evidence map.md · lines 19–35](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/portfolio/puzzle-plan-evidence-map.md?plain=1#L19-L35) | Markdown document (.md) | Source file |
-| 5 | [Inclusive classroom evidence map.md](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/portfolio/puzzle-plan-evidence-map.md) | Markdown document (.md) | Source file |
+| <a id="item-2"></a>2 | [The six educational branches · L5–24](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/strategy/puzzle-plan.md?plain=1#L5-L24) | MD | Published strategy |
+| <a id="item-1"></a>1 | [The Puzzle Plan · six educational branches · L14–31](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md#L14-L31)<br>[The Puzzle Plan · Portfolio Strategy and Academic Registry](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | MD | Published strategy |
+
+## From research to a story
+
+In my research I ask whose experience a data set represents. In my EQUITAS lesson I ask what a child could learn by listening to someone else’s account.
+
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| <a id="item-4"></a>4 | [EQUITAS · research topic options for bioinformatics and inclusive education](https://docs.google.com/document/d/1-nq7yNRULRR0MRESSOHWBmL-xcnN8F9V8Im45dctAOk/export?format=pdf) | PDF | Source document |
+| Related | [EQUITAS · research definition · L60](https://github.com/pzg8794/EQUITAS-Research-Paper.tex/blob/0e2e83a599ab3261c13cd734156bfb20ecf187f2/main.tex#L60) | TEX | Related work |
+| <a id="item-3"></a>3 | [Understanding Our Classmates — Everyone Has a Story](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source document |
+| 3 | [EQUITAS · exit ticket and scoring guide · p. 2](https://drive.google.com/file/d/1YdeD_F4gBeLnToUaSIqyZrE0JDNArMhA/view#page=2) | PDF | Related EQUITAS rubric |
 
 ## 1.2 The same question across different settings
 
-What disappears when a teacher sees only the selected answer or the finished program?
+Groups watching the Nike film followed the images, sound or audience. Listening to the group discussing disability changed what I would ask about the child sitting alone in my story.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 3 | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source file |
+| <a id="item-33"></a>33 | [Nike film · images, sound and inclusion · October 21 · L25–403](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/2026-10-21-nike-inclusion-campaign.md?plain=1#L25-L403) | MD | Edited transcript |
+| 33 | [Nike campaign · introducing the task · 00:04:52](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/2026-10-21-nike-inclusion-campaign.md#t-000452) | MD | Edited transcript |
 
 ## Strategic Academic Work Integration
 
-Follow the movement from a proposed connection between disciplines to a revised teaching task.
+Follow the decision about access from the classroom evidence map into lesson planning. The disability activity and the second classmate lesson are separate designs.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 1 | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | Markdown document (.md) | Published strategy |
-| 5 | [Inclusive classroom evidence map.md · lines 19–35](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/portfolio/puzzle-plan-evidence-map.md?plain=1#L19-L35) | Markdown document (.md) | Source file |
-| 5 | [Inclusive classroom evidence map.md](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/portfolio/puzzle-plan-evidence-map.md) | Markdown document (.md) | Source file |
+| <a id="item-5"></a>5 | [Inclusive classroom evidence map · Minecraft and AI projects · L19–35](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/portfolio/puzzle-plan-evidence-map.md?plain=1#L19-L35) | MD | Source document |
+| 5 | [Inclusive classroom evidence map](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/portfolio/puzzle-plan-evidence-map.md) | MD | Source document |
+| Related | [How the academic catalogue connects the two portfolios · L64–72](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md#L64-L72) | MD | Published strategy |
+| Related | [Disability in media · separate EDU442 group activity · L39–54](https://github.com/pzg8794/EDU442-Week12-GroupB-Activity/blob/48e3b5c8139a6f5b77573ca917c06e0c5f7c1452/WEEK12_ACTIVITY_PLAN.md?plain=1#L39-L54) | MD | Related work |
+| <a id="reading-24"></a>Related | [Many Ways to Be a Good Classmate · separate activity · L13–22](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/modules/Module1/assignments/teach-a-kit-for-kids-lesson/final.md?plain=1#L13-L22) | MD | Related work |
 
-**Figure 1.2 · How a design changes across courses**
+<a id="reading-0"></a> Related reading · [The Puzzle Plan · six educational branches · source view · L14–31 · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/strategy/portfolio-strategy.md?plain=1#L14-L31)
 
-| Evidence | Artifact — opens the file | Format | Edition / access |
-|:--|:--|:--|:--|
-| 1 | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | Markdown document (.md) | Published strategy |
-| 5 | [Inclusive classroom evidence map.md · lines 19–35](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/portfolio/puzzle-plan-evidence-map.md?plain=1#L19-L35) | Markdown document (.md) | Source file |
-| 5 | [Inclusive classroom evidence map.md](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/portfolio/puzzle-plan-evidence-map.md) | Markdown document (.md) | Source file |
-
-## Artifact index
-
-Select a filename to open its existing source. Access required or restricted identifies an original that retains its existing permissions.
-
-| No. | Artifact — opens the file | Format | Portfolio page | What it supports |
-|:--|:--|:--|:--|:--|
-| <a id="item-1"></a>**1** | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md)| Markdown | 1, 2 | The published strategy explains how academic preparation, evidence and adaptation connect. The companion manuscript uses a separately paginated edition. |
-| <a id="item-2"></a>**2** | [The six educational branches.md · lines 5–24](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/strategy/puzzle-plan.md?plain=1#L5-L24) | Markdown document (.md) | 1 | Use the branch codes to read one lesson from several perspectives. A question about who can explain a solution connects language, assessment and instructional design. |
-| <a id="item-3"></a>**3** | [Understanding Our Classmates — Everyone Has a Story.pdf](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | 1, 2 | The planned EQUITAS lesson invites children to offer two interpretations of a fictional scene. Drawing, writing and bilingual sentence frames give them ways to explain which detail matters. |
-| <a id="item-4"></a>**4** | [EQUITAS research topic plan.pdf](https://docs.google.com/document/d/1-nq7yNRULRR0MRESSOHWBmL-xcnN8F9V8Im45dctAOk/export?format=pdf) | PDF | 2 | The proposal brings bioinformatics and inclusive education together. Follow the question of whose experience a model represents into the later lesson on interpreting a graph. |
-| <a id="item-5"></a>**5** | [Inclusive classroom evidence map.md · lines 19–35](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/portfolio/puzzle-plan-evidence-map.md?plain=1#L19-L35)<br>[Inclusive classroom evidence map.md](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/portfolio/puzzle-plan-evidence-map.md) | Markdown document (.md) | 2 | Compare the Minecraft and AI entries. A finished product can hide a learner’s reasoning or give the learner credit for a decision a tool made. |
-
-## Supplementary academic work
-
-These are additional works. The source and format are given in each link.
-
-<a id="reading-0"></a> **1** · [Puzzle Plan · six educational branches · lines 14–31 · Markdown document (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/strategy/portfolio-strategy.md?plain=1#L14-L31)<br>
-The public strategy connects the six branches to teaching proficiencies and identifies where EQUITAS contributes.
-
-<a id="reading-3"></a> **4** · [From RNA analysis to classroom inquiry · PDF p. 2](https://github.com/pzg8794/EDE477-Science_Experience_Reflection-Journal/blob/d6efbe34fe0ed3214ef4aaad7fdb3fc218ffc8da/readers/EDE477-science-experience-reflection.pdf#page=2)<br>
-This later reflection connects decisions about which samples to compare with a teaching question about the limits of a scientific model.
-
-<a id="reading-24"></a> **3** · [Many Ways to Be a Good Classmate · lines 13–22 · Markdown document (.md)](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/modules/Module1/assignments/teach-a-kit-for-kids-lesson/final.md?plain=1#L13-L22)<br>
-A separate lesson simulation proposes four peer actions for approaching a classmate without presuming what support they want.
+<a id="reading-3"></a> Related reading · [From RNA analysis to classroom inquiry · p. 2 · PDF](https://github.com/pzg8794/EDE477-Science_Experience_Reflection-Journal/blob/d6efbe34fe0ed3214ef4aaad7fdb3fc218ffc8da/readers/EDE477-science-experience-reflection.pdf#page=2)
 
 ---
 

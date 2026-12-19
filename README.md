@@ -32,7 +32,7 @@ Follow ten proficiencies from the first interpretation of a learner’s work to 
 
 ## [Portfolio II · OT3 · Digitally-Rich Teaching](OT3/README.md)
 
-Trace a choice of tools through access, representation, assessment and the limits of a result. Sections 2.1–2.5 form the core of this portfolio.
+I begin with a child who saw a pattern in my beads. Section 1 asks what I might miss. Section 2 follows the choices learners make with different tools. Section 3 returns to the time they need to try again. Appendix A brings the lessons together. Appendix B distinguishes the plans, classroom exchanges and reflections.
 
 | [§2.1](OT3/2.1.md) | [§2.2](OT3/2.2.md) | [§2.3](OT3/2.3.md) | [§2.4](OT3/2.4.md) | [§2.5](OT3/2.5.md) |
 | :---: | :---: | :---: | :---: | :---: |
@@ -47,7 +47,11 @@ Trace a choice of tools through access, representation, assessment and the limit
 | Sphero | [What signals readiness for a new challenge?](CS/P1.md) | [When does an instruction run?](OT3/Exhibits.md#exhibit-4) |
 | EQUITAS and the Nike discussion | [Which assumptions shape a first impression?](CS/P2.md) | [What could an observation leave out?](OT3/Exhibits.md#exhibit-2) |
 | Binary Literacy | [Why does the position of a bit matter?](CS/P4.md) | [What stays the same when cards become code?](OT3/2.3.md) |
-| Minecraft | [How does the first run inform assessment?](CS/P5.md) | [Which supports preserve the learner’s reasoning?](OT3/2.2.md) |
+| Minecraft | [How does the first run inform assessment?](CS/P5.md) | [Where was the first unexpected turn?](OT3/Exhibits.md#exhibit-1) |
+| Bee coding | [How do partners plan the route?](CS/P7.md) | [What did the paper arrows make visible?](OT3/2.1.md) |
+| Squishy Circuits | [How did teams assemble a circuit?](CS/P8.md) | [What should I test before judging an answer?](OT3/2.4.md) |
+| LEGO sail cars | [How did teams build together?](CS/P8.md) | [Who gets to redesign after the race?](OT3/Synthesis.md) |
+| Invisible Invaders | [How did the investigation develop?](CS/P3.md) | [What did the campers ask us to change?](OT3/Scope.md#scope-4) |
 | AI-supported projects | [Who decides what to keep?](CS/P10.md) | [How can a learner question a suggestion?](OT3/2.4.md) |
 
 ## Original materials and reader copies

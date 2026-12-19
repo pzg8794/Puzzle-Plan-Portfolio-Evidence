@@ -2,81 +2,85 @@
 
 # Evidence scope and source notes
 
+**B · What each source can tell us**
+
+<a id="scope-1"></a>
+
 ## B.1 Basis of the evidence
 
-Identify who designed, taught, supported or critiqued each activity before interpreting its results.
+I designed the RNA activity and revisited my readmission calculations. I examined the healthcare case, whose authorship is unresolved. My cooperating educator proposed the word wall and I helped troubleshoot it.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 17 | [RNA Bias Detection Lab.pdf](https://drive.google.com/file/d/1x6uqH51l2N5UTXnjfR-zKVFa-3xqIKR5/view) | PDF | Source file |
-| 21 | [DSCI633-Project-PiterGarcia-V2.pdf](https://drive.google.com/file/d/1RHLyW19uH10JMPUrm9DRNSsQjZ5JIsXt/view#page=14) | PDF | Original report · pp. 14 and 130 |
-| 19 | [AI Ethics in Healthcare · case for critique.txt](https://drive.google.com/file/d/1M9d5Ovi0S2MvIqeeXxhX7GhiQlutdkQb/view) | Case text (.txt) | Source file |
-| 20 | [LEGO word wall — QR-code project and vocabulary — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260212-grade-1-lego-wall.md#t-000034) | Transcript excerpt (.md) | Public reader · de-identified excerpt |
+| <a id="item-17"></a>17 | [RNA Bias Detection Lab](https://drive.google.com/file/d/1x6uqH51l2N5UTXnjfR-zKVFa-3xqIKR5/view) | PDF | Source document |
+| <a id="item-21"></a>21 | [Hospital readmissions · coding the outcome · p. 14](https://drive.google.com/file/d/1RHLyW19uH10JMPUrm9DRNSsQjZ5JIsXt/view#page=14)<br>[Hospital readmissions · prediction counts · p. 130](https://drive.google.com/file/d/1RHLyW19uH10JMPUrm9DRNSsQjZ5JIsXt/view#page=130) | PDF | Revised report |
+| <a id="item-19"></a>19 | [AI Ethics in Healthcare · case for critique](https://drive.google.com/file/d/1M9d5Ovi0S2MvIqeeXxhX7GhiQlutdkQb/view) | TXT | Authorship unresolved |
+| <a id="item-20"></a>20 | [LEGO word wall · classroom transcript · February 12](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260212-grade-1-lego-wall.md) | MD | Edited transcript |
+
+<a id="scope-2"></a>
 
 ## B.2 Coursework and classroom practice
 
-Where does the account of classroom teaching come from, and what does the practicum entry establish?
+Warner describes the EDF490 practicum. The sail-car transcript and photograph come from student teaching (EDF436). My ED452C reflection explains why I would protect a second trial.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
+| <a id="item-39"></a>39 | [Warner School · EDF490 internship requirement](https://www.warner.rochester.edu/degree/coursework/advanced-certificate-digitally-rich-teaching-k-12-schools#3629) | Web | Program context only |
+| <a id="item-45"></a>45 | [LEGO sail cars · April 9 · L13–445](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md?plain=1#L13-L445) | MD | Edited transcript |
+| 45 | [Fitting the paper sail](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-assembly.jpg) | JPG | April 9 assembly |
+| <a id="item-46"></a>46 | [Why did redesign come last? · ED452C · L10–14](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/discussions/session-04-discussion-post.md#L10-L14) | MD | ED452C · Session 4 |
+
+<a id="scope-3"></a>
 
 ## B.3 Privacy and access to sources
 
-Which materials can a reader inspect publicly while classroom exchanges remain confidential?
+I use edited excerpts that omit names. Transcription can introduce errors. A speaker number alone cannot establish who taught a lesson. The portfolio strategy explains how I select and connect these materials.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 1 | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | Markdown document (.md) | Published strategy |
+| <a id="item-1"></a>1 | [The Puzzle Plan · Portfolio Strategy and Academic Registry](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | MD | Published strategy |
+| <a id="reading-0"></a>1 | [The Puzzle Plan · six educational branches · source view · L14–31](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/strategy/portfolio-strategy.md?plain=1#L14-L31) | MD | Published strategy |
+
+<a id="scope-4"></a>
 
 ## B.4 How I connect research with my teaching
 
-How could a learner’s account of using a sketch guide a revision to the next lesson?<br>
-**Reading**  [Universal Design for Learning guidelines · Web guidelines](https://udlguidelines.cast.org/)
-
-**Supporting artifacts**
+A learner can move an arrow, trace a path or explain a turn. Campers asked for more time to investigate. Their feedback tells me something the microscope image alone cannot.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 21 | [DSCI633-Project-PiterGarcia-V2.pdf](https://drive.google.com/file/d/1RHLyW19uH10JMPUrm9DRNSsQjZ5JIsXt/view#page=14) | PDF | Original report · pp. 14 and 130 |
-| 28 | Readmission study presentation · slide 4 (restricted) | PDF | Source file · Authorized access |
+| Related | [CAST · multiple media for communication](https://udlguidelines.cast.org/action-expression/expression-communication/multiple-media/) | Web | Published source |
+| <a id="item-42"></a>42 | [March 9 · Bee route and arrows](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/bee-route-direction-cards.jpg) | JPG | Lesson materials |
+| Related | [Sand investigation guide](https://drive.google.com/file/d/1gn0-Nh0TenbAvxtAMLPp2irXRw3VcNHz/view) | PDF | Camp team |
+| Related | [Sand investigation · microscope display](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/03-microscope-view.jpg) | JPG | Camp photograph |
+| <a id="item-30"></a>30 | [Camp feedback · time for hands-on investigation](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-31-day6-youth-retrospective.md#1-more-time-and-more-hands-on-investigation) | MD | Edited camp record |
+| 30 | [Invisible Invaders · post-camp revisions · p. 2](https://github.com/pzg8794/EDU486/blob/828e303c893b1801d356894d5094f9486cf956fc/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2) | PDF | Camp team |
 
-## Artifact index
+## Unassigned media · no lesson attribution
 
-Select a filename to open its existing source. Access required or restricted identifies an original that retains its existing permissions.
+These two stills and the muted recording have no verified lesson attribution. I leave them out of the numbered teaching examples.
 
-| No. | Artifact — opens the file | Format | Portfolio page | What it supports |
-|:--|:--|:--|:--|:--|
-| <a id="item-1"></a>**1** | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md)| Markdown | 21 | The published strategy explains how academic preparation, evidence and adaptation connect. The companion manuscript uses a separately paginated edition. |
-| <a id="item-17"></a>**17** | [RNA Bias Detection Lab.pdf](https://drive.google.com/file/d/1x6uqH51l2N5UTXnjfR-zKVFa-3xqIKR5/view) | PDF | 21 | Trace a bar in the graph to the code that generates its height. Random numbers supply the values, so the proposed revision identifies the graph as a simulation. |
-| <a id="item-19"></a>**19** | [AI Ethics in Healthcare · case for critique.txt](https://drive.google.com/file/d/1M9d5Ovi0S2MvIqeeXxhX7GhiQlutdkQb/view) | Case text (.txt) | 21 | The portfolio examines a unit of uncertain authorship to ask how reference labels affect error rates. The author chose the counts in §2.3 to illustrate how the denominator affects the rate. |
-| <a id="item-20"></a>**20** | [LEGO word wall — QR-code project and vocabulary — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260212-grade-1-lego-wall.md#t-000034) | Transcript excerpt (.md) | 21 | The cooperating educator proposed linking vocabulary to peer explanations. The author helped learners troubleshoot the prototype and later considered how a listener could reach an example if scanning failed. |
-| <a id="item-21"></a>**21** | [DSCI633-Project-PiterGarcia-V2.pdf](https://drive.google.com/file/d/1RHLyW19uH10JMPUrm9DRNSsQjZ5JIsXt/view#page=14)<br>[DSCI633-Project-PiterGarcia-V2.pdf](https://drive.google.com/file/d/1RHLyW19uH10JMPUrm9DRNSsQjZ5JIsXt/view#page=130)<br>[DSCI633-Project-PiterGarcia-V2.pdf](https://drive.google.com/file/d/1RHLyW19uH10JMPUrm9DRNSsQjZ5JIsXt/view) | PDF | 21 | Compare the binary outcome code on original page 14 with the aggregate counts on original page 130. The model identified 204 of 535 early readmissions (38.13%), while 61.67% is the mean of the two class recall rates. |
-| <a id="item-28"></a>**28** | Readmission study presentation · slide 4 (restricted) | PDF | Related | Compare slide 4 with the counts in the revised report. Early-readmission recall answers a different question from the average recall across both classes. |
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| Related | [Participation still at 2 seconds · lesson unconfirmed](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Media/classroom-participation-anonymized-02s.jpg) | JPG | Lesson unconfirmed |
+| Related | [Silent classroom clip · lesson unconfirmed](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/be0ba06aec3cf7509e949dff4228ef561e1b08c2/Artifacts/Classroom-Media/classroom-participation-anonymized.mp4) | MP4 | Lesson unconfirmed |
+| Related | [Participation still at 24 seconds · lesson unconfirmed](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/be0ba06aec3cf7509e949dff4228ef561e1b08c2/Artifacts/Classroom-Media/classroom-participation-anonymized-24s.jpg) | JPG | Lesson unconfirmed |
 
-## Supplementary academic work
+The March 5 transcript documents the circuit test. The March 26 photographs show a later assembly. I use the photographs to identify components and the conversation to interpret a decision.
 
-These are additional works. The source and format are given in each link.
+### Further reading
 
-<a id="reading-0"></a> **1** · [Puzzle Plan · six educational branches · lines 14–31 · Markdown document (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/strategy/portfolio-strategy.md?plain=1#L14-L31)<br>
-The public strategy connects the six branches to teaching proficiencies and identifies where EQUITAS contributes.
+These related works have their numbered citations elsewhere in the portfolio.
 
-<a id="reading-32"></a> **17** · [RNA Bias Detection Lab · rationale · PDF p. 2](https://github.com/pzg8794/EDE498A-RNA-Bias-Detection-Reflection/blob/439e7b69928b44dbd3786cc190c3859a8e5e6a8f/readers/EDE498A-asynchronous-activity-reflection.pdf#page=2)<br>
-The design rationale for the same lab explains the choice of Colab and how learners could inspect a visualization or change an input.
+<a id="item-28"></a>[Predicting Hospital Readmissions · slide 4 · PDF](https://docs.google.com/presentation/d/104OFZabmEXQGP_xwtPGOaWqHLrEidkc51e5hmSoSE20/export/pdf#page=4) · Slide 4 · compare #21
 
-<a id="reading-33"></a> **19** · [Recognizing a counting error in code · PDF p. 2](https://github.com/pzg8794/EDU437-Coding-as-Literacy-Midpoint-Reflection/blob/f522a79b34c34c41560a21435c18407a555a17be/readers/EDU437-coding-as-literacy-midpoint-reflection.pdf#page=2)<br>
-This separate EQUITAS notebook reflection describes a counting error in an exercise on false negatives.
+<a id="reading-32"></a> Related reading · [Reflection on the RNA Bias Detection Lab · p. 2 · PDF](https://github.com/pzg8794/EDE498A-RNA-Bias-Detection-Reflection/blob/439e7b69928b44dbd3786cc190c3859a8e5e6a8f/readers/EDE498A-asynchronous-activity-reflection.pdf#page=2)
 
-<a id="reading-34"></a> **20** · [Assessing a collaborative process · PDF p. 3](https://github.com/pzg8794/EDE484A-Module-2-Reflective-Journal/blob/c39d75d1b268c669d1bc0733d2d4b624b2b8e724/readers/EDE484A-module-2.pdf#page=3)<br>
-The journal considers how to recognize individual contributions in a shared product and what families should know about use of that work.
+<a id="reading-33"></a> Related reading · [Recognizing a counting error in code · p. 2 · PDF](https://github.com/pzg8794/EDU437-Coding-as-Literacy-Midpoint-Reflection/blob/f522a79b34c34c41560a21435c18407a555a17be/readers/EDU437-coding-as-literacy-midpoint-reflection.pdf#page=2)
 
-<a id="reading-35"></a> **21, 28** · [Who is missing from a graph? · PDF p. 2](https://github.com/pzg8794/EDE498B-Data-Inquiry-Reflective-Journal/blob/37d29b0b760473fc6ff254d4d6cfc2704cd9d77b/readers/EDE498B-data-inquiry-reflective-journal.pdf#page=2)<br>
-The journal uses a separate hospital-data example to examine missing observations and the limits of a graph.
+<a id="reading-34"></a> Related reading · [Assessing a collaborative process · p. 3 · PDF](https://github.com/pzg8794/EDE484A-Module-2-Reflective-Journal/blob/c39d75d1b268c669d1bc0733d2d4b624b2b8e724/readers/EDE484A-module-2.pdf#page=3)
 
-### Context records
-
-<a id="item-39"></a>
-
-**39 · EDF490 course context.** The owning course register states that no course-specific artifact has been verified. The course entry establishes context and is excluded from the artifact table.
+<a id="reading-35"></a> Related reading · [CRISP in Practice: Data, Equity, and Computational Thinking · p. 2 · PDF](https://github.com/pzg8794/EDE498B-Data-Inquiry-Reflective-Journal/blob/37d29b0b760473fc6ff254d4d6cfc2704cd9d77b/readers/EDE498B-data-inquiry-reflective-journal.pdf#page=2)
 
 ---
 
