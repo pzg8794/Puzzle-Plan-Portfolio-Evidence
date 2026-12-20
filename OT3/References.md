@@ -1,10 +1,10 @@
-[The Puzzle Plan](../README.md)  /  [Digitally-Rich Teaching](README.md)  /  p. 22
+[The Puzzle Plan](../README.md)  /  [Digitally-Rich Teaching](README.md)  /  p. 20
 
 # References
 
 The linked titles open the cited academic works or their publisher records. Access to a full article can depend on a library subscription. The [exhibits](Exhibits.md) connect classroom materials with the decisions discussed in the portfolio.
 
-## Page 22
+## Page 20
 
 <a id="ref-156"></a>
 

@@ -1,4 +1,4 @@
-[The Puzzle Plan](../README.md)  /  [Digitally-Rich Teaching](README.md)  /  p. 21
+[The Puzzle Plan](../README.md)  /  [Digitally-Rich Teaching](README.md)  /  p. 19
 
 # Evidence scope and source notes
 

@@ -1,4 +1,4 @@
-[The Puzzle Plan](../README.md)  /  [Digitally-Rich Teaching](README.md)  /  pp. 17–21
+[The Puzzle Plan](../README.md)  /  [Digitally-Rich Teaching](README.md)  /  pp. 15–18
 
 # Selected evidence packages
 

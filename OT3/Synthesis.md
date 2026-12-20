@@ -1,4 +1,4 @@
-[The Puzzle Plan](../README.md)  /  [Digitally-Rich Teaching](README.md)  /  pp. 15–16
+[The Puzzle Plan](../README.md)  /  [Digitally-Rich Teaching](README.md)  /  pp. 13–14
 
 # Bringing digitally-rich teaching together
 

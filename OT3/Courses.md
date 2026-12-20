@@ -1,10 +1,10 @@
-[The Puzzle Plan](../README.md)  /  [Digitally-Rich Teaching](README.md)  /  p. 24
+[The Puzzle Plan](../README.md)  /  [Digitally-Rich Teaching](README.md)  /  p. 22
 
 # Course code key
 
 Use the course codes in the page footers to locate the corresponding course in the academic catalogue.
 
-## Page 24
+## Page 22
 
 <a id="ref-175"></a>
 

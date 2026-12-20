@@ -1,4 +1,4 @@
-[The Puzzle Plan](../README.md)  /  [Digitally-Rich Teaching](README.md)  /  p. 23
+[The Puzzle Plan](../README.md)  /  [Digitally-Rich Teaching](README.md)  /  p. 21
 
 # My course journals
 
