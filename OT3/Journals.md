@@ -1,6 +1,6 @@
 [The Puzzle Plan](../README.md)  /  [Digitally-Rich Teaching](README.md)  /  p. 21
 
-# My course journals
+# Academic Journals
 
 ## Who gets to speak?
 

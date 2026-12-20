@@ -1,6 +1,6 @@
 [The Puzzle Plan](../README.md)  /  [Digitally-Rich Teaching](README.md)  /  p. 3
 
-# Digitally-rich teaching synthesis
+# Digitally-rich Teaching Synthesis
 
 **2 · Examining the tool**
 
@@ -50,4 +50,4 @@ These related works have their numbered citations elsewhere in the portfolio.
 
 ---
 
-[← An integrated educational vision](Vision.md)  ·  [Contents](README.md)  ·  [2.1 Technology is never neutral →](2.1.md)
+[← An Integrated Educational Vision](Vision.md)  ·  [Contents](README.md)  ·  [2.1 Technology is never neutral →](2.1.md)

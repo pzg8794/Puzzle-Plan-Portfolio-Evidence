@@ -44,4 +44,4 @@ These related works have their numbered citations elsewhere in the portfolio.
 
 ---
 
-[Contents](README.md)  ·  [An integrated educational vision →](Vision.md)
+[Contents](README.md)  ·  [An Integrated Educational Vision →](Vision.md)

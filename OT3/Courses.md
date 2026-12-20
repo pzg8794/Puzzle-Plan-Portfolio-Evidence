@@ -88,4 +88,4 @@ The practicum listing describes the program. The other files show a unit, a clas
 
 ---
 
-[← My course journals](Journals.md)  ·  [Contents](README.md)
+[← Academic Journals](Journals.md)  ·  [Contents](README.md)

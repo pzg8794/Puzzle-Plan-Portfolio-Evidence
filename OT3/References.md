@@ -36,4 +36,4 @@ Sentance, S., Waite, J., & Kallia, M. (2019). [Teaching computer programming wit
 
 ---
 
-[← Evidence scope and source notes](Scope.md)  ·  [Contents](README.md)  ·  [My course journals →](Journals.md)
+[← Evidence Scope and Source Notes](Scope.md)  ·  [Contents](README.md)  ·  [Academic Journals →](Journals.md)

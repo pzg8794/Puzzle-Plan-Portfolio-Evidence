@@ -38,7 +38,7 @@ I begin with a child who saw a pattern in my beads. Section 1 asks what I might 
 | :---: | :---: | :---: | :---: | :---: |
 | [Vision](OT3/Vision.md) | [Synthesis](OT3/Synthesis.md) | [Exhibits](OT3/Exhibits.md) | [Journals](OT3/Journals.md) | [Scope](OT3/Scope.md) |
 
-[Portfolio Orientation](OT3/Overview.md) · [Digitally-rich teaching synthesis](OT3/Teaching.md) · [Bringing digitally-rich teaching together](OT3/Synthesis.md) · [Selected evidence packages](OT3/Exhibits.md) · [Evidence scope and source notes](OT3/Scope.md) · [References](OT3/References.md) · [My course journals](OT3/Journals.md) · [Course code key](OT3/Courses.md)
+[Portfolio Orientation](OT3/Overview.md) · [Digitally-rich Teaching Synthesis](OT3/Teaching.md) · [Bringing Digitally-rich Teaching Together](OT3/Synthesis.md) · [Selected Evidence Packages](OT3/Exhibits.md) · [Evidence Scope and Source Notes](OT3/Scope.md) · [References](OT3/References.md) · [Academic Journals](OT3/Journals.md) · [Course code key](OT3/Courses.md)
 
 ## One lesson, two questions
 

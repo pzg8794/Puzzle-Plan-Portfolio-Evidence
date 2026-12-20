@@ -1,6 +1,6 @@
 [The Puzzle Plan](../README.md)  /  [Digitally-Rich Teaching](README.md)  /  p. 19
 
-# Evidence scope and source notes
+# Evidence Scope and Source Notes
 
 **B · What each source can tell us**
 
@@ -84,4 +84,4 @@ These related works have their numbered citations elsewhere in the portfolio.
 
 ---
 
-[← Selected evidence packages](Exhibits.md)  ·  [Contents](README.md)  ·  [References →](References.md)
+[← Selected Evidence Packages](Exhibits.md)  ·  [Contents](README.md)  ·  [References →](References.md)

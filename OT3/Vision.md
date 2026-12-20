@@ -1,6 +1,6 @@
 [The Puzzle Plan](../README.md)  /  [Digitally-Rich Teaching](README.md)  /  pp. 1–2
 
-# An integrated educational vision
+# An Integrated Educational Vision
 
 **1 · Understanding the context**
 
@@ -71,4 +71,4 @@ Follow the decision about access from the classroom evidence map into lesson pla
 
 ---
 
-[← Portfolio Orientation](Overview.md)  ·  [Contents](README.md)  ·  [Digitally-rich teaching synthesis →](Teaching.md)
+[← Portfolio Orientation](Overview.md)  ·  [Contents](README.md)  ·  [Digitally-rich Teaching Synthesis →](Teaching.md)

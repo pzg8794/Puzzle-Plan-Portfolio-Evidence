@@ -1,6 +1,6 @@
 [The Puzzle Plan](../README.md)  /  [Digitally-Rich Teaching](README.md)  /  pp. 15–18
 
-# Selected evidence packages
+# Selected Evidence Packages
 
 **A · Six ways to examine a teaching decision**
 
@@ -8,7 +8,7 @@
 
 <a id="exhibit-1"></a>
 
-## A.1 Designing evidence for instructional decisions
+## A.1 Designing Evidence for Instructional Decisions
 
 I asked whether the paper bee game helped. In Minecraft I would ask partners to locate the first unexpected move. Compare the March plan with the May assessment, planning sheet and role card.
 
@@ -20,7 +20,7 @@ I asked whether the paper bee game helped. In Minecraft I would ask partners to 
 | <a id="item-41"></a>41 | [Bee coding · March 24 · L13–25](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260324-grade-4-kid-friendly-coding-puzzles-bookmarking-ai-plans.md?plain=1#L13-L25) | MD | Edited transcript |
 | <a id="item-32"></a>32 | [Minecraft · distinguishing types of difficulty · p. 6](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_1_unit_plan_design/ED452B_Minecraft_Unit_Plan_First_Pass_2026-03-19.pdf#page=6) | PDF | March 19 plan |
 | <a id="item-10"></a>10 | [Minecraft · May 2 assessment plan · p. 10](https://drive.google.com/file/d/1ehlLUZwdryAxCAPGk4Ka4V1YgEmckgyz/view#page=10) | PDF | May 2 revision |
-| 10 | [Minecraft · assessment plan · L225–263](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L225-L263)<br>[Minecraft · planning sheet · L561–569](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L561-L569)<br>[Minecraft · partner roles · L600–604](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L600-L604) | TEX | May 2 revision |
+| 10 | [Minecraft · assessment plan · L225–263](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L225-L263)<br>[Minecraft · goal of activating both gold plates · L388–394](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L388-L394)<br>[Minecraft · planning sheet · L561–569](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L561-L569)<br>[Minecraft · partner roles · L600–604](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L600-L604) | TEX | May 2 revision |
 | <a id="item-14"></a>14 | [Minecraft reflection on the two gold plates · p. 3](https://drive.google.com/file/d/1i_OWGjv6j9DvgDsrUndrSzSeo84K6ZBX/view#page=3) | PDF | Reflection slides |
 
 <a id="exhibit-2"></a>
@@ -45,6 +45,7 @@ Follow the cheerleading question from the classroom exchange to the decision I w
 |:--|:--|:--|:--|
 | <a id="item-27"></a>27 | [Teacher checklist for AI-supported projects](https://drive.google.com/file/d/1vOBtdzsgIZS8AcGnePOk3YN5rGPmJghW/view) | PDF | Teacher checklist |
 | <a id="item-25"></a>25 | [MagicSchool · project planning questions · p. 3](https://drive.google.com/file/d/16TKpaEh9E8jz7cVnxEVijagOhVdoxSf7/view#page=3) | PDF | Project plan |
+| 25 | [MagicSchool · mid-project decision · p. 4](https://drive.google.com/file/d/16TKpaEh9E8jz7cVnxEVijagOhVdoxSf7/view#page=4) | PDF | Project plan |
 | 25 | [MagicSchool · teacher plan, prompts and exit ticket · L5–47](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Instructional-Materials/classroom-implementation-materials.md?plain=1#L5-L47) | MD | Teacher materials |
 | <a id="item-26"></a>26 | [MagicSchool · from brainstorming to cheerleading · April 8 · L33–131](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260408-grade-3-brainstorming-with-ai.md?plain=1#L33-L131) | MD | Edited transcript |
 
@@ -117,4 +118,4 @@ The bee photographs show the March 9 materials. The transcript revisits the game
 
 ---
 
-[← Bringing digitally-rich teaching together](Synthesis.md)  ·  [Contents](README.md)  ·  [Evidence scope and source notes →](Scope.md)
+[← Bringing Digitally-rich Teaching Together](Synthesis.md)  ·  [Contents](README.md)  ·  [Evidence Scope and Source Notes →](Scope.md)

@@ -1,10 +1,10 @@
 [The Puzzle Plan](../README.md)  /  [Digitally-Rich Teaching](README.md)  /  pp. 13–14
 
-# Bringing digitally-rich teaching together
+# Bringing Digitally-rich Teaching Together
 
 **3 · Reconsidering the next lesson**
 
-## What would I change before a second race?
+## 3.1 What we lost at the finish line
 
 We reached the race but ran out of time for redesign. My ED452C reflection asks why the part teams could direct was the first thing we dropped.
 
@@ -15,19 +15,21 @@ We reached the race but ran out of time for redesign. My ED452C reflection asks 
 | 45 | [Mast and chassis](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-mast.jpg) | JPG | April 9 assembly |
 | 45 | [Wheel arrangement](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-wheel-layout.jpg) | JPG | April 9 assembly |
 | <a id="item-46"></a>46 | [Why did redesign come last? · ED452C · L10–14](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/discussions/session-04-discussion-post.md#L10-L14) | MD | ED452C · Session 4 |
-
-## Why keep an earlier attempt?
-
-Recalculating recall helped me see what a final answer can hide. I would invite learners to show an earlier representation, interpretation or suggestion they chose to change.
-
-| Evidence | Artifact — opens the file | Format | Edition / access |
-|:--|:--|:--|:--|
 | <a id="item-21"></a>21 | [Hospital readmission analysis · revised report](https://drive.google.com/file/d/1RHLyW19uH10JMPUrm9DRNSsQjZ5JIsXt/view) | PDF | Revised report |
 | <a id="item-15"></a>15 | [Binary Literacy — From Bits to Cultural Communication](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view) | DOCX | Four-day unit |
 | <a id="item-3"></a>3 | [Understanding Our Classmates — Everyone Has a Story](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source document |
-| <a id="item-25"></a>25 | [MagicSchool · project planning questions · p. 3](https://drive.google.com/file/d/16TKpaEh9E8jz7cVnxEVijagOhVdoxSf7/view#page=3) | PDF | Project plan |
 
-## Invisible Invaders · what the group asked us to change
+## 3.2 Whose idea gets a turn?
+
+When a child asked whether cheerleading counted as a topic, I said yes. The exit ticket gives each learner a chance to explain which suggestion they kept, changed or set aside. In the sail-car redesign, I would ask both partners what they wanted to try.
+
+| Evidence | Artifact — opens the file | Format | Edition / access |
+|:--|:--|:--|:--|
+| <a id="item-26"></a>26 | [MagicSchool · from brainstorming to cheerleading · April 8 · L33–131](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260408-grade-3-brainstorming-with-ai.md?plain=1#L33-L131) | MD | Edited transcript |
+| <a id="item-25"></a>25 | [MagicSchool · project planning questions · p. 3](https://drive.google.com/file/d/16TKpaEh9E8jz7cVnxEVijagOhVdoxSf7/view#page=3) | PDF | Project plan |
+| 25 | [MagicSchool · exit ticket · L37–47](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Instructional-Materials/classroom-implementation-materials.md?plain=1#L37-L47) | MD | Exit ticket |
+
+## 3.3 What the campers asked us to change
 
 Our camp team planned the sand investigation. The microscope photograph shows the view. The July 31 feedback explains why young people wanted more time and why we reconsidered the fish activity.
 
@@ -40,7 +42,7 @@ Our camp team planned the sand investigation. The microscope photograph shows th
 | <a id="item-29"></a>29 | [Invisible Invaders · revised teaching framework · p. 3](https://github.com/pzg8794/EDU486/blob/828e303c893b1801d356894d5094f9486cf956fc/public-submissions/grounding-frameworks-part2.pdf#page=3) | PDF | Camp team |
 | <a id="item-31"></a>31 | [Communication and Positive Behavioral Support portfolio plan · L25–31](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/portfolio/portfolio-plan.md?plain=1#L25-L31) | MD | Source document |
 
-## Returning to the beads
+## 3.4 When a child changes the lesson
 
 I would leave the bracelet open and ask the learner to show me the part that repeats. The camp model and its revision offer a second way to see an idea change.
 
@@ -76,4 +78,4 @@ These related works have their numbered citations elsewhere in the portfolio.
 
 ---
 
-[← 2.5 Professional judgment across six examples](2.5.md)  ·  [Contents](README.md)  ·  [Selected evidence packages →](Exhibits.md)
+[← 2.5 Professional judgment across six examples](2.5.md)  ·  [Contents](README.md)  ·  [Selected Evidence Packages →](Exhibits.md)
