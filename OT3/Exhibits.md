@@ -12,7 +12,7 @@
 
 Read with [§1.2](Vision.md#vision-2) · [§2.1](2.1.md) · [§2.4](2.4.md) · [§2.5](2.5.md) · [B.4](Scope.md#scope-4)
 
-I asked whether the paper bee game helped. In Minecraft I would ask partners to locate the first unexpected move. Compare the March plan with the May assessment, planning sheet and role card.
+I asked whether the paper bee game helped. In Minecraft I noticed that a movement could run twice. Read the classroom exchange in A.4 alongside the planning sheet and role card here to see what a finished route can leave out.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
@@ -60,13 +60,15 @@ A child chose cheerleading. Page 4 of the project plan gives me a chance to ask 
 
 ## A.4 Classroom teaching and when code runs
 
-Read with [§2.4](2.4.md) · [§2.5](2.5.md) · [B.2](Scope.md#scope-2)
+Read with [§2.3](2.3.md) · [§2.4](2.4.md) · [§2.5](2.5.md) · [B.2](Scope.md#scope-2)
 
-My cooperating teacher demonstrated the light response. I helped learners build it. I later introduced JavaScript. Compare what starts an action in those lessons, Turtle Rescue and a physical circuit. The photo shows equipment from a later circuit session.
+On March 6 my cooperating teacher demonstrated the light response. I helped learners build it and asked what an event meant. On March 13 I introduced collisions. My colleague noticed the missing move before we had a chance to test it. Compare the extra step in Turtle Rescue with my May introduction to JavaScript.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| <a id="item-34"></a>34 | [Sphero · ambient light and events · March 6 · L31–199](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260306-grade-3-sphero-class-review.md?plain=1#L31-L199) | MD | Edited transcript |
+| Related | [Sphero · pairing robots and finding ambient light · March 3](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260303-grade-4-event-sensors.md?plain=1#L127-L361) | MD | Edited transcript |
+| <a id="item-34"></a>34 | [Sphero · ambient light and events · March 6](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260306-grade-3-sphero-class-review.md?plain=1#L31-L199) | MD | Edited transcript |
+| <a id="item-48"></a>48 | [Sphero · collision events and the missing move · March 13](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260313-grade-5-sphero-events-and-minecraft.md?plain=1#L337-L415) | MD | Edited transcript |
 | <a id="item-23"></a>23 | [Minecraft · when the Agent moves · March 18 · L13–43](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260318-grade-4-turtle-rescue.md?plain=1#L13-L43) | MD | Edited transcript |
 | <a id="item-35"></a>35 | [Sphero · JavaScript functions and parameters · May 8 · L85–319](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260508-grade-5-javascript-functions-parameters.md?plain=1#L85-L319) | MD | Edited transcript |
 | 35 | [Sphero · calling for hands and offering a second spin · May 8 · L245–247](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260508-grade-5-javascript-functions-parameters.md?plain=1#L245-L247) | MD | Edited transcript |
@@ -87,7 +89,7 @@ Read the November 28 reflection and December 4 journal separately. In April my d
 | <a id="item-7"></a>7 | [Digitally Rich Teaching for Equitable Futures · November 28, 2025](https://drive.google.com/file/d/196OGum4W1_kQXV_FwozMLSGij_GrBVaR/view) | MD | November 28 companion |
 | <a id="item-8"></a>8 | [Digitally-Rich Teaching as a Justice-Centered Puzzle · December 4, 2025 · p. 2](https://github.com/pzg8794/EDE484A-Final-Reflection-Journal/blob/28bdcd916eaef0ee55631e22296dd62a56551c00/readers/EDE484A-final-reflection-journal.pdf#page=2) | PDF | Reader excerpt |
 | 8 | [Digitally-Rich Teaching as a Justice-Centered Puzzle · anonymous posting · p. 3](https://github.com/pzg8794/EDE484A-Final-Reflection-Journal/blob/28bdcd916eaef0ee55631e22296dd62a56551c00/readers/EDE484A-final-reflection-journal.pdf#page=3) | PDF | Reader excerpt |
-| <a id="item-43"></a>43 | [Morse code · April 16 debrief · L321–345](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260416-grade-3-morse-code-pattern-recognition-planning.md?plain=1#L321-L345) | MD | Edited transcript |
+| <a id="item-43"></a>43 | [Morse code · April 16 pacing and debrief · L253–345](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260416-grade-3-morse-code-pattern-recognition-planning.md?plain=1#L253-L345) | MD | Edited transcript |
 | <a id="item-40"></a>40 | [Bead patterns · April 17 · L121–205](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260417-grade-3-software-morse-code-loop-patterns-beads.md?plain=1#L121-L205) | MD | Edited transcript |
 | <a id="item-15"></a>15 | [Binary Literacy — From Bits to Cultural Communication](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view) | DOCX | Four-day unit |
 | <a id="item-45"></a>45 | [LEGO sail cars · April 9 · L13–445](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md?plain=1#L13-L445) | MD | Edited transcript |
@@ -99,7 +101,7 @@ Read the November 28 reflection and December 4 journal separately. In April my d
 
 Read with [§2.3](2.3.md) · [§2.4](2.4.md) · [§2.5](2.5.md) · [B.1](Scope.md#scope-1)
 
-In October I put the ones place on the left and directed learners to the right to check for odd numbers. The December lesson repeats the legend. With the weights 16, 8, 4, 2 and 1 in that order, partners can check why thirteen has one pattern, 01101, even when they find it in different ways.
+I designed this four-day unit and never taught it. The October outline and December plan put the ones place at odds with my question about odd numbers. The corrected legend in A.6 shows why two strategies for finding thirteen lead to the same five-bit pattern, 01101.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
@@ -110,14 +112,12 @@ In October I put the ones place on the left and directed learners to the right t
 
 ## Further teaching materials
 
-Trace the earlier scaffold, two additional Sphero lessons and the separate media discussion. These materials add context to the numbered exhibits.
+The earlier scaffold, square-path lesson and media discussion add context to the numbered exhibits.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
 | Related | [Minecraft · earlier second edition](https://drive.google.com/file/d/1E2N6cGW7FAgmw8yWtYz8DRu5jGDb6sVW/view) | PDF | Related work |
 | Related | [Sphero — pairing, aiming and square-path loops](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260227-grade-3-sphero-loops.md) | MD | Edited transcript |
-| Related | [Sphero · moving from collisions to light · 00:00:00](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260303-grade-4-event-sensors.md#t-000000) | MD | Edited transcript |
-| Related | [Sphero · setup, square debugging and collision events · 00:14:43](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260313-grade-5-sphero-events-and-minecraft.md#t-001443) | MD | Edited transcript |
 | <a id="reading-23"></a>Related | [Disability in media · separate EDU442 group activity · L39–54](https://github.com/pzg8794/EDU442-Week12-GroupB-Activity/blob/48e3b5c8139a6f5b77573ca917c06e0c5f7c1452/WEEK12_ACTIVITY_PLAN.md?plain=1#L39-L54) | MD | Related work |
 | <a id="reading-24"></a>Related | [Many Ways to Be a Good Classmate · separate activity · L13–22](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/modules/Module1/assignments/teach-a-kit-for-kids-lesson/final.md?plain=1#L13-L22) | MD | Related work |
 | <a id="reading-36"></a>Related | [Digitally-Rich Differentiated Instruction · p. 2](https://github.com/pzg8794/EDE484A-Module-4-Reflective-Journal/blob/63dca079f5f1e2e6f64e51ffecc246778aaf51da/readers/EDE484A-module-4.pdf#page=2) | PDF | Reader excerpt |

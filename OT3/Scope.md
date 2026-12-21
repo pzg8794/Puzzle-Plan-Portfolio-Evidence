@@ -28,15 +28,16 @@ My October outline and December lesson show how a reversed legend could change a
 
 ## B.2 Coursework and classroom practice
 
-Read with [§2.4](2.4.md) · [§2.5](2.5.md) · [§3.1](Synthesis.md#synthesis-1) · [A.4](Exhibits.md#exhibit-4)
+Read with [§2.3](2.3.md) · [§2.4](2.4.md) · [§2.5](2.5.md) · [§3.1](Synthesis.md#synthesis-1) · [A.4](Exhibits.md#exhibit-4)
 
-Warner describes the EDF490 practicum. In student teaching (EDF436), the bulb stayed dark. I would now test the circuit first. My cooperating teacher demonstrated the light trigger on Sphero and I helped learners program it. I introduced JavaScript in May. My ED452C reflection revisits the time we lost for redesign after the LEGO race.
+The EDF490 listing describes the practicum. In EDF436 my cooperating teacher demonstrated the light response. I helped learners program it, led the collision example and later introduced JavaScript. In my ED452C reflection I returned to the time we lost for redesign after the LEGO race.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
 | <a id="item-39"></a>39 | [Warner School · EDF490 internship requirement](https://www.warner.rochester.edu/degree/coursework/advanced-certificate-digitally-rich-teaching-k-12-schools#3629) | Web | Program context only |
 | Related | [Squishy Circuits · March 5 · L55–97](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260305-kindergarten-typing-circuits.md?plain=1#L55-L97) | MD | Edited transcript |
-| Related | [Sphero · ambient light and events · March 6 · L31–199](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260306-grade-3-sphero-class-review.md?plain=1#L31-L199) | MD | Edited transcript |
+| Related | [Sphero · ambient light and events · March 6](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260306-grade-3-sphero-class-review.md?plain=1#L31-L199) | MD | Edited transcript |
+| Related | [Sphero · collision events and the missing move · March 13](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260313-grade-5-sphero-events-and-minecraft.md?plain=1#L337-L415) | MD | Edited transcript |
 | Related | [Sphero · JavaScript functions and parameters · May 8 · L85–319](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260508-grade-5-javascript-functions-parameters.md?plain=1#L85-L319) | MD | Edited transcript |
 | <a id="item-45"></a>45 | [LEGO sail cars · April 9 · L13–445](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md?plain=1#L13-L445) | MD | Edited transcript |
 | 45 | [LEGO sail cars · the request for a second part · April 9 · L185–193](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md?plain=1#L185-L193) | MD | Edited transcript |

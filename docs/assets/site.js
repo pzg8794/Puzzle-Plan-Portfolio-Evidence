@@ -66,7 +66,7 @@ function crumbs(d,extra=''){
  return '<div class="crumb"><a href="'+base+'">Portfolios</a>'+(d?' <span>/</span> <a href="#start">'+esc(label(d))+'</a>':'')+(extra?' <span>/</span> '+esc(extra):'')+'</div>';
 }
 function quiz(inSection=false){
- return '<div class="bits">'+title('Binary Literacy · try the lesson')+'<div class="sum"><span>Five bits</span><strong id="sum">13</strong></div><div class="weights">'+[16,8,4,2,1].map((n,i)=>'<button data-weight="'+n+'" aria-label="Place value '+n+'" aria-pressed="'+(!!(n&13))+'"><small>'+n+'</small><span>'+(n&13?1:0)+'</span></button>').join('')+'</div><p aria-live="polite" id="expr">01101 = 8 + 4 + 1 = 13</p><p class="hint">'+(cs?'Switch on all five bits to get 31. Which two would you switch off to get back to 13? Why does the same pattern return?':'Start at thirteen and switch off one to make twelve. Keep eight on. Which card would you trade to make ten?')+'</p><div class="controls"><button id="reset">Reset to 13</button>'+(inSection&&!cs?'<a href="../cs/#P4/binary">CS P4 · Binary Literacy →</a>':'<a href="'+(cs?'../ot3/':'')+'#2.3/binary">OT3 §2.3 · Binary Literacy →</a>')+'</div></div>';
+ return '<div class="bits">'+title(cs?'Binary Literacy · try the lesson':'Binary Literacy · check the legend')+'<div class="sum"><span>Five bits</span><strong id="sum">13</strong></div><div class="weights">'+[16,8,4,2,1].map((n,i)=>'<button data-weight="'+n+'" aria-label="Place value '+n+'" aria-pressed="'+(!!(n&13))+'"><small>'+n+'</small><span>'+(n&13?1:0)+'</span></button>').join('')+'</div><p aria-live="polite" id="expr">01101 = 8 + 4 + 1 = 13</p><p class="hint">'+(cs?'Switch on all five bits to get 31. Which two would you switch off to get back to 13? Why does the same pattern return?':'Does the rightmost switch tell you whether a number is odd? Try changing every other switch.')+'</p><div class="controls"><button id="reset">Reset to 13</button>'+(inSection&&!cs?'<a href="../cs/#P4/binary">CS P4 · Binary Literacy →</a>':'<a href="'+(cs?'../ot3/':'')+'#2.3/binary">OT3 §2.3 · Binary Literacy →</a>')+'</div></div>';
 }
 function bindQuiz(){
  const btn=[...main.querySelectorAll('[data-weight]')];
@@ -79,7 +79,12 @@ function bindQuiz(){
  btn.forEach(b=>b.onclick=()=>update(Number(document.querySelector('#sum').textContent)^Number(b.dataset.weight)));
  if(btn.length)document.querySelector('#reset').onclick=()=>update(13);
 }
-const photos=[
+const photos=key==='ot3'?[
+ ['bee-route-direction-cards.jpg','2.1','Bee route and direction cards','Block Coding with Bees','Which child chose the next turn?'],
+ ['squishy-circuits-airplane.jpg','2.4','Dough airplane and power pack','Squishy Circuits','What did the dark bulb tell us?'],
+ ['lego-sail-car-assembly.jpg','Synthesis/part-1','Fitting the paper sail','LEGO sail cars','What did we lose when we ran out of time?'],
+ ['03-microscope-view.jpg','Synthesis/part-3','A sample under the microscope','Invisible Invaders','Who needed more time to look?']
+]:[
  ['lego-sail-car-assembly.jpg','P8','Fitting the sail','LEGO sail cars','How can a teacher help without taking over?'],
  ['bee-route-direction-cards.jpg','P7','Predicting a turn','Block Coding with Bees','Which way will the bee face after this command?'],
  ['03-microscope-view.jpg','P3','Investigating a sample','Invisible Invaders','How can a team share the work of observing?'],
@@ -95,7 +100,7 @@ function bindPhoto(){
  const set=n=>{
   j=(n+photos.length)%photos.length;
   let [name,section,alt,topic,prompt]=photos[j],f=mediaFile(doc,name);
-  document.querySelector('#scene').innerHTML='<a href="#'+section+'"><img src="'+esc(f.url)+'" alt="'+esc(alt)+'"><figcaption aria-live="polite">'+title(section+' · '+topic)+'<strong>'+esc(prompt)+'</strong></figcaption></a>';
+  document.querySelector('#scene').innerHTML='<a href="#'+section+'"><img src="'+esc(f.url)+'" alt="'+esc(alt)+'"><figcaption aria-live="polite">'+title((cs?section:section.split('/')[0]==='Synthesis'?'3.'+section.slice(-1):section)+' · '+topic)+'<strong>'+esc(prompt)+'</strong></figcaption></a>';
   document.querySelector('#position').textContent=(j+1)+' / '+photos.length;
  };
  document.querySelector('#prev').onclick=()=>set(j-1);
@@ -115,7 +120,7 @@ function finder(b=0){
 }
 function dashboard(){
  const d=doc;
- main.innerHTML='<section class="hero"><div>'+title(cs?'Portfolio I  /  Teacher preparation':'Portfolio II  /  OT3')+'<h1>'+(cs?'Computer Science <br><em>&amp; Inclusion</em>':'Digitally-Rich <br><em>Teaching</em>')+'</h1><p>'+(cs?'A request for more seconds leads to a question about speed. What I do next depends on whether I check that interpretation. In the Puzzle Plan, I bring the learner’s account, the task and the setting together before deciding what to change.':'One group spotted a stereotype in a Nike film. A third grader found a pattern in a string of beads. We ran out of time to redesign our LEGO sail cars. At camp, young people asked to keep looking through the microscope. When did I need to pause and let them lead?')+'</p><div class="actions">'+link(cs?'#'+d.primary[0]:'#Overview',cs?'Begin with P1':'Begin with the beads')+link('#library','Explore evidence','quiet')+'</div></div>'+(cs?heroPhoto(d):quiz())+'</section>'+
+ main.innerHTML='<section class="hero"><div>'+title(cs?'Portfolio I  /  Teacher preparation':'Portfolio II  /  OT3')+'<h1>'+(cs?'Computer Science <br><em>&amp; Inclusion</em>':'Digitally-Rich <br><em>Teaching</em>')+'</h1><p>'+(cs?'A request for more seconds leads to a question about speed. What I do next depends on whether I check that interpretation. In the Puzzle Plan, I bring the learner’s account, the task and the setting together before deciding what to change.':'One group spotted a stereotype in a Nike film. A third grader found a pattern in a string of beads. We ran out of time to redesign our LEGO sail cars. At camp, young people asked to keep looking through the microscope. When did I need to pause and let them lead?')+'</p><div class="actions">'+link(cs?'#'+d.primary[0]:'#Overview',cs?'Begin with P1':'Begin with the beads')+link('#library','Explore evidence','quiet')+'</div></div>'+heroPhoto(d)+'</section>'+
  '<nav class="stats" aria-label="Browse this portfolio">'+[[d.primary.length,cs?'Proficiencies':'Questions in §2','#chapters'],[d.records.length,'Evidence entries','#library'],[d.refs.length,'References','#References'],[d.courses.length,'Courses','#Courses']].map(([n,s,u])=>'<a href="'+u+'"><strong>'+n+'</strong>'+s+arrow+'</a>').join('')+'</nav>'+
  ('<section class="lead">'+title(cs?'The Puzzle Plan · Five connections':'The Puzzle Plan · Three teaching decisions')+related(byId(d,'Overview'))+'</section>')+
  '<section id="chapters">'+intro('Reading path',cs?'Ten teaching proficiencies':'Section 2 · Five connected questions','Read in sequence or choose a branch of the Puzzle Plan to follow one idea across lessons.')+'<div id="finder">'+finder()+'</div></section>'+front(d);
@@ -157,10 +162,11 @@ function chapterView(s){
  const nav='<nav class="pager" aria-label="Section pagination"><a href="#'+(prev?prev.id:'start')+'">← '+esc(prev?prev.title:'Portfolio')+'</a>'+link(next?'#'+next.id:'#start',next?next.title:'Back to portfolio','quiet')+'</nav>';
  main.innerHTML=crumbs(d,tag(s.id))+'<section class="lead">'+title(meta)+'<h1>'+esc(s.title)+'</h1><div class="pills">'+s.branches.map(n=>'<a href="'+base+'#B'+n+'" class="pill">B'+n+' · '+esc(short[n-1])+'</a>').join('')+'</div>'+related(s)+'</section>'+
  (s.lesson?'<section class="story"><div>'+title(s.lesson)+'<h2>'+esc(s.question)+'</h2>'+link('#'+s.id+'/materials','Jump to evidence','quiet')+'</div><div>'+s.paragraphs.map(t=>'<p>'+esc(t)+'</p>').join('')+'</div></section>':'')+
- (s.id==='2.3'||s.id==='P4'?'<div id="binary" class="activity"><div>'+title('Teaching demonstration')+'<h2>One pattern, several ways to find it</h2><p>Make thirteen by switching on eight, four and one. Now work backwards from thirty-one. Which two positions will you turn off? The sequence of choices can change while the final pattern stays the same.</p></div>'+quiz(true)+'</div>':'')+
+ (s.id==='P4'?'<div id="binary" class="activity"><div>'+title('Teaching demonstration')+'<h2>One pattern, several ways to find it</h2><p>Make thirteen by switching on eight, four and one. Now work backwards from thirty-one. Which two positions will you turn off? The sequence of choices can change while the final pattern stays the same.</p></div>'+quiz(true)+'</div>':'')+
  (['P3','P7','P8'].includes(s.id)?gallery(d,s):'')+
  '<section id="materials">'+intro('The evidence',s.id==='Courses'?'Course guide':s.id==='References'?(cs?'Academic works and classroom evidence':'Works and reader editions'):'Read the source material','File labels show the format. Numbers beginning with # correspond to the manuscript’s evidence footers. Files open in a new tab.')+bySection(d,s)+'</section>'+
  (records.length?'<details class="numbered"><summary>Numbered evidence and related readings ('+records.length+')</summary>'+records.map(r=>record(d,r,d.portfolio==='OT3')).join('')+'</details>':'')+
+ (s.id==='2.3'?'<div id="binary" class="activity"><div>'+title('A.6 · Untaught unit design')+'<h2>One pattern, several ways to find it</h2><p>Make thirteen by switching on eight, four and one. Now work backwards from thirty-one. Which two positions will you turn off? The sequence of choices can change while the final pattern stays the same.</p></div>'+quiz(true)+'</div>':'')+
  (s.connection?'<aside class="connect">'+title('Connecting the pieces')+'<p>'+esc(s.connection)+'</p></aside>':'')+
  (['P7','P5','2.1'].includes(s.id)?'<div class="actions">'+link('../#first-turn','Compare bee routes and Minecraft predictions','quiet')+'</div>':'')+
  '<div class="actions">'+link(git+d.portfolio+'/'+s.id+'.md','Source notes on GitHub','quiet')+link('#library','Search all evidence','quiet')+'</div>'+nav;

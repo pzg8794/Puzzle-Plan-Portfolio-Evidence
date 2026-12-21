@@ -8,7 +8,7 @@ def urls_in(path):
 
 def check(root=Path('.'), site=Path('docs')):
     all_links=set()
-    for key, pieces, total, refs, courses in [('CS',10,55,23,13),('OT3',5,46,7,16)]:
+    for key, pieces, total, refs, courses in [('CS',10,55,23,13),('OT3',5,48,7,16)]:
         directory=site/key.lower()
         data=json.loads((directory/'evidence.json').read_text(encoding='utf-8'))
         fallback=(directory/'index.html').read_text(encoding='utf-8')

@@ -23,8 +23,6 @@ Someone asked for the second part of our LEGO lesson. We reached the race and ra
 | 45 | [Wheel arrangement](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-wheel-layout.jpg) | JPG | April 9 assembly |
 | <a id="item-46"></a>46 | [Why did redesign come last? · ED452C · L10–14](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/discussions/session-04-discussion-post.md#L10-L14) | MD | ED452C · Session 4 |
 | <a id="item-21"></a>21 | [Hospital readmission analysis · revised report](https://drive.google.com/file/d/1RHLyW19uH10JMPUrm9DRNSsQjZ5JIsXt/view) | PDF | Revised report |
-| <a id="item-15"></a>15 | [Binary Literacy — From Bits to Cultural Communication](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view) | DOCX | Four-day unit |
-| <a id="item-3"></a>3 | [Understanding Our Classmates — Everyone Has a Story](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source document |
 
 <a id="synthesis-2"></a>
 
@@ -32,7 +30,7 @@ Someone asked for the second part of our LEGO lesson. We reached the race and ra
 
 Read with [A.3](Exhibits.md#exhibit-3) · [B.3](Scope.md#scope-3)
 
-When a child asked whether cheerleading counted as a topic, I said yes. The exit ticket gives each learner a chance to explain which suggestion they kept, changed or set aside. In the sail-car redesign, I would ask both partners what they wanted to try.
+A child asked whether cheerleading counted as a topic. I said yes. I had invited everyone to choose, yet I was still approving the choice. In the proposed sail-car exit ticket each partner identifies a change worth testing and explains why.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
@@ -63,7 +61,7 @@ At Invisible Invaders, I thought equal turns at the microscope were fair. Camper
 
 Read with [A.5](Exhibits.md#exhibit-5) · [B.3](Scope.md#scope-3)
 
-I needed more time to find the words in English. With the beads, I was the one who needed to pause. In Computer Science and Inclusion I ask how to help without taking over. Here I would hand the beads to the child and ask which part to repeat. The Puzzle Plan brings my own timing, the materials and the child’s explanation into the same decision.
+I remember needing time to find the words in English. With the beads, I was the one who needed to pause. In Computer Science and Inclusion I ask how to help without taking over. The Puzzle Plan helps me see how the materials, my timing and the child’s explanation all matter to that decision.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|

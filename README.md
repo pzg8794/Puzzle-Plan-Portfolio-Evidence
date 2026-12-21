@@ -44,9 +44,9 @@ I begin with a child who saw a pattern in my beads. Section 1 asks what I might 
 
 | Example | Computer Science and Inclusion | Digitally-Rich Teaching |
 |:---|:---|:---|
-| Sphero | [What signals readiness for a new challenge?](CS/P1.md) | [When does an instruction run?](OT3/Exhibits.md#exhibit-4) |
+| Sphero | [What signals readiness for a new challenge?](CS/P1.md) | [What triggers the robot’s response?](OT3/2.3.md) |
 | EQUITAS and the Nike discussion | [Which assumptions shape a first impression?](CS/P2.md) | [What could an observation leave out?](OT3/Exhibits.md#exhibit-2) |
-| Binary Literacy | [Why does the position of a bit matter?](CS/P4.md) | [What stays the same when cards become code?](OT3/2.3.md) |
+| Binary Literacy | [Why does the position of a bit matter?](CS/P4.md) | [How did I correct the legend in my untaught unit?](OT3/Exhibits.md#exhibit-6) |
 | Minecraft | [How does the first run inform assessment?](CS/P5.md) | [Where was the first unexpected turn?](OT3/Exhibits.md#exhibit-1) |
 | Bee coding | [How do partners plan the route?](CS/P7.md) | [What did the paper arrows make visible?](OT3/2.1.md) |
 | Squishy Circuits | [How did teams assemble a circuit?](CS/P8.md) | [What should I test before judging an answer?](OT3/2.4.md) |

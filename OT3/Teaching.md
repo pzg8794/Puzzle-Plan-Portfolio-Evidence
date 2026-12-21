@@ -10,14 +10,14 @@
 * [2.4 Assessment, active learning and professional responsibility](2.4.md)
 * [2.5 Professional judgment across six examples](2.5.md)
 
-## Follow a prediction from cards to code
+## What set the robot in motion?
 
-In Binary Literacy, partners can make twelve with eight and four. If they keep eight and trade four for two, what do they expect the program to show? To understand their prediction I need to check my own labels first.
+A child explained how Sphero could detect a change in light and react. A week later I remembered to program a reaction to a collision but left out the instruction to move. My colleague’s question brought me back to the first step.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| Related | [Binary Literacy — From Bits to Cultural Communication](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view) | DOCX | Four-day unit |
-| Related | [Binary Literacy · Human Bits lesson · p. 6](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=6) | PDF | Four-day unit |
+| Related | [Sphero · ambient light and events · March 6](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260306-grade-3-sphero-class-review.md?plain=1#L31-L199) | MD | Edited transcript |
+| Related | [Sphero · collision events and the missing move · March 13](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260313-grade-5-sphero-events-and-minecraft.md?plain=1#L337-L415) | MD | Edited transcript |
 
 ## What does the tool let me see?
 
@@ -30,7 +30,7 @@ A paper route lets a learner show me where the bee should turn. An exit ticket g
 
 ## When did the instruction run?
 
-Two moments in Turtle Rescue show why I would ask a learner to point out the first unexpected movement. An earlier Sphero exchange distinguishes setup from the light response.
+In Turtle Rescue I pointed out why the Agent took extra steps. My cooperating teacher explained which instructions ran at startup and which waited for a chat command.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|

@@ -26,7 +26,7 @@ In Computer Science and Inclusion I ask how to help without taking over. The Puz
 
 ## What I bring to this work
 
-A group discussing the Nike film helped me notice a stereotype. With the beads, a child spotted a pattern while I was still explaining it. Our LEGO race left no time to redesign, and campers at Invisible Invaders asked for longer turns at the microscope. Those experiences shape what I would ask in my EQUITAS story and when I would hand the binary cards to a learner.
+My students noticed a stereotype in the Nike film. A child explained how a robot could respond to its surroundings. The sail-car teams asked about the second part of our lesson. Each time I learned something by listening to what mattered to them.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
@@ -34,7 +34,7 @@ A group discussing the Nike film helped me notice a stereotype. With the beads, 
 | Related | [LEGO sail cars · April 9 · L13–445](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md?plain=1#L13-L445) | MD | Edited transcript |
 | Related | [Camp feedback · time for hands-on investigation](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-31-day6-youth-retrospective.md#1-more-time-and-more-hands-on-investigation) | MD | Youth retrospective |
 | Related | [Understanding Our Classmates — Everyone Has a Story](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source document |
-| Related | [Binary Literacy — From Bits to Cultural Communication](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view) | DOCX | Four-day unit |
+| Related | [Sphero · ambient light and events · March 6](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260306-grade-3-sphero-class-review.md?plain=1#L31-L199) | MD | Edited transcript |
 | Related | <a id="item-2"></a>[The six educational branches · L5–24](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/strategy/puzzle-plan.md?plain=1#L5-L24) | MD | Published strategy |
 
 ### Further reading
