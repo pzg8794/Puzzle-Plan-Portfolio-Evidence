@@ -106,60 +106,65 @@ U.S. Department of Education. (n.d.). [Family Educational Rights and Privacy Act
 
 <a id="ref-295"></a> <a id="ref-265"></a>
 
-### Whose knowledge can I see?  ·  [P1](P1.md) · [P2](P2.md)
+### Learner identity  ·  [P1](P1.md) · [P2](P2.md)
 
-A learner can show me a return path before finding a word for the angle. Read the square and maze exchange alongside my reflection on what an observer can miss.
+Listen for the question about speed and compare the interpretations of the athletes in the film. My observation paper asks what I bring to each reading.
 
 - <a id="item-38"></a>38 · [Sphero — moving from square paths to mazes · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-square-maze.md)
 - <a id="item-26"></a>26 · [Deconstructing bias in classroom observation · PDF](https://drive.google.com/file/d/1BCawSaTVRlPuv4LY5iXedz4xGOzyIIPJ/view)
+- <a id="item-27"></a>27 · [Nike · discussion of stereotypes · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/2026-10-21-nike-inclusion-campaign.md#t-002520)
 
 <a id="guide-2"></a>
 
-<a id="ref-269"></a> <a id="ref-255"></a> <a id="ref-299"></a>
+<a id="ref-269"></a>
 
-### What set the program in motion?  ·  [P4](P4.md) · [P5](P5.md)
+### Technical inquiry  ·  [P3](P3.md) · [P4](P4.md)
 
-A command can start a movement or wait for an event. Compare how I introduced a function in JavaScript with what we noticed about the Agent in Minecraft, then return to the separate challenge of activating both plates together.
+Trace a request from camp into our revised plan. In JavaScript, listen for what the class understood by “argument” before we tested a change in the message.
 
+- <a id="item-34"></a>34 · [Post-camp revision plan · p. 2 · PDF](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2)
 - <a id="item-32"></a>32 · [JavaScript · interpreting a scrolling-text function · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260508-grade-5-javascript-functions-parameters.md#t-000818)
-- <a id="item-56"></a>56 · [Minecraft · startup and chat commands · March 18 · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260318-grade-4-turtle-rescue.md?plain=1#L23-L37)
-- <a id="item-36"></a>36 · [Minecraft · reflection on the two gold plates · p. 3 · PDF](https://drive.google.com/file/d/1i_OWGjv6j9DvgDsrUndrSzSeo84K6ZBX/view#page=3)
 
 <a id="guide-3"></a>
 
-<a id="ref-268"></a>
+<a id="ref-255"></a> <a id="ref-299"></a>
 
-### Who gets to revise the work?  ·  [P3](P3.md) · [P8](P8.md) · [P9](P9.md)
+### Professional practice  ·  [P5](P5.md) · [P6](P6.md)
 
-A learner asked about the next part of the sail-car build. My reflection considers the redesign we missed. The camp team’s proposed schedule shows how I could protect time for a second attempt.
+Compare a command running twice with a gate that stayed closed. What did I need to ask before assessing the work? The speaking sheet shows how I planned to hear each partner’s explanation.
 
-- <a id="item-17"></a>17 · [LEGO sail cars · the request for a second part · April 9 · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md?plain=1#L185-L193)
-- <a id="item-20"></a>20 · [LEGO sail cars · reflection on redesign · MD](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/discussions/session-04-discussion-post.md)
-- <a id="item-34"></a>34 · [Post-camp revision plan · p. 2 · PDF](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2)
+- <a id="item-56"></a>56 · [Minecraft · startup and chat commands · March 18 · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260318-grade-4-turtle-rescue.md?plain=1#L23-L37)
+- <a id="item-36"></a>36 · [Minecraft · reflection on the two gold plates · p. 3 · PDF](https://drive.google.com/file/d/1i_OWGjv6j9DvgDsrUndrSzSeo84K6ZBX/view#page=3)
+- <a id="item-13"></a>13 · [Listen and Speak · partner speaking sheet · p. 1 · PDF](https://drive.google.com/file/d/1DSPXLodJHC0d-igu1qZaYrVw5VMuvr8g/view#page=1)
 
 ## Page 34 · Classroom evidence guide
 
 <a id="guide-4"></a>
 
-### When should I wait?  ·  [P6](P6.md) · [P7](P7.md)
+<a id="ref-268"></a>
 
-In marketing, questions helped clarify a route that was hard to follow on the slides. During the bee puzzle, suggestions came faster than a child could try them. How much time will I leave for a partner to answer?
+### Professional practice  ·  [P7](P7.md) · [P8](P8.md)
 
-- <a id="item-13"></a>13 · [Listen and Speak · partner speaking sheet · p. 1 · PDF](https://drive.google.com/file/d/1DSPXLodJHC0d-igu1qZaYrVw5VMuvr8g/view#page=1)
+Follow the prompts during the bee puzzle and the request for a second part of the LEGO build. My reflection identifies where the builders needed time to try another idea.
+
 - <a id="item-16"></a>16 · [Bee routes · prompting the next turn · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260324-grade-4-kid-friendly-coding-puzzles-bookmarking-ai-plans.md#t-003509)
+- <a id="item-17"></a>17 · [LEGO sail cars · the request for a second part · April 9 · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md?plain=1#L185-L193)
+- <a id="item-20"></a>20 · [LEGO sail cars · reflection on redesign · MD](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/discussions/session-04-discussion-post.md)
 
 <a id="guide-5"></a>
 
 <a id="ref-285"></a>
 
-### Whose suggestion changed the plan?  ·  [P3](P3.md) · [P9](P9.md) · [P10](P10.md)
+### Commitments  ·  [P9](P9.md) · [P10](P10.md)
 
-Campers asked for more time at the microscope. Before I choose the simpler project for a child exploring AI, I want to remember what I learned by hearing from the campers first.
+Read the debrief alongside the next day’s pattern lesson. Then listen for whose preference came first in the AI demonstration. The strategy, journal and camper feedback bring me back to a question about responsibility. Did what learners said change what we did next?
 
-- <a id="item-50"></a>50 · [Portfolio strategy · June 2025 origins and six educational branches · p. 9 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=9)
-- <a id="item-41"></a>41 · [Youth retrospective · MD](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-31-day6-youth-retrospective.md)
-- <a id="item-21"></a>21 · [Communication That Changes What Happens Next · p. 6 · PDF](https://github.com/pzg8794/EDE448-Module3-Journal/blob/4c5743d9ce9033cd5edad432ea35fa0f7b5db577/readers/EDE448-module-3-meaningful-communication-and-aac.pdf#page=6)
+- <a id="item-22"></a>22 · [Debrief · time left to build the pattern · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260416-grade-3-morse-code-pattern-recognition-planning.md#t-004008)
+- <a id="item-23"></a>23 · [Bead patterns · recognizing the repeating unit · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260417-grade-3-software-morse-code-loop-patterns-beads.md#t-002042)
 - <a id="item-24"></a>24 · [MagicSchool · an app or a presentation? · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260408-grade-3-brainstorming-with-ai.md#t-002951)
+- <a id="item-50"></a>50 · [Portfolio strategy · June 2025 origins and six educational branches · p. 9 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=9)
+- <a id="item-21"></a>21 · [Communication That Changes What Happens Next · p. 6 · PDF](https://github.com/pzg8794/EDE448-Module3-Journal/blob/4c5743d9ce9033cd5edad432ea35fa0f7b5db577/readers/EDE448-module-3-meaningful-communication-and-aac.pdf#page=6)
+- <a id="item-41"></a>41 · [Youth retrospective · MD](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-31-day6-youth-retrospective.md)
 
 <a id="additional"></a>
 
