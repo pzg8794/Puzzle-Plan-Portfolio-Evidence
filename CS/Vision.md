@@ -2,6 +2,8 @@
 
 # An Integrated Educational Vision
 
+I developed EQUITAS (Equity-Quantified Integrated Trauma-Aware Systems) to study fairness in medical artificial intelligence. In a lesson I designed about classmates, I brought that question closer to home. What can a child tell from seeing someone sit alone, and what would they need to ask?
+
 ## Six educational branches
 
 The six strategy pieces describe how I organize my work. The branches identify what I am learning to notice as a teacher.
@@ -51,7 +53,7 @@ Compare what becomes visible when the same learner is invited to take on a diffe
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 49 | [Interdisciplinary research planning.pdf](https://docs.google.com/document/d/1-nq7yNRULRR0MRESSOHWBmL-xcnN8F9V8Im45dctAOk/export?format=pdf) | PDF | Source file |
+| 49 | [Portfolio strategy · June 2025 origins and six educational branches · p. 9](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=9) | PDF | Source file |
 | 42 | [Robotics · observation memo on classroom roles.md](https://drive.google.com/file/d/1qGPngorrE4GDnI5xe3R7aouEmg7PhOwD/view) | Markdown document (.md) | Source file |
 
 ## 1.3 The Puzzle Plan: Understanding Context, Designing Equity
@@ -80,7 +82,7 @@ Follow the loop back to the first observation. What new question would the teach
 
 ## Artifact index
 
-Select a filename to open its existing source. Access required or restricted identifies an original that retains its existing permissions.
+Page numbers below refer to the printed portfolio. “Related” identifies supporting material beyond that page’s footer.
 
 | No. | Artifact — opens the file | Format | Portfolio page | What it supports |
 |:--|:--|:--|:--|:--|
@@ -88,8 +90,8 @@ Select a filename to open its existing source. Access required or restricted ide
 | <a id="item-37"></a>**37** | [Sphero — pairing, aiming and square-path loops — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260227-grade-3-sphero-loops.md)<br>*Original classroom transcript · restricted* | Markdown excerpt (.md) | Related | The author observed a cooperating teacher move from steering a robot to programming a square and repeating it with a loop. Planning the whole route changed what learners had to anticipate. |
 | <a id="item-38"></a>**38** | [Sphero — moving from square paths to mazes — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-square-maze.md)<br>*Original classroom transcript · restricted* | Markdown excerpt (.md) | Related | The maze offered a further challenge while others continued with the square. The portfolio proposes testing one movement to distinguish the robot’s starting orientation from a programmed heading. |
 | <a id="item-42"></a>**42** | [Robotics · observation memo on classroom roles.md](https://drive.google.com/file/d/1qGPngorrE4GDnI5xe3R7aouEmg7PhOwD/view) | Markdown document (.md) | 1 | The memo compares two adult responses during the same lesson. An invitation to help with coding made a contribution visible that a focus on behavior alone could miss. |
-| <a id="item-49"></a>**49** | [Interdisciplinary research planning.pdf](https://docs.google.com/document/d/1-nq7yNRULRR0MRESSOHWBmL-xcnN8F9V8Im45dctAOk/export?format=pdf) | PDF | 1 | The proposal brings equitable bioinformatics and inclusive education together around what an analysis can overlook. The robotics observation gives that planning question a classroom application. |
-| <a id="item-50"></a>**50** | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | Markdown | Docs 1, 2<br>PDF 1 | The six educational branches connect preparation, design and practice across the ten proficiencies. The feedback loop returns each teaching decision to what the learner can add or correct. |
+| <a id="item-49"></a>**49** | [Portfolio strategy · June 2025 origins and six educational branches · p. 9](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=9) | PDF | 1 | The portfolio strategy traces a question about equity from research planning on June 21 to EQUITAS on June 28. I bring that question to the classroom when I ask what the information in front of me leaves out. |
+| <a id="item-50"></a>**50** | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | Markdown | 1, 2 | The six educational branches connect preparation, design and practice across the ten proficiencies. The feedback loop returns each teaching decision to what the learner can add or correct. |
 
 ## Supplementary academic work
 
@@ -112,6 +114,18 @@ A separate lesson simulation proposes four peer actions for approaching a classm
 
 <a id="reading-27"></a> **37** · [Programming a repeated movement · lines 474–482 · LaTeX source (.tex)](https://github.com/pzg8794/ede498c-integrating-cs-across-curriculum/blob/f8c05b8db96e976fd36fa4422eb882fccf1fae58/innovative-unit-minecraft/formal-module/minecraft_cs_module_warner.tex#L474-L482)<br>
 The lesson compares separate movement commands with a repeat block and asks learners to predict a new loop count.
+
+## Direct passages and related editions
+
+- [The Puzzle Plan · six educational branches · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md#L14-L31)
+- [Computer Science and Inclusion · ten proficiencies · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md#L42-L54)
+- [Digitally-Rich Teaching · portfolio purpose · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md#L56-L62)
+- [How the academic catalogue connects the two portfolios · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md#L64-L72)
+- [Portfolio strategy · the two portfolios · p. 8 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=8)
+- [Understanding Our Classmates · a child at lunch · p. 7 · PDF](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=7)
+- [Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7)
+
+**Connecting the pieces.** The same concern shapes my personal statement. Before I can interpret what a learner shows me, I need to examine the expectations I bring to the room.
 
 ---
 

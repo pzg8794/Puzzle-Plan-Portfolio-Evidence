@@ -8,7 +8,7 @@ def urls_in(path):
 
 def check(root=Path('.'), site=Path('docs')):
     all_links=set()
-    for key, pieces, total, refs, courses in [('CS',10,55,52,13),('OT3',5,46,7,16)]:
+    for key, pieces, total, refs, courses in [('CS',10,55,23,13),('OT3',5,46,7,16)]:
         directory=site/key.lower()
         data=json.loads((directory/'evidence.json').read_text(encoding='utf-8'))
         fallback=(directory/'index.html').read_text(encoding='utf-8')
@@ -20,16 +20,34 @@ def check(root=Path('.'), site=Path('docs')):
             assert u.scheme=='https' and u.hostname and not u.username and not u.password
             assert not re.search(r'/(?:tree|folders|edit)(?:/|$)',u.path), u.path
             assert s['title'].strip() and s['format'] and html.escape(s['url']) in fallback
-        if key=='OT3':
-            for url in src:
-                assert fallback.count('href="'+html.escape(url)+'"')==1, url
+        for url in src:
+            assert fallback.count('href="'+html.escape(url)+'"')==1, url
         all_links.update(src)
         ids={s['id'] for s in data['sections']}
         assert ids=={p.stem for p in (root/key).glob('*.md') if p.stem!='README'}
         assert len(data['primary'])==pieces and set(data['primary'])<=ids
         assert len(data['refs'])==refs and len(data['courses'])==courses
-        assert [r['id'] for r in data['records']]==list(range(1,total+1))
-        numbers=set(range(1,total+1))
+        # Keep printed evidence numbers stable when a source is retired.
+        retired={r['id'] for r in data.get('retired',[])}
+        assert retired==({39} if key=='CS' else set())
+        numbers=set(range(1,total+1+len(retired)))-retired
+        assert [r['id'] for r in data['records']]==sorted(numbers)
+        records={r['id']:r for r in data['records']}
+        assert len(records)==data['counts']['evidence_keys']
+        assert len(data['refs'])==data['counts']['references']
+        if key=='CS':
+            assert {n for n,r in records.items() if r['status']=='Private'}=={46,47,48}
+            assert not records[46]['links'] and not records[47]['links'] and not records[48]['links']
+            assert not data['retired'][0]['links']
+            assert all(sources[i]['url'].endswith('export?format=pdf#page=9') for i in records[49]['links'])
+        for s in data['sections']:
+            for entry in [s]+s['parts']:
+                for route in entry.get('related',{}).values():
+                    head,_,tail=route.partition('/')
+                    assert head in ids, route
+                    if tail.startswith('part-'):
+                        dest=next(x for x in data['sections'] if x['id']==head)
+                        assert 1<=int(tail[5:])<=len(dest['parts']), route
         covered=set()
         for entry in data['records']+data['sections']+data['refs']+data['courses']:
             assert entry['title'].strip()
@@ -37,8 +55,8 @@ def check(root=Path('.'), site=Path('docs')):
         for entry in data['records']:
             assert entry['pages'] and entry['sections'] and set(entry['sections'])<=ids
             assert bool(entry['status'])!=bool(entry['links'])
+            assert entry['sections']==[s['id'] for s in data['sections'] if entry['id'] in s['numbers']]
             if key == 'OT3':
-                assert entry['sections']==[s['id'] for s in data['sections'] if entry['id'] in s['numbers']]
                 assert entry['links'] and len(entry['links'])==len(set(entry['links']))
             assert entry['note'].strip()
         for s in data['sections']:
@@ -51,18 +69,19 @@ def check(root=Path('.'), site=Path('docs')):
                 assert s['branches'] and s['lesson'] and s['paragraphs'] and s['connection']
                 assert set(s['numbers'])<={n for p in s['parts'] for n in p['numbers']}
             links=urls_in(root/key/(s['id']+'.md'))
-            assert links<={sources[i]['url'] for i in s['links']}, s['id']
+            assert links=={sources[i]['url'] for i in s['links']}, s['id']
+            assert set(s['numbers'])=={n for p in s['parts'] for n in p['numbers']}
+            for p in s['parts']:
+                for n in p['numbers']:
+                    if key=='CS' and records[n]['links']:
+                        assert set(records[n]['links']) & set(p['links']), (s['id'],p['h'],n)
+            assert len(s['links'])==len(set(s['links'])), s['id']
+            body=(root/key/(s['id']+'.md')).read_text(encoding='utf-8')
+            for n in s['numbers']:
+                assert body.count(f'id="item-{n}"')==1, (s['id'],n)
             if key == 'OT3':
-                assert len(s['links'])==len(set(s['links'])), s['id']
-                body=(root/key/(s['id']+'.md')).read_text(encoding='utf-8')
-                for n in s['numbers']:
-                    assert body.count(f'id="item-{n}"')==1, (s['id'],n)
                 for url in links:
                     assert body.count(']('+url+')')==1, (s['id'],url)
-                assert links=={sources[i]['url'] for i in s['links']}, s['id']
-                assert set(s['numbers'])=={n for p in s['parts'] for n in p['numbers']}
-                for n in s['numbers']:
-                    assert set(data['records'][n-1]['links']) & set(s['links']), (s['id'],n)
         assert covered==set(range(len(sources)))
         public=sum(bool(r['links']) for r in data['records'])
         print(key,len(ids),'sections,',public,'of',total,'numbered entries with reader links,',len(src),'destinations')

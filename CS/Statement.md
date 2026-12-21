@@ -2,7 +2,11 @@
 
 # Personal Statement
 
+<a id="statement-1"></a>
+
 ## 2.1 Understanding the Learner I Am Becoming
+
+[P1 · Learner Development](P1.md) · [P2 · Learner Diversity and Equity](P2.md)
 
 How might a learner show an idea before finding the words to explain it in English?<br>
 **Reading**  [Funds of knowledge: Theorizing practices in households, communities, and classrooms · publisher record · Article / publisher page](https://www.routledge.com/Funds-of-Knowledge-Theorizing-Practices-in-Households-Communities-an/Amanti-Gonzalez-Moll/p/book/9781410613462)
@@ -14,7 +18,11 @@ How might a learner show an idea before finding the words to explain it in Engli
 | 42 | [Robotics · observation memo on classroom roles.md](https://drive.google.com/file/d/1qGPngorrE4GDnI5xe3R7aouEmg7PhOwD/view) | Markdown document (.md) | Source file |
 | 26 | [Deconstructing Bias · reflection on expectations.pdf](https://drive.google.com/file/d/1BCawSaTVRlPuv4LY5iXedz4xGOzyIIPJ/view) | PDF | Source file |
 
+<a id="statement-2"></a>
+
 ## 2.2 From Technical Inquiry to Educational Responsibility
+
+[P3 · Learning Environments](P3.md) · [P4 · Content Knowledge and Application](P4.md)
 
 What can a teacher make visible so the class can investigate an unexpected result?<br>
 **Reading**  [Those who understand: Knowledge growth in teaching · PDF](https://depts.washington.edu/comgrnd/ccli/papers/shulman_ThoseWhoUnderstandKnowledgeGrowthTeaching_1986-jy.pdf)
@@ -26,7 +34,11 @@ What can a teacher make visible so the class can investigate an unexpected resul
 | 31 | [Sphero — square debugging and collision events — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260313-grade-5-sphero-events-and-minecraft.md#t-001443) | Transcript excerpt (.md) | Public reader · de-identified excerpt |
 | 32 | [Sphero — JavaScript functions and parameters — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260508-grade-5-javascript-functions-parameters.md#t-000000) | Transcript excerpt (.md) | Public reader · de-identified excerpt |
 
+<a id="statement-3"></a>
+
 ## 2.3 From Educational Philosophy to Professional Practice
+
+[P5 · Assessment of Learning](P5.md) · [P6 · Planning for Instruction](P6.md) · [P7 · Pedagogy](P7.md) · [P8 · Communication and Collaboration](P8.md)
 
 When might a colleague notice a barrier that the person leading the lesson missed?
 
@@ -40,7 +52,11 @@ When might a colleague notice a barrier that the person leading the lesson misse
 | 19 | [Squishy Circuits — conductors, insulators and classroom investigation — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260305-kindergarten-typing-circuits.md#t-001747) | Transcript excerpt (.md) | Public reader · de-identified excerpt |
 | 19 · extension | [Battery and dough contacts (.jpg)](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/squishy-circuits-battery.jpg) | JPEG | March 26 · Airplane challenge following the introductory circuits lesson |
 
+<a id="statement-4"></a>
+
 ## 2.4 My Commitments as an Educator
+
+[P9 · Reflection and Professional Growth](P9.md) · [P10 · Advocacy and Ethical Leadership](P10.md)
 
 How can learners question the criteria a teacher uses to judge their progress?
 
@@ -57,7 +73,11 @@ How can learners question the criteria a teacher uses to judge their progress?
 | 24 | [MagicSchool — brainstorming and student-choice projects — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260408-grade-3-brainstorming-with-ai.md#t-003435) | Transcript excerpt (.md) | Public reader · de-identified excerpt |
 | 24 | [MagicSchool — brainstorming and student-choice projects — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260408-grade-3-brainstorming-with-ai.md#t-000232) | Transcript excerpt (.md) | Public reader · de-identified excerpt |
 
+<a id="statement-5"></a>
+
 ## 2.5 Becoming the Teacher I Needed
+
+[Synthesis · Bringing the pieces together](Synthesis.md)
 
 What would it take for learners to discuss a strength and a difficulty with equal confidence?
 
@@ -96,7 +116,7 @@ Follow one strand of professional identity into a proficiency and back to its cl
 
 ## Artifact index
 
-Select a filename to open its existing source. Access required or restricted identifies an original that retains its existing permissions.
+Page numbers below refer to the printed portfolio. “Related” identifies supporting material beyond that page’s footer.
 
 | No. | Artifact — opens the file | Format | Portfolio page | What it supports |
 |:--|:--|:--|:--|:--|
@@ -145,6 +165,19 @@ The computing glossary illustrates an event with a chat command and distinguishe
 
 <a id="reading-26"></a> **32** · [Functions and parameters · lines 3003–3020 · LaTeX source (.tex)](https://github.com/pzg8794/ede498c-integrating-cs-across-curriculum/blob/f8c05b8db96e976fd36fa4422eb882fccf1fae58/innovative-unit-minecraft/formal-module/minecraft_cs_module_warner.tex#L3003-L3020)<br>
 A separate lesson design uses a repeating arch to introduce function calls, then proposes a height parameter.
+
+## Direct passages and related editions
+
+- [JavaScript · interpreting a scrolling-text function · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260508-grade-5-javascript-functions-parameters.md#t-000818)
+- [Squishy Circuits · connecting the components · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260305-kindergarten-typing-circuits.md#t-002042)
+- [MagicSchool · interests, privacy and computing · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260408-grade-3-brainstorming-with-ai.md#t-000811)
+- [The Puzzle Plan · six educational branches · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md#L14-L31)
+- [Computer Science and Inclusion · ten proficiencies · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md#L42-L54)
+- [Digitally-Rich Teaching · portfolio purpose · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md#L56-L62)
+- [How the academic catalogue connects the two portfolios · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md#L64-L72)
+- [Understanding Our Classmates · a child at lunch · p. 7 · PDF](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=7)
+
+**Connecting the pieces.** The questions that follow begin with a familiar situation for me. How can I recognize an idea that a learner has yet to put into words?
 
 ---
 

@@ -35,25 +35,25 @@ A number such as [CS #37](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Eviden
 | Coverage | CS and Inclusion | Digitally-Rich Teaching |
 |---|---:|---:|
 | Sections with their own reading paths | 18 | 14 |
-| Numbered records with an academic artifact | 49 of 55 | 45 of 46 |
-| In-text evidence markers mapped | 182 | 127 |
-| Numbered footer occurrences mapped | 142 | 115 |
-| Reference entries indexed | 52 | 7 |
+| Numbered records with an academic artifact | 50 of 55 | 45 of 46 |
+| In-text evidence markers mapped | 184 | 127 |
+| Numbered footer occurrences mapped | 146 | 115 |
+| Reference entries indexed | 23 | 7 |
 | Course entries indexed | 13 | 16 |
 
-All 37 files in the public artifact collection appear in the two dashboards. The shared search lists 323 destinations across 198 source addresses. Separate passages, mirrors and public excerpts do not represent additional works.
+All 37 files in the public artifact collection appear in the two dashboards. The shared search lists 341 destinations across 200 source addresses. Separate passages, mirrors and public excerpts do not represent additional works.
 
-OT3 links to 163 destinations across 105 source addresses. The June 2025 chronology comes from the retrospective on page 9 of the portfolio strategy. Direct passages include the option to post anonymously, the invitation to raise hands in the Sphero lesson and the request for a second part of the LEGO activity. The 46 numbered entries include 45 with academic material and one institutional listing. The public collection identifies the scope of each edition. CS #39 covers school materials without verified public originals. CS #46–48 belong to authorized program review. CS #51–52 are navigation aids. OT3 #28 opens the read-only presentation at slide 4. The report in #21 is a separate work. OT3 #39 links to the program requirements only. The classroom and reflection records for the sail cars are #45 and #46. The CS reference list also identifies four entries without public copies and a classroom exchange for which only a related reflection is available.
+OT3 links to 163 destinations across 105 source addresses. The June 2025 chronology comes from the retrospective on page 9 of the portfolio strategy. Direct passages include the option to post anonymously, the invitation to raise hands in the Sphero lesson and the request for a second part of the LEGO activity. The 46 numbered entries include 45 with academic material and one institutional listing. The public collection identifies the scope of each edition. CS #39 is retired. [CS #38](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#item-38) opens the classroom exchange about time and speed. [CS #56](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#item-56) opens the March 18 exchange about startup and chat commands. CS #46–48 belong to authorized program review. CS #51–52 are navigation aids. OT3 #28 opens the read-only presentation at slide 4. The report in #21 is a separate work. OT3 #39 links to the program requirements only. The classroom and reflection records for the sail cars are #45 and #46. The CS manuscript has 207 evidence markers across the text (184) and visuals (23). The 146 numbered footer placements are searchable by printed page. The 14 guide links on pp. 33–34 are searchable separately from those placements. The 23 academic works on CS pp. 31–32 are followed by the [classroom evidence guide](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#References/part-1) on pp. 33–34. Other related readings are grouped separately. The account of team roles in P7 comes from a separate debrief beyond the public excerpt.
 
 ## Signed-out access
 
 The December 16, 2026 signed-out check covered 288 destinations across 183 source addresses. Readers could open 287 directly. For Susan Flynn’s article, the [publisher’s abstract](https://www.tandfonline.com/doi/full/10.1080/09687599.2022.2070061) was accessible, while the Trinity manuscript download remained unverified.
 
-CS lists 245 destinations and OT3 lists 163. The two collections share 85, counted once in the total. Distinct page, line and section links can share one source address. Browser checks confirmed both 29-page Wenner and Campbell PDFs even though automated requests were blocked.
+CS lists 272 destinations and OT3 lists 163. The two collections share 94, counted once in the total. Distinct page, line and section links can share one source address. Browser checks confirmed both 29-page Wenner and Campbell PDFs even though automated requests were blocked.
 
 A link may lead to a full article, a public excerpt, or a source passage. For PDFs, use the page number shown if the viewer opens on the first page. For the EDU442 HTML activity, the GitHub link opens the source lines for the discussion steps.
 
-[CS P2](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#P2/source-244) and [References](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#References/source-244) link to the Trinity College Dublin repository record for Susan Flynn’s article. The repository timed out during testing, so the manuscript download remains unverified. Both entries also offer the publisher’s public abstract as a fallback. Full article access at the publisher requires authorization. Restricted exhibits and entries without public files are listed separately in the [access notes](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/#library?view=scope).
+[CS P2](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#P2/source-244) and [References](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#References/source-244) link to the Trinity College Dublin repository record for Susan Flynn’s article. The repository timed out during testing, so the manuscript download remains unverified. Both entries offer the [OpenAlex record and abstract](https://openalex.org/W4225158364) if the publisher or repository is unavailable. Full article access at the publisher requires authorization. Restricted exhibits and entries without public files are listed separately in the [access notes](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/#library?view=scope).
 
 ### Final browser review · December 16, 2026
 
@@ -100,4 +100,4 @@ Use the existing hyperlink package. A section fragment in a LaTeX URL needs an e
 ```
 
 
-CS References links to the existing ED452B journal PDF for Schelling and Rubenstein and the peer-reviewed author manuscript for Wenner and Campbell. If the manuscript viewer is blocked, use Download on the [Boise State record](https://scholarworks.boisestate.edu/cifs_facpubs/191/).
+The supplementary reading section includes the ED452B journal PDF for Schelling and Rubenstein and an author manuscript for Wenner and Campbell. If the manuscript viewer is blocked, use Download on the [Boise State record](https://scholarworks.boisestate.edu/cifs_facpubs/191/).

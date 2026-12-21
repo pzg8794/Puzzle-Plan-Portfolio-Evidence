@@ -1,14 +1,10 @@
 [The Puzzle Plan](../README.md)  /  [Computer Science and Inclusion](README.md)  /  pp. 31–34
 
-# References
+# References and classroom evidence guide
 
-The linked titles open the cited academic works or their publisher records. Access to a full article can depend on a library subscription. The [exhibits](Exhibits.md) connect classroom materials with the decisions discussed in the portfolio.
+The 23 academic references on pages 31–32 support the discussion. The [classroom evidence guide](#guide-1) on pages 33–34 brings together the work I discuss in the portfolio. [Supplementary materials](#additional) are available separately.
 
 ## Page 31
-
-<a id="ref-250"></a>
-
-*AI ethics in healthcare: Critical analysis of diagnostic algorithms* · EDE484A case for critique. [Case text · TXT, authorship unresolved](https://drive.google.com/file/d/1M9d5Ovi0S2MvIqeeXxhX7GhiQlutdkQb/view).
 
 <a id="ref-251"></a>
 
@@ -22,18 +18,6 @@ Black, P., & Wiliam, D. (2009). [Developing the theory of formative assessment](
 
 CAST. (2024). [Universal Design for Learning guidelines](https://udlguidelines.cast.org/) (Version 3.0).
 
-<a id="ref-254"></a>
-
-*Listen and Speak* · Private feedback summary.
-
-<a id="ref-255"></a>
-
-*Explaining when code runs* · Private classroom exchange. [Related classroom excerpt · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260318-grade-4-turtle-rescue.md#t-001239).
-
-<a id="ref-256"></a>
-
-*Clinical feedback synthesis* · Private reflection.
-
 <a id="ref-257"></a>
 
 Computer Science Teachers Association. (2020). [Standards for computer science teachers](https://csteachers.org/wp-content/uploads/2025/03/2020-csta-standards-for-cs-teachers-full-ve-1.pdf) (Standard 1, indicators 1a–1f).
@@ -42,59 +26,13 @@ Computer Science Teachers Association. (2020). [Standards for computer science t
 
 Computer Science Teachers Association. (2026). [2026 CSTA PK–12 computer science standards](https://csteachers.org/wp-content/uploads/2026/07/2026-CSTA-PK%E2%80%9312-Computer-Science-Standards.pdf#page=65) (p. 65).
 
-<a id="ref-259"></a>
-
-*Robotics and routines* · Anonymized observation memo. [Related journal excerpt on interpreting behavior in robotics, p. 3](https://github.com/pzg8794/EDE448-module1-Introduction_to-Autism_and_Other_Complex_Support_Need/blob/9d5d5324110ff6a7e4a761de80f5aadf8df1cd1b/readers/EDE448-module-1-developmental-differences-excerpt.pdf#page=3). [Observation memo · MD](https://drive.google.com/file/d/1qGPngorrE4GDnI5xe3R7aouEmg7PhOwD/view).
-
-<a id="ref-260"></a>
-
-[Linguistic justice and classroom participation · seminar memo · MD](https://drive.google.com/file/d/1fokm8S1av-0Q3c0IfiscIqWKIAGmP6jk/view) · EDU442 · March 9, 2026. The memo draws on three anonymized seminar contributions about speech, language and participation.
-
-<a id="ref-261"></a>
-
-*Clinical evidence cards* · Private teaching notes.
-
 <a id="ref-262"></a>
 
-Flynn, S. (2024). [Critical disability studies and the affirmative non-tragedy model: Presenting a theoretical frame for disability and child protection](https://www.tara.tcd.ie/items/ff13380a-190a-44b3-9f38-c6cf5aca32c6). *Disability & Society, 39*(2), 269–290. Trinity College Dublin repository record. Manuscript download unverified. [Flynn (2024) · Publisher’s abstract only (fallback)](https://www.tandfonline.com/doi/full/10.1080/09687599.2022.2070061)
-
-<a id="ref-263"></a>
-
-*RNA Bias Detection Lab* · EDE498A lesson and implementation guide. [Related design reflection, p. 2](https://github.com/pzg8794/EDE498A-RNA-Bias-Detection-Reflection/blob/439e7b69928b44dbd3786cc190c3859a8e5e6a8f/readers/EDE498A-asynchronous-activity-reflection.pdf#page=2). [Implementation guide · PDF](https://drive.google.com/file/d/1x6uqH51l2N5UTXnjfR-zKVFa-3xqIKR5/view).
-
-<a id="ref-264"></a>
-
-[Digitally-Rich Teaching as a Justice-Centered Puzzle](https://github.com/pzg8794/EDE484A-Final-Reflection-Journal/blob/28bdcd916eaef0ee55631e22296dd62a56551c00/readers/EDE484A-final-reflection-journal.pdf) · EDE484A final journal, abridged reader edition.
-
-## Page 32
-
-<a id="ref-265"></a>
-
-*From “Problem Student” to Contextual Learner* · EDU442 paper on bias in interpreting classroom observations. Course paper omitted for privacy. [Related bias paper · distinct PDF](https://drive.google.com/file/d/1BCawSaTVRlPuv4LY5iXedz4xGOzyIIPJ/view).
+Flynn, S. (2024). [Critical disability studies and the affirmative non-tragedy model: Presenting a theoretical frame for disability and child protection](https://openalex.org/W4225158364). *Disability & Society, 39*(2), 269–290. I consulted the abstract. [Publisher record](https://www.tandfonline.com/doi/full/10.1080/09687599.2022.2070061) · [Trinity record](https://www.tara.tcd.ie/items/ff13380a-190a-44b3-9f38-c6cf5aca32c6) · Access may vary.
 
 <a id="ref-266"></a>
 
 González, N., Moll, L. C., & Amanti, C. (Eds.). (2005). [Funds of knowledge: Theorizing practices in households, communities, and classrooms · publisher record](https://www.routledge.com/Funds-of-Knowledge-Theorizing-Practices-in-Households-Communities-an/Amanti-Gonzalez-Moll/p/book/9781410613462). Lawrence Erlbaum.
-
-<a id="ref-267"></a>
-
-[Inclusion and Constructing Others](https://github.com/pzg8794/EDU442/blob/be20cbbccc9191c9e93d7f4ca7458b297467d549/Class_Activities/edu442-week12-groupb/EDU442-Week12-GroupB-Activity.html#L130-L147) · Collaborative EDU442 activity, four phases of the discussion.
-
-<a id="ref-268"></a>
-
-[Invisible Invaders: Post-camp implementation revision addendum](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2) · Collaborative EDU486 reflection, p. 2.
-
-<a id="ref-269"></a>
-
-*JavaScript functions and inputs* · Private classroom lesson. [Lesson excerpt · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260508-grade-5-javascript-functions-parameters.md#t-000000).
-
-<a id="ref-270"></a>
-
-Karten, T. J. (2021). [Inclusion strategies and interventions, second edition: Study guide](https://cloudfront-s3.solutiontree.com/pdfs/Reproducibles_ISI2nd/ISI2e_studyguide.pdf). Solution Tree Press.
-
-<a id="ref-271"></a>
-
-*LEGO word wall* · Private discussion of a prototype. [Discussion excerpt · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260212-grade-1-lego-wall.md#t-000034).
 
 <a id="ref-272"></a>
 
@@ -108,21 +46,11 @@ McTighe, J., & Wiggins, G. (2012). [Understanding by design framework](https://f
 
 MDN contributors. (n.d.). [Functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions). MDN Web Docs.
 
-<a id="ref-275"></a>
-
-*Media creation* · Private classroom interaction.
-
 <a id="ref-276"></a>
 
 Miao, F., & Holmes, W. (2023). [Guidance for generative AI in education and research](https://viden.ai/en/content/files/2023/09/Guidance-for-generative-AI-in-education-and-research.pdf). UNESCO.
 
-<a id="ref-277"></a>
-
-[Basic Moves · Grade 4 lesson plan · PDF](https://drive.google.com/file/d/1TIghhrXs6vJGDOHNOqCnhjbZnaUTzYTM/view#page=13) · EDF436 · The 29-page teaching packet contains lesson plans for grades 2–5. The Grade 4 plan begins on page 13.
-
-<a id="ref-278"></a>
-
-[Basic Moves · student planning sheet and exit tickets · MD](https://drive.google.com/file/d/1hDFvyUIJrc01d_kaDhowj4ZLZWH6i8nb/view) · EDF436 · March 17, 2026. Blank materials include the route planner, exit tickets and debugging questions.
+## Page 32
 
 <a id="ref-279"></a>
 
@@ -132,8 +60,6 @@ National Academies of Sciences, Engineering, and Medicine. (2018). [How people l
 
 National Education Association. (2020, September 14). [Code of ethics for educators](https://www.nea.org/resource-library/code-ethics-educators).
 
-## Page 33
-
 <a id="ref-281"></a>
 
 National Research Council. (2001). [Knowing what students know: The science and design of educational assessment](https://faculty.wiu.edu/JR-Olsen/wiu/common-core/precursor-documents/KnowingWhatStudentsKnow.pdf). National Academies Press.
@@ -142,17 +68,9 @@ National Research Council. (2001). [Knowing what students know: The science and 
 
 New York State Education Department. (2020). [New York State computer science and digital fluency learning standards, grades K–12](https://www.nysed.gov/sites/default/files/programs/standards-instruction/computer-science-digital-fluency-standards-k-12.pdf).
 
-<a id="ref-283"></a>
-
-Obermeyer, Z., Powers, B., Vogeli, C., & Mullainathan, S. (2019). [Dissecting racial bias in an algorithm used to manage the health of populations](https://data6.org/su22/assignments/DissectingRacialBias.pdf). *Science, 366*(6464), 447–453.
-
 <a id="ref-284"></a>
 
 Paris, D., & Alim, H. S. (2014). [What are we seeking to sustain through culturally sustaining pedagogy? A loving critique forward](https://www.povertyactionlab.org/sites/default/files/ParisAlim_What%20Are%20We%20Seeking%20to%20Sustain%20Through%20Culturally%20Sustaining%20Pedagogy.pdf). *Harvard Educational Review, 84*(1), 85–100.
-
-<a id="ref-285"></a>
-
-*Research paper topics: Integrating equitable bioinformatics with inclusive education* · Research proposal. [Related reflection on RNA analysis, p. 2](https://github.com/pzg8794/EDE477-Science_Experience_Reflection-Journal/blob/d6efbe34fe0ed3214ef4aaad7fdb3fc218ffc8da/readers/EDE477-science-experience-reflection.pdf#page=2). [Research proposal · PDF](https://docs.google.com/document/d/1-nq7yNRULRR0MRESSOHWBmL-xcnN8F9V8Im45dctAOk/export?format=pdf).
 
 <a id="ref-286"></a>
 
@@ -161,10 +79,6 @@ Rodgers, C. (2002). [Defining reflection: Another look at John Dewey and reflect
 <a id="ref-287"></a>
 
 Rosa, J., & Flores, N. (2017). [Unsettling race and language: Toward a raciolinguistic perspective](https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/d/3920/files/2017/10/RosaFlores_2017-1uu8hyp.pdf). *Language in Society, 46*(5), 621–647.
-
-<a id="ref-288"></a>
-
-Schelling, N., & Rubenstein, L. D. (2021). [Elementary teachers’ perceptions of data-driven decision-making · full article PDF](https://raw.githubusercontent.com/pzg8794/ED452B/50f1fe6ecd3eb831c346fbdf95b23429e0867c69/Reading_and_Discussion/Session6-Schelling%20%26%20Rubenstein%20%282021%29.pdf). *Educational Assessment, Evaluation and Accountability, 33*(2), 317–344.
 
 <a id="ref-289"></a>
 
@@ -178,47 +92,148 @@ Shulman, L. S. (1986). [Those who understand: Knowledge growth in teaching](http
 
 Sphero. (n.d.). *Events*. Sphero Edu programming wiki. [Official guide · web](https://sites.google.com/sphero.com/sphero-edu-javascript-wiki/events).
 
-<a id="ref-292"></a>
-
-*Sphero light-sensor programming* · Connecting the robot and building a response. Private lesson. [Lesson excerpt · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260303-grade-4-event-sensors.md#t-000000).
-
-<a id="ref-293"></a>
-
-*Sphero light-sensor programming* · Light thresholds and events. Private lesson. [Lesson excerpt · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-sphero-class-review.md#t-001351).
-
-<a id="ref-294"></a>
-
-*Sphero loops* · Private classroom observation. [Classroom excerpt · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260227-grade-3-sphero-loops.md).
-
-<a id="ref-295"></a>
-
-*Square paths and maze navigation* · Private Sphero lesson. [Classroom excerpt · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-square-maze.md).
-
-## Page 34
-
-<a id="ref-296"></a>
-
-*Debugging a square and investigating collisions* · Private co-taught Sphero lesson. [Co-taught lesson excerpt · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260313-grade-5-sphero-events-and-minecraft.md#t-001443).
-
-<a id="ref-297"></a>
-
-*Work Reuse Matrix* (Version 2.0) · Planning document. [Related journal excerpt on adaptation, p. 3](https://github.com/pzg8794/EDE484A-Module-1-Reflective-Journal/blob/2c9b91d011289e9d293ce7a2238f4fab62a8ffda/readers/EDE484A-module-1.pdf#page=3). [Planning matrix · MD](https://drive.google.com/file/d/1VhrSSYmLXuFtjmKra9IOpyjlMox15YT3/view).
-
 <a id="ref-298"></a>
 
 Talusan, L. A. (2022). [The identity-conscious educator: Building habits and skills for a more inclusive school · author’s book page](https://www.lizatalusan.com/the-identity-conscious-educator). Solution Tree Press.
-
-<a id="ref-299"></a>
-
-*Two-plate Minecraft challenge* · Private classroom exchange. [Related reflection on the simultaneous activation goal, p. 3](https://drive.google.com/file/d/1i_OWGjv6j9DvgDsrUndrSzSeo84K6ZBX/view#page=3).
 
 <a id="ref-300"></a>
 
 U.S. Department of Education. (n.d.). [Family Educational Rights and Privacy Act (FERPA)](https://studentprivacy.ed.gov/ferpa).
 
+## Page 33 · Classroom evidence guide
+
+<a id="guide-1"></a>
+
+<a id="ref-295"></a> <a id="ref-265"></a>
+
+### Whose knowledge can I see?  ·  [P1](P1.md) · [P2](P2.md)
+
+A learner can show me a return path before finding a word for the angle. Read the square and maze exchange alongside my reflection on what an observer can miss.
+
+- <a id="item-38"></a>38 · [Sphero — moving from square paths to mazes · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-square-maze.md)
+- <a id="item-26"></a>26 · [Deconstructing bias in classroom observation · PDF](https://drive.google.com/file/d/1BCawSaTVRlPuv4LY5iXedz4xGOzyIIPJ/view)
+
+<a id="guide-2"></a>
+
+<a id="ref-269"></a> <a id="ref-255"></a> <a id="ref-299"></a>
+
+### What set the program in motion?  ·  [P4](P4.md) · [P5](P5.md)
+
+A command can start a movement or wait for an event. Compare how I introduced a function in JavaScript with what we noticed about the Agent in Minecraft, then return to the separate challenge of activating both plates together.
+
+- <a id="item-32"></a>32 · [JavaScript · interpreting a scrolling-text function · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260508-grade-5-javascript-functions-parameters.md#t-000818)
+- <a id="item-56"></a>56 · [Minecraft · startup and chat commands · March 18 · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260318-grade-4-turtle-rescue.md?plain=1#L23-L37)
+- <a id="item-36"></a>36 · [Minecraft · reflection on the two gold plates · p. 3 · PDF](https://drive.google.com/file/d/1i_OWGjv6j9DvgDsrUndrSzSeo84K6ZBX/view#page=3)
+
+<a id="guide-3"></a>
+
+<a id="ref-268"></a>
+
+### Who gets to revise the work?  ·  [P3](P3.md) · [P8](P8.md) · [P9](P9.md)
+
+A learner asked about the next part of the sail-car build. My reflection considers the redesign we missed. The camp team’s proposed schedule shows how I could protect time for a second attempt.
+
+- <a id="item-17"></a>17 · [LEGO sail cars · the request for a second part · April 9 · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md?plain=1#L185-L193)
+- <a id="item-20"></a>20 · [LEGO sail cars · reflection on redesign · MD](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/discussions/session-04-discussion-post.md)
+- <a id="item-34"></a>34 · [Post-camp revision plan · p. 2 · PDF](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2)
+
+## Page 34 · Classroom evidence guide
+
+<a id="guide-4"></a>
+
+### When should I wait?  ·  [P6](P6.md) · [P7](P7.md)
+
+In marketing, questions helped clarify a route that was hard to follow on the slides. During the bee puzzle, suggestions came faster than a child could try them. How much time will I leave for a partner to answer?
+
+- <a id="item-13"></a>13 · [Listen and Speak · partner speaking sheet · p. 1 · PDF](https://drive.google.com/file/d/1DSPXLodJHC0d-igu1qZaYrVw5VMuvr8g/view#page=1)
+- <a id="item-16"></a>16 · [Bee routes · prompting the next turn · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260324-grade-4-kid-friendly-coding-puzzles-bookmarking-ai-plans.md#t-003509)
+
+<a id="guide-5"></a>
+
+<a id="ref-285"></a>
+
+### Whose suggestion changed the plan?  ·  [P3](P3.md) · [P9](P9.md) · [P10](P10.md)
+
+Campers asked for more time at the microscope. Before I choose the simpler project for a child exploring AI, I want to remember what I learned by hearing from the campers first.
+
+- <a id="item-50"></a>50 · [Portfolio strategy · June 2025 origins and six educational branches · p. 9 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=9)
+- <a id="item-41"></a>41 · [Youth retrospective · MD](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-31-day6-youth-retrospective.md)
+- <a id="item-21"></a>21 · [Communication That Changes What Happens Next · p. 6 · PDF](https://github.com/pzg8794/EDE448-Module3-Journal/blob/4c5743d9ce9033cd5edad432ea35fa0f7b5db577/readers/EDE448-module-3-meaningful-communication-and-aac.pdf#page=6)
+- <a id="item-24"></a>24 · [MagicSchool · an app or a presentation? · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260408-grade-3-brainstorming-with-ai.md#t-002951)
+
+<a id="additional"></a>
+
+## Supplementary materials
+
+These artifacts and readings extend the classroom examples beyond the 23 works in the manuscript bibliography. The links below open the available public materials directly.
+
+<a id="ref-259"></a> <a id="ref-260"></a> <a id="ref-267"></a> <a id="ref-270"></a> <a id="ref-288"></a>
+
+### Reading classroom interactions
+
+Compare the classroom observation with work on disability, language and participation.
+
+- [Robotics · observation memo on classroom roles · MD](https://drive.google.com/file/d/1qGPngorrE4GDnI5xe3R7aouEmg7PhOwD/view)
+- [Interpreting behavior in robotics · excerpt · p. 3 · PDF](https://github.com/pzg8794/EDE448-module1-Introduction_to-Autism_and_Other_Complex_Support_Need/blob/9d5d5324110ff6a7e4a761de80f5aadf8df1cd1b/readers/EDE448-module-1-developmental-differences-excerpt.pdf#page=3)
+- [Linguistic justice and classroom participation · seminar memo · MD](https://drive.google.com/file/d/1fokm8S1av-0Q3c0IfiscIqWKIAGmP6jk/view)
+- [Inclusion and Constructing Others · HTML](https://github.com/pzg8794/EDU442/blob/be20cbbccc9191c9e93d7f4ca7458b297467d549/Class_Activities/edu442-week12-groupb/EDU442-Week12-GroupB-Activity.html#L130-L147)
+- [Inclusion strategies and interventions, second edition: Study guide · PDF](https://cloudfront-s3.solutiontree.com/pdfs/Reproducibles_ISI2nd/ISI2e_studyguide.pdf)
+- [Elementary teachers’ perceptions of data-driven decision-making · Full article · PDF](https://raw.githubusercontent.com/pzg8794/ED452B/50f1fe6ecd3eb831c346fbdf95b23429e0867c69/Reading_and_Discussion/Session6-Schelling%20%26%20Rubenstein%20%282021%29.pdf)
+
+<a id="ref-264"></a> <a id="ref-271"></a> <a id="ref-277"></a> <a id="ref-278"></a> <a id="ref-297"></a>
+
+### Planning and revising a lesson
+
+How might an earlier plan, a peer’s question or a different model change the next task?
+
+- [Digitally-Rich Teaching as a Justice-Centered Puzzle · December 4, 2025 · PDF](https://github.com/pzg8794/EDE484A-Final-Reflection-Journal/blob/28bdcd916eaef0ee55631e22296dd62a56551c00/readers/EDE484A-final-reflection-journal.pdf)
+- [LEGO word wall · introducing the project · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260212-grade-1-lego-wall.md#t-000034)
+- [Basic Moves · Grade 4 lesson plan · PDF](https://drive.google.com/file/d/1TIghhrXs6vJGDOHNOqCnhjbZnaUTzYTM/view#page=13)
+- [Basic Moves · student planning sheet and exit tickets · MD](https://drive.google.com/file/d/1hDFvyUIJrc01d_kaDhowj4ZLZWH6i8nb/view)
+- [Spring 2026 Work Reuse Matrix · version 2.0 · MD](https://drive.google.com/file/d/1VhrSSYmLXuFtjmKra9IOpyjlMox15YT3/view)
+- [Adapting work across courses · journal excerpt · p. 3 · PDF](https://github.com/pzg8794/EDE484A-Module-1-Reflective-Journal/blob/2c9b91d011289e9d293ce7a2238f4fab62a8ffda/readers/EDE484A-module-1.pdf#page=3)
+
+<a id="ref-250"></a> <a id="ref-263"></a> <a id="ref-283"></a>
+
+### Computing, ethics and interpretation
+
+Compare the questions learners can raise about a model in a classroom activity or a study. The healthcare case is an exercise for critique and its authorship is unresolved.
+
+- [AI Ethics in Healthcare · case for critique · TXT](https://drive.google.com/file/d/1M9d5Ovi0S2MvIqeeXxhX7GhiQlutdkQb/view)
+- [RNA Bias Detection Lab · implementation guide · PDF](https://drive.google.com/file/d/1x6uqH51l2N5UTXnjfR-zKVFa-3xqIKR5/view)
+- [Reflection on the RNA Bias Detection Lab · p. 2 · PDF](https://github.com/pzg8794/EDE498A-RNA-Bias-Detection-Reflection/blob/439e7b69928b44dbd3786cc190c3859a8e5e6a8f/readers/EDE498A-asynchronous-activity-reflection.pdf#page=2)
+- [Dissecting racial bias in an algorithm used to manage the health of populations · PDF](https://data6.org/su22/assignments/DissectingRacialBias.pdf)
+- [From RNA analysis to classroom inquiry · p. 2 · PDF](https://github.com/pzg8794/EDE477-Science_Experience_Reflection-Journal/blob/d6efbe34fe0ed3214ef4aaad7fdb3fc218ffc8da/readers/EDE477-science-experience-reflection.pdf#page=2)
+
+<a id="ref-292"></a> <a id="ref-293"></a> <a id="ref-294"></a> <a id="ref-296"></a>
+
+### Seeing a change in a program
+
+Follow the differences among turning, detecting a light level, responding to a collision and passing an input to a function.
+
+- [Sphero — pairing, aiming and square-path loops · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260227-grade-3-sphero-loops.md)
+- [Sphero · setting an ambient-light event · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260303-grade-4-event-sensors.md#t-000056)
+- [Sphero · moving from collisions to light · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260303-grade-4-event-sensors.md#t-000000)
+- [Sphero · connecting light levels to events · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-sphero-class-review.md#t-001516)
+- [Sphero · restarting the computer · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-sphero-class-review.md#t-001351)
+- [Sphero · setup, square debugging and collision events · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260313-grade-5-sphero-events-and-minecraft.md#t-001443)
+- [What learners know about JavaScript · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260508-grade-5-javascript-functions-parameters.md#t-000000)
+- [Turtle Rescue · an alternative turn · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260318-grade-4-turtle-rescue.md#t-001239)
+
 <a id="ref-301"></a>
 
-Wenner, J. A., & Campbell, T. (2017). [The theoretical and empirical basis of teacher leadership: A review of the literature · author manuscript PDF](https://scispace.com/pdf/the-theoretical-and-empirical-basis-of-teacher-leadership-a-4g2hq3kap5.pdf). *Review of Educational Research, 87*(1), 134–171. [Boise State download page](https://scholarworks.boisestate.edu/cifs_facpubs/191/)
+### Teacher leadership and collaboration
+
+The Boise State record provides the article information. Access to the manuscript may depend on your network.
+
+- [Wenner and Campbell · Boise State repository and download · Web](https://scholarworks.boisestate.edu/cifs_facpubs/191/)
+- [Wenner and Campbell · author manuscript · access may vary · PDF](https://scispace.com/pdf/the-theoretical-and-empirical-basis-of-teacher-leadership-a-4g2hq3kap5.pdf)
+
+<a id="ref-254"></a> <a id="ref-256"></a> <a id="ref-261"></a> <a id="ref-275"></a>
+
+### Confidential teaching records
+
+Private classroom notes and feedback remain outside this public collection. Authorized reviewers can consult the assessments through the shared manuscript.
 
 ---
 

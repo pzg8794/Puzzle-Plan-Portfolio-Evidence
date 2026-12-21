@@ -295,7 +295,12 @@ def main():
                 def paired(row):
                     urls = [sources[i]['url'] for i in row['links']]
                     return primary in urls and alt in urls
-                if not any(map(paired, live['refs'])) or (primary == FLYNN and not any(map(paired, p2['parts']))):
+                # Flynn is cited in the paper. Wenner and Campbell are now supplementary reading.
+                bibliography = live['refs']
+                if primary == WENNER:
+                    guide = next(s for s in live['sections'] if s['id'] == 'References')
+                    bibliography = [p for p in guide['parts'] if p['h'].startswith('Supplementary')]
+                if not any(map(paired, bibliography)) or (primary == FLYNN and not any(map(paired, p2['parts']))):
                     errors.append('Missing paired fallback for ' + primary)
                 label = 'abstract only (fallback)' if primary == FLYNN else 'Boise State'
                 if not any(s['url'] == alt and label in s['title'] for s in sources):

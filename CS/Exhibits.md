@@ -2,9 +2,13 @@
 
 # Selected evidence packages
 
+I invite you to read the classroom exchange beside the planning sheet or reflection. The same question often looks different once I hear what the learner was trying to do.
+
 [A.1](#exhibit-1) · [A.2](#exhibit-2) · [A.3](#exhibit-3) · [A.4](#exhibit-4) · [A.5](#exhibit-5) · [A.6](#exhibit-6) · [A.7](#exhibit-7) · [A.8](#exhibit-8) · [A.9](#exhibit-9)
 
 <a id="exhibit-1"></a>
+
+[P5 · Assessment of Learning](P5.md)
 
 ## A.1 Designing evidence for instructional decisions
 
@@ -37,6 +41,8 @@ What can the plan establish about intention before the teacher reads the rubric?
 
 ### Choosing the next question
 
+<a id="item-56"></a>[56 · Related exchange · March 18 transcript, lines 23–37](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260318-grade-4-turtle-rescue.md?plain=1#L23-L37) · The extra steps prompted a question about when code runs. The separate reflection on the gold plates addresses timing in the unit challenge.
+
 Compare a turn missing from the code alone with one missing from both the sketch and code.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
@@ -44,6 +50,8 @@ Compare a turn missing from the code alone with one missing from both the sketch
 | 6 | [Minecraft · assessment plan.tex · lines 225–263](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L225-L263) | LaTeX source (.tex) | Source file |
 
 <a id="exhibit-2"></a>
+
+[P2 · Learner Diversity and Equity](P2.md)
 
 ## A.2 Interpreting inclusion: Nike and EQUITAS
 
@@ -65,6 +73,8 @@ How could the same question invite more than one interpretation of a film and a 
 | 45 | [EQUITAS classmates lesson · three-point rubric.pdf · p. 2](https://drive.google.com/file/d/1YdeD_F4gBeLnToUaSIqyZrE0JDNArMhA/view#page=2) | PDF | Source file |
 
 <a id="exhibit-3"></a>
+
+[P10 · Advocacy and Ethical Leadership](P10.md)
 
 ## A.3 Teaching AI as a learning partner
 
@@ -118,6 +128,8 @@ Which thinking can continue during an interruption in access to the tool?
 
 <a id="exhibit-4"></a>
 
+[P1 · Learner Development](P1.md) · [P4 · Content Knowledge and Application](P4.md)
+
 ## A.4 Sphero: Movement, events and JavaScript
 
 **Reading**  [Functions · MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
@@ -144,13 +156,15 @@ Which instructions begin movement and which wait for contact?
 
 <a id="exhibit-5"></a>
 
+[P9 · Reflection and Professional Growth](P9.md)
+
 ## A.5 Reflection: Protecting time for thinking
 
 Compare the time lost to a demonstration with the time lost to construction before a race.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| 22 | [Morse code and bead patterns — planning discussion — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260416-grade-3-morse-code-pattern-recognition-planning.md#t-000000) | Transcript excerpt (.md) | Public reader · de-identified excerpt |
+| 22 | [Morse code and bead patterns — April 16 lesson and debrief — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260416-grade-3-morse-code-pattern-recognition-planning.md#t-000000) | Transcript excerpt (.md) | Public reader · de-identified excerpt |
 | 23 | [Morse code and bead patterns — classroom lesson — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260417-grade-3-software-morse-code-loop-patterns-beads.md#t-001047) | Markdown excerpt (.md) | Original classroom transcript · restricted |
 
 ### What I would protect
@@ -163,6 +177,8 @@ Where could the teacher stop explaining so learners have time to revise their ow
 | 23 | [Morse code and bead patterns — classroom lesson — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260417-grade-3-software-morse-code-loop-patterns-beads.md#t-001047) | Markdown excerpt (.md) | Original classroom transcript · restricted |
 
 <a id="exhibit-6"></a>
+
+[P3 · Learning Environments](P3.md) · [P8 · Communication and Collaboration](P8.md)
 
 ## A.6 Invisible Invaders: Belonging through contribution
 
@@ -184,6 +200,8 @@ Could a learner change roles during the showcase and still share an idea they ha
 | 21 | [Communication That Changes What Happens Next.pdf · p. 6](https://github.com/pzg8794/EDE448-Module3-Journal/blob/4c5743d9ce9033cd5edad432ea35fa0f7b5db577/readers/EDE448-module-3-meaningful-communication-and-aac.pdf#page=6) | PDF | Source file |
 
 <a id="exhibit-7"></a>
+
+[P4 · Content Knowledge and Application](P4.md)
 
 ## A.7 Binary Literacy: Precision across representations
 
@@ -215,6 +233,8 @@ What can learners vary in a strategy, a representation or a shared code?
 
 <a id="exhibit-8"></a>
 
+[P6 · Planning for Instruction](P6.md)
+
 ## A.8 Fall planning: Aligning examples and participation
 
 Compare the research demonstrated in the worked example with the evidence each partner must supply.
@@ -238,7 +258,11 @@ Which step in the route to a customer could settle a disagreement about the busi
 
 <a id="exhibit-9"></a>
 
+[P7 · Pedagogy](P7.md) · [P8 · Communication and Collaboration](P8.md)
+
 ## A.9 Shared teaching: Bees, LEGO and Squishy Circuits
+
+[17 · A request for the second part · LEGO transcript, lines 185–193](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md?plain=1#L185-L193) · What did the builders have time to try after the race?
 
 Compare what helpers left for learners to decide in a coding challenge, a build and a circuit test.
 
@@ -288,7 +312,7 @@ What did the learners decide, and where did a helper take over?
 
 ## Artifact index
 
-Select a filename to open its existing source. Access required or restricted identifies an original that retains its existing permissions.
+Page numbers below refer to the printed portfolio. “Related” identifies supporting material beyond that page’s footer.
 
 | No. | Artifact — opens the file | Format | Portfolio page | What it supports |
 |:--|:--|:--|:--|:--|
@@ -304,13 +328,13 @@ Select a filename to open its existing source. Access required or restricted ide
 | <a id="item-12"></a>**12** | [Listen and Speak · worked example.pdf · p. 5](https://drive.google.com/file/d/16rCM8O9jIwzaMJhU0BhpJHx8tvEWiL_e/view#page=5) | PDF | 29 | The service-business example demonstrates a research process. Partners still need their own sources to compare how a wholesaler and a retailer reach customers. |
 | <a id="item-13"></a>**13** | [Listen and Speak · partner speaking sheet.pdf · p. 1](https://drive.google.com/file/d/1DSPXLodJHC0d-igu1qZaYrVw5VMuvr8g/view#page=1) | PDF | 29 | Each partner prepares to explain the other person’s business and name a source. The switch in speakers gives both learners a reason to listen during rehearsal. |
 | <a id="item-14"></a>**14** | [Listen and Speak · completion check.pdf · p. 17](https://drive.google.com/file/d/1KhezyH7U26why619eZdKBXRQ78eEWL4Q/view#page=17) | PDF | 29 | The check asks whether both partners are prepared and have support for their answers. A teacher can use the result to plan source selection or a closer comparison of distribution routes. |
-| <a id="item-16"></a>**16** | [Bee routes — connecting paper coding with a screen puzzle — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260324-grade-4-kid-friendly-coding-puzzles-bookmarking-ai-plans.md#t-003509)| Transcript excerpt (.md) | 29 | The debrief describes how learners shared responsibility for arranging and checking directions. A later screen puzzle prompted the class to revisit the paper route, leaving open which strategies transferred. |
+| <a id="item-16"></a>**16** | [Bee routes — connecting paper coding with a screen puzzle — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260324-grade-4-kid-friendly-coding-puzzles-bookmarking-ai-plans.md#t-003509)| Transcript excerpt (.md) | 29 | The public excerpt follows the move from paper arrows to the screen at 00:35:09–00:37:06. I describe team roles in the portfolio from a separate debrief. That conversation is outside this excerpt. |
 | <a id="item-17"></a>**17** | [LEGO sail cars — construction, peer help and race — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md#t-000250) | Transcript excerpt (.md) | 29 | The author led the build with a cooperating teacher and older peer helpers. A tray and visual guide gave teams a way to identify missing parts before someone stepped in to make a repair. |
 | <a id="item-18"></a>**18** | [Squishy Circuits — collaborative lesson preparation — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260305-kindergarten-circuits-summary.md#t-000310) | Markdown transcript excerpt (.md) | 29 | A colleague outlined the investigation of conductors and insulators. The author contributed ideas for introducing the components and connecting the wires, starting with a working light. |
 | <a id="item-19"></a>**19** | [Squishy Circuits — conductors, insulators and classroom investigation — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260305-kindergarten-typing-circuits.md#t-001747) | Transcript excerpt (.md) | 29 | The teaching team supported learners as they connected components and tested materials. A proposed next step is to check the connection first so a loose wire does not obscure the effect of changing materials. |
 | <a id="item-20"></a>**20** | [LEGO sail cars · reflection on redesign.md](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/discussions/session-04-discussion-post.md) | Markdown document (.md) | 27, 29 | Building and racing took the available time. The reflection asks what learners might have done with a first test if the team had reserved time to change the car and test it again. |
 | <a id="item-21"></a>**21** | [Communication That Changes What Happens Next.pdf · p. 6](https://github.com/pzg8794/EDE448-Module3-Journal/blob/4c5743d9ce9033cd5edad432ea35fa0f7b5db577/readers/EDE448-module-3-meaningful-communication-and-aac.pdf#page=6) | PDF | 28, 29 | The journal asks whether a learner’s message can change an adult’s decision. At camp, that could mean changing roles and still contributing an idea to the group. |
-| <a id="item-22"></a>**22** | [Morse code and bead patterns — planning discussion — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260416-grade-3-morse-code-pattern-recognition-planning.md#t-000000) | Transcript excerpt (.md) | 27 | The demonstration left little time to build a repeating pattern. The debrief shifts attention to how long the teacher modeled and when learners could first try their own sequence. |
+| <a id="item-22"></a>**22** | [Morse code and bead patterns — April 16 lesson and debrief — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260416-grade-3-morse-code-pattern-recognition-planning.md#t-000000) | Transcript excerpt (.md) | 27 | The demonstration left little time to build a repeating pattern. The debrief shifts attention to how long the teacher modeled and when learners could first try their own sequence. |
 | <a id="item-23"></a>**23** | [Morse code and bead patterns — classroom lesson — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260417-grade-3-software-morse-code-loop-patterns-beads.md#t-001047)<br>*Original classroom transcript · restricted* | Markdown excerpt (.md) | 27 | A learner recognized repetition in a modeled sequence. Asking which group repeats would help distinguish a repeating unit from a signal that stands for a letter. |
 | <a id="item-24"></a>**24** | [MagicSchool — brainstorming and student-choice projects — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260408-grade-3-brainstorming-with-ai.md#t-000628)<br>[MagicSchool — brainstorming and student-choice projects — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260408-grade-3-brainstorming-with-ai.md#t-003131)<br>[MagicSchool — brainstorming and student-choice projects — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260408-grade-3-brainstorming-with-ai.md#t-002533)<br>[MagicSchool — brainstorming and student-choice projects — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260408-grade-3-brainstorming-with-ai.md#t-001407)<br>[MagicSchool — brainstorming and student-choice projects — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260408-grade-3-brainstorming-with-ai.md#t-002852)<br>[MagicSchool — brainstorming and student-choice projects — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260408-grade-3-brainstorming-with-ai.md#t-003435)<br>[MagicSchool — brainstorming and student-choice projects — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260408-grade-3-brainstorming-with-ai.md#t-000232) | Transcript excerpt (.md) | 26 | The lesson began with learners’ interests and a reminder to keep personal details private. The reflection examines how access problems and a reward for speed could narrow the time available to question a suggestion. |
 | <a id="item-25"></a>**25** | [AI teaching routine — original instructional materials (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Instructional-Materials/classroom-implementation-materials.md)<br>[AI teaching routine — original instructional materials (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Instructional-Materials/classroom-implementation-materials.md#connection-back-to-the-pd-routine) | Markdown teaching resource (.md) | 26 | The five steps ask learners to state a goal, check a suggestion, choose what to keep, make a change and explain their contribution. A follow-up question invites them to account for a rejected idea. |
@@ -378,6 +402,35 @@ The journal describes several ways to present evidence to visitors and records r
 
 <a id="reading-29"></a> **34** · [Invisible Invaders · revising a model · PDF p. 6](https://github.com/pzg8794/EDE477-Science_Major_Project-Journal/blob/1fde0090776b4bd8c637b054a843040682ca0980/readers/EDE477-science-major-project-invisible-invaders.pdf#page=6)<br>
 A later adaptation of the camp asks learners to distinguish an observation, an explanation and an uncertainty before revising a model.
+
+## Direct passages and related editions
+
+- [Nike campaign · supporting an interpretation with an image · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/2026-10-21-nike-inclusion-campaign.md#t-001435)
+- [MagicSchool · interests, privacy and computing · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260408-grade-3-brainstorming-with-ai.md#t-000811)
+- [Sphero · connecting light levels to events · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-sphero-class-review.md#t-001516)
+- [JavaScript · interpreting a scrolling-text function · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260508-grade-5-javascript-functions-parameters.md#t-000818)
+- [Debrief · time left to build the pattern · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260416-grade-3-morse-code-pattern-recognition-planning.md#t-004008)
+- [Bead patterns · recognizing the repeating unit · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260417-grade-3-software-morse-code-loop-patterns-beads.md#t-002042)
+- [Bee routes · connecting paper arrows to the screen puzzle · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260324-grade-4-kid-friendly-coding-puzzles-bookmarking-ai-plans.md#t-003608)
+- [Squishy Circuits · connecting the components · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260305-kindergarten-typing-circuits.md#t-002042)
+- [Revisiting the dual-plate goal · TEX](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio/blob/5e70146920579540b9a451e877c4771c5079178a/part_2_revised_unit_plan/ED452B_Minecraft_UnitPlan_Final_2026-05-02.tex#L391)
+- [Understanding Our Classmates · a child at lunch · p. 7 · PDF](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=7)
+- [Minecraft · revised unit goal · p. 6 · PDF](https://drive.google.com/file/d/1ehlLUZwdryAxCAPGk4Ka4V1YgEmckgyz/view#page=6)
+- [Minecraft · May 2 assessment plan · p. 10 · PDF](https://drive.google.com/file/d/1ehlLUZwdryAxCAPGk4Ka4V1YgEmckgyz/view#page=10)
+- [Minecraft · unit rubric · p. 11 · PDF](https://drive.google.com/file/d/1ehlLUZwdryAxCAPGk4Ka4V1YgEmckgyz/view#page=11)
+- [Minecraft · startup checklist and route planning · p. 20 · PDF](https://drive.google.com/file/d/1ehlLUZwdryAxCAPGk4Ka4V1YgEmckgyz/view#page=20)
+- [Minecraft · partner roles and teacher conference · p. 21 · PDF](https://drive.google.com/file/d/1ehlLUZwdryAxCAPGk4Ka4V1YgEmckgyz/view#page=21)
+- [Binary Literacy · notebook and message encoding · p. 4 · PDF](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=4)
+- [Binary Literacy · closing prompt · p. 7 · PDF](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=7)
+- [Nike · students discuss barriers in sports · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/2026-10-21-nike-inclusion-campaign.md#t-002325)
+- [JavaScript · what does “argument” mean? · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260508-grade-5-javascript-functions-parameters.md#t-000858)
+- [Bees · did the paper route help? · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260324-grade-4-kid-friendly-coding-puzzles-bookmarking-ai-plans.md#t-003706)
+- [Squishy Circuits · testing a paper clip · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260305-kindergarten-typing-circuits.md#t-002700)
+- [MagicSchool · an app or a presentation? · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260408-grade-3-brainstorming-with-ai.md#t-002951)
+- [MagicSchool · a learner proposes cheerleading · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260408-grade-3-brainstorming-with-ai.md#t-003219)
+- [Teaching AI as a Learning Partner · five-step routine · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Instructional-Materials/classroom-implementation-materials.md?plain=1#L110-L118)
+
+**Connecting the pieces.** Each exhibit invites a question about the scope of the evidence. A plan can make my intention clear. A classroom exchange can change my reading of what happened.
 
 ---
 

@@ -2,7 +2,7 @@
 
 # Evidence scope and source notes
 
-Authorized reviewers can use the three original links on the program exhibits page of the shared portfolio. The evaluations and worksheet remain private.
+A timestamp takes you to the exchange I discuss. My reflections include observations beyond those excerpts. The two evaluations and the content preparation worksheet are available only to authorized reviewers through the shared manuscript.
 
 ## B.1 Basis of the evidence
 
@@ -70,7 +70,7 @@ Which questions call for technical documentation, and which call for educational
 
 ## Artifact index
 
-Select a filename to open its existing source. Access required or restricted identifies an original that retains its existing permissions.
+Page numbers below refer to the printed portfolio. “Related” identifies supporting material beyond that page’s footer.
 
 | No. | Artifact — opens the file | Format | Portfolio page | What it supports |
 |:--|:--|:--|:--|:--|
@@ -115,6 +115,13 @@ A separate lesson design uses a repeating arch to introduce function calls, then
 <a id="item-52"></a>
 
 **52 · Catalogue context.** The proficiency index provides navigation to sources and is excluded from the artifact table.
+
+## Direct passages and related editions
+
+- [Sphero · connecting light levels to events · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-sphero-class-review.md#t-001516)
+- [JavaScript · interpreting a scrolling-text function · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260508-grade-5-javascript-functions-parameters.md#t-000818)
+
+**Connecting the pieces.** The classroom evidence guide pairs the observations behind these decisions with the plans and reflections I used to reconsider them.
 
 ---
 

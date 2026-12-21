@@ -7,6 +7,7 @@ const short=['Identity','Literacy','Design','Computing','Practice','Advocacy'];
 const questions=['Whose thinking is easiest to miss?','How can learners make their ideas understood?','What would count as evidence of understanding?','What do our tools reveal and what can they hide?','Who gets to decide what the team tries next?','How does listening change a teacher’s decision?'];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const uniq=a=>Array.from(new Set(a));
+const byNumber=(d,id)=>d.records.find(r=>r.id===id)||d.retired?.find(r=>r.id===id);
 const byId=(d,id)=>d.sections.find(x=>x.id===id);
 const pgs=f=>f==='i'?'p. i':(String(f).includes('–')?'pp. ':'p. ')+f;
 const label=(d)=>d.portfolio==='CS'?'CS & Inclusion':'Digitally-Rich Teaching';
@@ -65,7 +66,7 @@ function crumbs(d,extra=''){
  return '<div class="crumb"><a href="'+base+'">Portfolios</a>'+(d?' <span>/</span> <a href="#start">'+esc(label(d))+'</a>':'')+(extra?' <span>/</span> '+esc(extra):'')+'</div>';
 }
 function quiz(inSection=false){
- return '<div class="bits">'+title('Binary Literacy · try the lesson')+'<div class="sum"><span>Five bits</span><strong id="sum">13</strong></div><div class="weights">'+[16,8,4,2,1].map((n,i)=>'<button data-weight="'+n+'" aria-label="Place value '+n+'" aria-pressed="'+(!!(n&13))+'"><small>'+n+'</small><span>'+(n&13?1:0)+'</span></button>').join('')+'</div><p aria-live="polite" id="expr">01101 = 8 + 4 + 1 = 13</p><p class="hint">'+(cs?'What changes when you switch off eight? Can you make 13 another way with these same five places?':'Start at thirteen and switch off one to make twelve. Keep eight on. Which card would you trade to make ten?')+'</p><div class="controls"><button id="reset">Reset to 13</button>'+(inSection&&!cs?'<a href="../cs/#P4/binary">CS P4 · Binary Literacy →</a>':'<a href="'+(cs?'../ot3/':'')+'#2.3/binary">OT3 §2.3 · Binary Literacy →</a>')+'</div></div>';
+ return '<div class="bits">'+title('Binary Literacy · try the lesson')+'<div class="sum"><span>Five bits</span><strong id="sum">13</strong></div><div class="weights">'+[16,8,4,2,1].map((n,i)=>'<button data-weight="'+n+'" aria-label="Place value '+n+'" aria-pressed="'+(!!(n&13))+'"><small>'+n+'</small><span>'+(n&13?1:0)+'</span></button>').join('')+'</div><p aria-live="polite" id="expr">01101 = 8 + 4 + 1 = 13</p><p class="hint">'+(cs?'Switch on all five bits to get 31. Which two would you switch off to get back to 13? Why does the same pattern return?':'Start at thirteen and switch off one to make twelve. Keep eight on. Which card would you trade to make ten?')+'</p><div class="controls"><button id="reset">Reset to 13</button>'+(inSection&&!cs?'<a href="../cs/#P4/binary">CS P4 · Binary Literacy →</a>':'<a href="'+(cs?'../ot3/':'')+'#2.3/binary">OT3 §2.3 · Binary Literacy →</a>')+'</div></div>';
 }
 function bindQuiz(){
  const btn=[...main.querySelectorAll('[data-weight]')];
@@ -114,9 +115,9 @@ function finder(b=0){
 }
 function dashboard(){
  const d=doc;
- main.innerHTML='<section class="hero"><div>'+title(cs?'Portfolio I  /  Teacher preparation':'Portfolio II  /  OT3')+'<h1>'+(cs?'Computer Science <br><em>&amp; Inclusion</em>':'Digitally-Rich <br><em>Teaching</em>')+'</h1><p>'+(cs?'What can a teacher learn from a wrong turn? Follow Piter García from a robot’s first square to the decisions learners make for themselves.':'One group spotted a stereotype in a Nike film. A third grader found a pattern in a string of beads. We ran out of time to redesign our LEGO sail cars. At camp, young people asked to keep looking through the microscope. When did I need to pause and let them lead?')+'</p><div class="actions">'+link(cs?'#'+d.primary[0]:'#Overview',cs?'Begin with P1':'Begin with the beads')+link('#library','Explore evidence','quiet')+'</div></div>'+(cs?heroPhoto(d):quiz())+'</section>'+
+ main.innerHTML='<section class="hero"><div>'+title(cs?'Portfolio I  /  Teacher preparation':'Portfolio II  /  OT3')+'<h1>'+(cs?'Computer Science <br><em>&amp; Inclusion</em>':'Digitally-Rich <br><em>Teaching</em>')+'</h1><p>'+(cs?'A request for more seconds leads to a question about speed. What I do next depends on whether I check that interpretation. In the Puzzle Plan, I bring the learner’s account, the task and the setting together before deciding what to change.':'One group spotted a stereotype in a Nike film. A third grader found a pattern in a string of beads. We ran out of time to redesign our LEGO sail cars. At camp, young people asked to keep looking through the microscope. When did I need to pause and let them lead?')+'</p><div class="actions">'+link(cs?'#'+d.primary[0]:'#Overview',cs?'Begin with P1':'Begin with the beads')+link('#library','Explore evidence','quiet')+'</div></div>'+(cs?heroPhoto(d):quiz())+'</section>'+
  '<nav class="stats" aria-label="Browse this portfolio">'+[[d.primary.length,cs?'Proficiencies':'Questions in §2','#chapters'],[d.records.length,'Evidence entries','#library'],[d.refs.length,'References','#References'],[d.courses.length,'Courses','#Courses']].map(([n,s,u])=>'<a href="'+u+'"><strong>'+n+'</strong>'+s+arrow+'</a>').join('')+'</nav>'+
- (cs?'':'<section class="lead">'+title('The Puzzle Plan · Three teaching decisions')+related(byId(d,'Overview'))+'</section>')+
+ ('<section class="lead">'+title(cs?'The Puzzle Plan · Five connections':'The Puzzle Plan · Three teaching decisions')+related(byId(d,'Overview'))+'</section>')+
  '<section id="chapters">'+intro('Reading path',cs?'Ten teaching proficiencies':'Section 2 · Five connected questions','Read in sequence or choose a branch of the Puzzle Plan to follow one idea across lessons.')+'<div id="finder">'+finder()+'</div></section>'+front(d);
  const f=document.querySelector('#finder');
  f.onclick=e=>{const btn=e.target.closest('[data-branch]');if(!btn)return;f.innerHTML=finder(+btn.dataset.branch);f.querySelector('[data-branch="'+btn.dataset.branch+'"]').focus({preventScroll:true})};
@@ -131,7 +132,7 @@ function gallery(d,p){
  }).join('')+'</div></section>';
 }
 function record(d,r,summary=false){
- return '<article class="record"><div class="n"><a title="Link to this entry" href="'+goto(d,'item-'+r.id)+'">#'+r.id+'</a></div><div><div class="meta">'+esc(label(d))+' · '+(r.pages.length>1?'pp. ':'p. ')+esc(r.pages.join(', '))+'</div><h3>'+esc(r.title)+'</h3>'+(r.status||r.edition?'<span class="flag">'+esc(r.status||r.edition)+'</span>':'')+'<p>'+esc(r.note)+'</p><div class="pills">'+r.sections.map(id=>pill(d,id)).join('')+'</div></div>'+(summary?'':files(d,r.links))+'</article>';
+ return '<article class="record"><div class="n"><a title="Link to this entry" href="'+goto(d,'item-'+r.id)+'">#'+r.id+'</a></div><div><div class="meta">'+esc(label(d))+(r.pages.length?' · '+(r.pages.length>1?'pp. ':'p. ')+esc(r.pages.join(', ')):'')+'</div><h3>'+esc(r.title)+'</h3>'+(r.guide_pages?'<small>Classroom evidence guide · p. '+esc(r.guide_pages.join(', '))+'</small>':'')+(r.status||r.edition?'<span class="flag">'+esc(r.status||r.edition)+'</span>':'')+'<p>'+esc(r.note)+'</p><div class="pills">'+r.sections.map(id=>pill(d,id)).join('')+'</div></div>'+(summary?'':files(d,r.links))+'</article>';
 }
 function bySection(d,s){
  const seen=new Set();
@@ -144,7 +145,7 @@ function bySection(d,s){
  const parts=s.parts.filter(p=>p.prompt||p.numbers.length||p.links.length);
  if(parts.length)markup+='<div class="parts">'+parts.map((p,j)=>{
   p.links.forEach(i=>seen.add(i));
-  return '<article id="part-'+(j+1)+'"><div><h3><a href="#'+s.id+'/part-'+(j+1)+'">'+esc(p.h)+'</a></h3>'+(p.prompt?'<p>'+esc(p.prompt)+'</p>':'')+related(p)+'<div class="pills">'+p.numbers.map(n=>'<a class="pill" href="#item-'+n+'">#'+n+'</a>').join('')+'</div></div>'+files(d,p.links)+'</article>';
+  return '<article id="part-'+(j+1)+'"><div>'+(p.aliases||[]).map(n=>'<span id="ref-'+n+'"></span>').join('')+'<h3><a href="#'+s.id+'/part-'+(j+1)+'">'+esc(p.h)+'</a></h3>'+(p.prompt?'<p>'+esc(p.prompt)+'</p>':'')+related(p)+'<div class="pills">'+p.numbers.map(n=>'<a class="pill" href="#item-'+n+'">#'+n+'</a>').join('')+'</div></div>'+files(d,p.links)+'</article>';
  }).join('')+'</div>';
  const more=s.links.filter(i=>!seen.has(i));
  return markup+(more.length?'<h3 class="extra">'+(seen.size?'Additional materials':'Files and passages')+'</h3><div class="more">'+files(d,more)+'</div>':'');
@@ -152,13 +153,13 @@ function bySection(d,s){
 function chapterView(s){
  const d=doc,idx=d.sections.indexOf(s),next=d.sections[idx+1],prev=d.sections[idx-1],primary=d.primary.includes(s.id);
  const meta=[primary?tag(s.id):'',pgs(s.folio)].filter(Boolean).join('   /   ');
- const records=uniq(s.numbers).map(n=>d.records[n-1]);
+ const records=uniq(s.numbers).map(n=>byNumber(d,n));
  const nav='<nav class="pager" aria-label="Section pagination"><a href="#'+(prev?prev.id:'start')+'">← '+esc(prev?prev.title:'Portfolio')+'</a>'+link(next?'#'+next.id:'#start',next?next.title:'Back to portfolio','quiet')+'</nav>';
  main.innerHTML=crumbs(d,tag(s.id))+'<section class="lead">'+title(meta)+'<h1>'+esc(s.title)+'</h1><div class="pills">'+s.branches.map(n=>'<a href="'+base+'#B'+n+'" class="pill">B'+n+' · '+esc(short[n-1])+'</a>').join('')+'</div>'+related(s)+'</section>'+
  (s.lesson?'<section class="story"><div>'+title(s.lesson)+'<h2>'+esc(s.question)+'</h2>'+link('#'+s.id+'/materials','Jump to evidence','quiet')+'</div><div>'+s.paragraphs.map(t=>'<p>'+esc(t)+'</p>').join('')+'</div></section>':'')+
  (s.id==='2.3'||s.id==='P4'?'<div id="binary" class="activity"><div>'+title('Teaching demonstration')+'<h2>One pattern, several ways to find it</h2><p>Make thirteen by switching on eight, four and one. Now work backwards from thirty-one. Which two positions will you turn off? The sequence of choices can change while the final pattern stays the same.</p></div>'+quiz(true)+'</div>':'')+
  (['P3','P7','P8'].includes(s.id)?gallery(d,s):'')+
- '<section id="materials">'+intro('The evidence',s.id==='Courses'?'Course guide':s.id==='References'?'Works and reader editions':'Read the source material','File labels show the format. Numbers beginning with # correspond to the manuscript’s evidence footers. Files open in a new tab.')+bySection(d,s)+'</section>'+
+ '<section id="materials">'+intro('The evidence',s.id==='Courses'?'Course guide':s.id==='References'?(cs?'Academic works and classroom evidence':'Works and reader editions'):'Read the source material','File labels show the format. Numbers beginning with # correspond to the manuscript’s evidence footers. Files open in a new tab.')+bySection(d,s)+'</section>'+
  (records.length?'<details class="numbered"><summary>Numbered evidence and related readings ('+records.length+')</summary>'+records.map(r=>record(d,r,d.portfolio==='OT3')).join('')+'</details>':'')+
  (s.connection?'<aside class="connect">'+title('Connecting the pieces')+'<p>'+esc(s.connection)+'</p></aside>':'')+
  (['P7','P5','2.1'].includes(s.id)?'<div class="actions">'+link('../#first-turn','Compare bee routes and Minecraft predictions','quiet')+'</div>':'')+
@@ -191,7 +192,7 @@ function library(){
    const entryText=r=>[r.title,r.note,r.status,r.edition,r.sections.join(' ')].join(' ');
    if(mode==='numbers'||mode==='scope'){
     for(const r of d.records){
-     if((s&&!r.sections.includes(s))||(pg&&!r.pages.includes(pg))||(format&&!r.links.some(i=>d.sources[i].format===format))||(mode==='scope'&&!r.status&&!(d.portfolio==='OT3'&&[19,28,39].includes(r.id))))continue;
+     if((s&&!r.sections.includes(s))||(pg&&![...r.pages,...(r.guide_pages||[])].includes(pg))||(format&&!r.links.some(i=>d.sources[i].format===format))||(mode==='scope'&&!r.status&&!(d.portfolio==='OT3'&&[19,28,39].includes(r.id))))continue;
      if(num!==null?num!==r.id:!match(entryText(r)+' '+r.links.map(i=>d.sources[i].title+' '+d.sources[i].format).join(' ')))continue;
      rows.push(record(d,format?{...r,links:r.links.filter(i=>d.sources[i].format===format)}:r));
     }
@@ -201,7 +202,7 @@ function library(){
      const sections=d.sections.filter(a=>a.links.includes(i));
      const records=d.records.filter(r=>r.links.includes(i));
      if(s&&!sections.some(a=>a.id===s))continue;
-     if(pg&&!records.some(r=>r.pages.includes(pg))&&!sections.some(a=>{const [l,h]=a.folio.split('–');return pg===l||(+pg>=+l&&+pg<=+h)}))continue;
+     if(pg&&!records.some(r=>[...r.pages,...(r.guide_pages||[])].includes(pg))&&!sections.some(a=>{const [l,h]=a.folio.split('–');return pg===l||(+pg>=+l&&+pg<=+h)}))continue;
      const text=[f.title,f.format,locator(f.url),...sections.map(a=>a.id),...records.map(entryText)].join(' ');
      if(num!==null?!records.some(r=>r.id===num):!match(text))continue;
      distinct.add(f.url);rows.push('<article class="hit">'+file(d,i)+'<div>'+title(label(d))+'<div class="pills">'+records.map(r=>pill(d,'item-'+r.id).replace('>item-','>#')).join('')+sections.map(a=>pill(d,a.id)).join('')+'</div></div></article>');
@@ -209,7 +210,7 @@ function library(){
    }
   }
   document.querySelector('#count').textContent=rows.length+' '+(mode==='all'||mode==='media'?'portfolio links · '+distinct.size+' distinct destinations · page filter includes the full section':'evidence entries · page filter follows printed footers');
-  document.querySelector('#results').innerHTML=(mode==='scope'?'<p class="alert"><strong>Prior check of both portfolios · December 16, 2026</strong><br>Across both portfolios, 287 of 288 destinations opened directly (183 source addresses in total). Trinity timed out (HTTP 522). For Flynn (2024), the <a href="https://www.tandfonline.com/doi/full/10.1080/09687599.2022.2070061">publisher’s abstract only</a> is the verified fallback in <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#P2/source-244">P2</a> and <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#References/source-244">References</a>.</p><details><summary>GitHub Actions, Mac and final browser results</summary><p>GitHub Actions and the Mac verified 285 of 288 destinations, including the NEA code on the Mac. Manual review covered the remaining three. SciSpace opened, and Flynn’s public abstract was verified in an earlier signed-out check. Trinity timed out. Overall, 287 destinations had verified reader access.</p><ul><li><a href="https://scispace.com/pdf/the-theoretical-and-empirical-basis-of-teacher-leadership-a-4g2hq3kap5.pdf">SciSpace</a> — Wenner and Campbell’s 29-page manuscript opened as a PDF.</li><li><a href="https://www.nea.org/resource-library/code-ethics-educators">National Education Association</a> — Both principles of the Code of Ethics for Educators were readable.</li><li><a href="https://www.tandfonline.com/doi/full/10.1080/09687599.2022.2070061">Taylor & Francis</a> — The public fallback is the abstract only. The final browser session displayed full text through University of Rochester access.</li><li><a href="https://www.tara.tcd.ie/items/ff13380a-190a-44b3-9f38-c6cf5aca32c6">Trinity College Dublin</a> — The repository returned a host timeout (HTTP 522). The manuscript remains unverified.</li></ul></details><p>The numbered list covers restricted material, missing originals and navigation. For private works, related readings and excerpts in the bibliography, consult '+docs.map(d=>'<a href="'+goto(d,'References')+'">'+esc(label(d))+' references</a>').join(' and ')+'.</p>':'')+(rows.join('')||'<div class="empty"><h3>No matches in this view</h3><p>Try a different search or open All files &amp; passages for supplementary work.</p></div>');
+  document.querySelector('#results').innerHTML=(mode==='scope'?'<p class="alert"><strong>Using the public evidence</strong><br>The classroom excerpts cover selected exchanges. The two teaching evaluations and the preparation worksheet are available to authorized reviewers through the shared CS manuscript. For Flynn (2024), consult the <a href="https://openalex.org/W4225158364">OpenAlex record and abstract</a>. The Trinity repository, the publisher and some article downloads may restrict access. The <a href="https://scholarworks.boisestate.edu/cifs_facpubs/191/">Boise State record</a> provides another route to Wenner and Campbell. See '+docs.map(d=>'<a href="'+goto(d,'References')+'">'+esc(label(d))+' references</a>').join(' and ')+'.</p>':'')+(rows.join('')||'<div class="empty"><h3>No matches in this view</h3><p>Try a different search or open All files &amp; passages for supplementary work.</p></div>');
  }
  form.oninput=e=>{if(e.target.name==='type'&&e.target.value&&mode==='numbers')mode='all';run()};form.onsubmit=e=>e.preventDefault();
  form.onreset=()=>{mode='numbers';setTimeout(run,0)};
@@ -240,8 +241,8 @@ function render(initial=false){
   hub(isB?+id[1]:1);
   if(isB)focus='branches';
   if(id==='first-turn')focus='first-turn';
- }else if(/^item-\d+$/.test(id)&&doc.records[+id.slice(5)-1]){
-  const r=doc.records[+id.slice(5)-1];
+ }else if(/^item-\d+$/.test(id)&&byNumber(doc,+id.slice(5))){
+  const r=byNumber(doc,+id.slice(5));
   main.innerHTML=crumbs(doc,'#'+r.id)+'<div class="lead">'+title('Evidence · '+tag(doc.portfolio))+'<h1>Entry '+r.id+'</h1></div>'+record(doc,r)+'<div class="actions">'+link('#library','Browse all evidence')+link('#start','Portfolio overview','quiet')+'</div>';
  }else if(byId(doc,id)){
   if(doc.portfolio==='OT3'&&id==='2.5'){
