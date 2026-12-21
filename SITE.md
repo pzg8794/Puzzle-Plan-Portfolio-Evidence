@@ -41,15 +41,15 @@ A number such as [CS #37](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Eviden
 | Reference entries indexed | 52 | 7 |
 | Course entries indexed | 13 | 16 |
 
-All 37 files in the public artifact collection appear in the two dashboards. The shared search lists 308 destinations across 197 source addresses. Separate passages, mirrors and public excerpts do not represent additional works.
+All 37 files in the public artifact collection appear in the two dashboards. The shared search lists 323 destinations across 198 source addresses. Separate passages, mirrors and public excerpts do not represent additional works.
 
-The OT3 review covered 149 destinations across 105 source addresses. The additional passages point to the Minecraft goal, the mid-project check and the exit ticket. The underlying files opened without sign-in. The 46 numbered entries include 45 with academic material and one institutional listing. The public collection identifies the scope of each edition. CS #39 covers school materials without verified public originals. CS #46–48 belong to authorized program review. CS #51–52 are navigation aids. OT3 #28 opens the read-only presentation at slide 4. The report in #21 is a separate work. OT3 #39 links to the program requirements only. The classroom and reflection records for the sail cars are #45 and #46. The CS reference list also identifies four entries without public copies and a classroom exchange for which only a related reflection is available.
+OT3 links to 163 destinations across 105 source addresses. The June 2025 chronology comes from the retrospective on page 9 of the portfolio strategy. Direct passages include the option to post anonymously, the invitation to raise hands in the Sphero lesson and the request for a second part of the LEGO activity. The 46 numbered entries include 45 with academic material and one institutional listing. The public collection identifies the scope of each edition. CS #39 covers school materials without verified public originals. CS #46–48 belong to authorized program review. CS #51–52 are navigation aids. OT3 #28 opens the read-only presentation at slide 4. The report in #21 is a separate work. OT3 #39 links to the program requirements only. The classroom and reflection records for the sail cars are #45 and #46. The CS reference list also identifies four entries without public copies and a classroom exchange for which only a related reflection is available.
 
 ## Signed-out access
 
 The December 16, 2026 signed-out check covered 288 destinations across 183 source addresses. Readers could open 287 directly. For Susan Flynn’s article, the [publisher’s abstract](https://www.tandfonline.com/doi/full/10.1080/09687599.2022.2070061) was accessible, while the Trinity manuscript download remained unverified.
 
-CS lists 245 destinations and OT3 lists 149. The two collections share 86, counted once in the total. Distinct page, line and section links can share one source address. Browser checks confirmed both 29-page Wenner and Campbell PDFs even though automated requests were blocked.
+CS lists 245 destinations and OT3 lists 163. The two collections share 85, counted once in the total. Distinct page, line and section links can share one source address. Browser checks confirmed both 29-page Wenner and Campbell PDFs even though automated requests were blocked.
 
 A link may lead to a full article, a public excerpt, or a source passage. For PDFs, use the page number shown if the viewer opens on the first page. For the EDU442 HTML activity, the GitHub link opens the source lines for the discussion steps.
 

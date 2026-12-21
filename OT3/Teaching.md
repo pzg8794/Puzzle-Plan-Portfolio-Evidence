@@ -12,7 +12,7 @@
 
 ## Follow a prediction from cards to code
 
-In Binary Literacy I ask what changes when partners turn over different cards. Open the four-day plan and the Human Bits activity, then compare the card labels with the correction in A.6. The bee puzzle and exit ticket offer other ways to hear a learner explain an earlier choice.
+In Binary Literacy, partners can make twelve with eight and four. If they keep eight and trade four for two, what do they expect the program to show? To understand their prediction I need to check my own labels first.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
@@ -21,7 +21,7 @@ In Binary Literacy I ask what changes when partners turn over different cards. O
 
 ## What does the tool let me see?
 
-The code I delete often tells me more about how I learned than my final program does. In these two lessons a paper route and an exit ticket make it possible to revisit an earlier decision.
+A paper route lets a learner show me where the bee should turn. An exit ticket gives a learner room to explain a suggestion they left out. Both let me see a decision that could disappear from the finished work.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|

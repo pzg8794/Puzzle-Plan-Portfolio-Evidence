@@ -4,6 +4,8 @@
 
 **1 · Understanding the context**
 
+[§1.1](#vision-1) · [§1.2](#vision-2)
+
 The six strategy pieces describe how I organize my work. The branches identify what I am learning to notice as a teacher.
 
 <a id="branch-1"></a> **B1 · Human development, identity and inclusion**<br>
@@ -24,29 +26,39 @@ The six strategy pieces describe how I organize my work. The branches identify w
 <a id="branch-6"></a> **B6 · Professional identity, reflection and advocacy**<br>
 [§2.1](2.1.md) · [§2.5](2.5.md)
 
+<a id="vision-1"></a>
+
 ## 1.1 Six educational branches
 
-The six branches describe what I attend to as an educator. The six strategy pieces describe how I organize and revisit the work.
+Read with [A.2](Exhibits.md#exhibit-2) · [B.3](Scope.md#scope-3)
+
+The six educational branches give me different ways to look at the same moment. When a child sits alone at lunch, what do I know about the child, the language we share and the setting? The six strategy pieces help me organize the work I bring to that question.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
 | <a id="item-2"></a>2 | [The six educational branches · L5–24](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/strategy/puzzle-plan.md?plain=1#L5-L24) | MD | Published strategy |
 | <a id="item-1"></a>1 | [The Puzzle Plan · six educational branches · L14–31](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md#L14-L31)<br>[The Puzzle Plan · Portfolio Strategy and Academic Registry](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | MD | Published strategy |
+| 1 | [Portfolio strategy · The Puzzle Plan framework · p. 7](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7) | PDF | Portfolio strategy |
 
 ## From research to a story
 
-In my research I ask whose experience a data set represents. In my EQUITAS lesson I ask what a child could learn by listening to someone else’s account.
+I developed EQUITAS (Equity-Quantified Integrated Trauma-Aware Systems) to study fairness in medical artificial intelligence. In research I ask whose experience a data set represents. In my classroom story I ask what I could learn by hearing the child’s own account. Page 9 of my strategy traces that connection back to June 2025.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| <a id="item-4"></a>4 | [EQUITAS · research topic options for bioinformatics and inclusive education](https://docs.google.com/document/d/1-nq7yNRULRR0MRESSOHWBmL-xcnN8F9V8Im45dctAOk/export?format=pdf) | PDF | Source document |
+| <a id="item-4"></a>4 | [Portfolio strategy · June 2025 origins and six educational branches · p. 9](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=9) | PDF | Retrospective account |
 | Related | [EQUITAS · research definition · L60](https://github.com/pzg8794/EQUITAS-Research-Paper.tex/blob/0e2e83a599ab3261c13cd734156bfb20ecf187f2/main.tex#L60) | TEX | Related work |
 | <a id="item-3"></a>3 | [Understanding Our Classmates — Everyone Has a Story](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source document |
+| 3 | [EQUITAS · comparing two readings of a scene · p. 7](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=7) | PDF | Lesson plan |
 | 3 | [EQUITAS · exit ticket and scoring guide · p. 2](https://drive.google.com/file/d/1YdeD_F4gBeLnToUaSIqyZrE0JDNArMhA/view#page=2) | PDF | Related EQUITAS rubric |
+
+<a id="vision-2"></a>
 
 ## 1.2 The same question across different settings
 
-Groups watching the Nike film followed the images, sound or audience. Listening to the group discussing disability changed what I would ask about the child sitting alone in my story.
+Read with [A.2](Exhibits.md#exhibit-2) · [B.3](Scope.md#scope-3)
+
+In our discussion of the Nike film, one group noticed how others saw athletes with disabilities. I went back to the child in my story. What might make it hard to join the conversation in that lunchroom?
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
@@ -62,6 +74,7 @@ Follow the decision about access from the classroom evidence map into lesson pla
 | <a id="item-5"></a>5 | [Inclusive classroom evidence map · Minecraft and AI projects · L19–35](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/portfolio/puzzle-plan-evidence-map.md?plain=1#L19-L35) | MD | Source document |
 | 5 | [Inclusive classroom evidence map](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/portfolio/puzzle-plan-evidence-map.md) | MD | Source document |
 | Related | [How the academic catalogue connects the two portfolios · L64–72](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md#L64-L72) | MD | Published strategy |
+| 1 | [Portfolio strategy · Term planning structure · p. 6](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=6) | PDF | Portfolio strategy |
 | Related | [Disability in media · separate EDU442 group activity · L39–54](https://github.com/pzg8794/EDU442-Week12-GroupB-Activity/blob/48e3b5c8139a6f5b77573ca917c06e0c5f7c1452/WEEK12_ACTIVITY_PLAN.md?plain=1#L39-L54) | MD | Related work |
 | <a id="reading-24"></a>Related | [Many Ways to Be a Good Classmate · separate activity · L13–22](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/modules/Module1/assignments/teach-a-kit-for-kids-lesson/final.md?plain=1#L13-L22) | MD | Related work |
 

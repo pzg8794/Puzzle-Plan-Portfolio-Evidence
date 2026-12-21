@@ -49,9 +49,15 @@ function file(d,i){
  const f=d.sources[i],loc=locator(f.url),format=f.format==='TEX'?'LaTeX':f.format;
  const thumb=d.portfolio==='OT3'&&f.format==='JPG'&&f.url.startsWith('https://raw.githubusercontent.com/')?'<img src="'+esc(f.url)+'" loading="lazy" alt="" style="display:block;max-height:110px;max-width:100%;margin-bottom:.6em">':'';
  const txt=f.title.replace(/ · (?:p\. |lines? )\d+[–\d]*$/,'');
- return '<a data-source="'+i+'" class="file" href="'+esc(f.url)+'" target="_blank" rel="noopener noreferrer"><span class="format">'+esc(format)+'</span><span>'+thumb+esc(txt)+(loc?' <b>'+esc(loc)+'</b>':'')+'</span><span class="out" aria-label="opens in new tab">↗</span></a>';
+ const showLocator=loc&&!(d.portfolio==='OT3'&&(txt.endsWith(' · L'+loc.slice(3))||txt.endsWith(' · slide '+loc.slice(3))));
+ return '<a data-source="'+i+'" class="file" href="'+esc(f.url)+'" target="_blank" rel="noopener noreferrer"><span class="format">'+esc(format)+'</span><span>'+thumb+esc(txt)+(showLocator?' <b>'+esc(loc)+'</b>':'')+'</span><span class="out" aria-label="opens in new tab">↗</span></a>';
 }
 function files(d,arr){return '<div class="files">'+uniq(arr).map(i=>'<div class="source-entry">'+file(d,i)+reuse(d,i)+'</div>').join('')+'</div>'}
+function related(entry){
+ if(!entry.related)return '';
+ const pills=Object.entries(entry.related).map(([name,route])=>'<a class="pill" href="#'+esc(route)+'">'+esc(name)+'</a>');
+ return '<div class="pills"><span class="meta">Read with</span>'+pills.join('')+'</div>';
+}
 function intro(k,h,p){
  return '<div class="intro"><div>'+title(k)+'<h2>'+esc(h)+'</h2></div><p>'+esc(p)+'</p></div>';
 }
@@ -59,7 +65,7 @@ function crumbs(d,extra=''){
  return '<div class="crumb"><a href="'+base+'">Portfolios</a>'+(d?' <span>/</span> <a href="#start">'+esc(label(d))+'</a>':'')+(extra?' <span>/</span> '+esc(extra):'')+'</div>';
 }
 function quiz(inSection=false){
- return '<div class="bits">'+title('Binary Literacy · try the lesson')+'<div class="sum"><span>Five bits</span><strong id="sum">13</strong></div><div class="weights">'+[16,8,4,2,1].map((n,i)=>'<button data-weight="'+n+'" aria-label="Place value '+n+'" aria-pressed="'+(!!(n&13))+'"><small>'+n+'</small><span>'+(n&13?1:0)+'</span></button>').join('')+'</div><p aria-live="polite" id="expr">01101 = 8 + 4 + 1 = 13</p><p class="hint">What changes when you switch off eight? Can you make 13 another way with these same five places?</p><div class="controls"><button id="reset">Reset to 13</button>'+(inSection&&!cs?'<a href="../cs/#P4/binary">CS P4 · Binary Literacy →</a>':'<a href="'+(cs?'../ot3/':'')+'#2.3/binary">OT3 §2.3 · Binary Literacy →</a>')+'</div></div>';
+ return '<div class="bits">'+title('Binary Literacy · try the lesson')+'<div class="sum"><span>Five bits</span><strong id="sum">13</strong></div><div class="weights">'+[16,8,4,2,1].map((n,i)=>'<button data-weight="'+n+'" aria-label="Place value '+n+'" aria-pressed="'+(!!(n&13))+'"><small>'+n+'</small><span>'+(n&13?1:0)+'</span></button>').join('')+'</div><p aria-live="polite" id="expr">01101 = 8 + 4 + 1 = 13</p><p class="hint">'+(cs?'What changes when you switch off eight? Can you make 13 another way with these same five places?':'Start at thirteen and switch off one to make twelve. Keep eight on. Which card would you trade to make ten?')+'</p><div class="controls"><button id="reset">Reset to 13</button>'+(inSection&&!cs?'<a href="../cs/#P4/binary">CS P4 · Binary Literacy →</a>':'<a href="'+(cs?'../ot3/':'')+'#2.3/binary">OT3 §2.3 · Binary Literacy →</a>')+'</div></div>';
 }
 function bindQuiz(){
  const btn=[...main.querySelectorAll('[data-weight]')];
@@ -108,9 +114,10 @@ function finder(b=0){
 }
 function dashboard(){
  const d=doc;
- main.innerHTML='<section class="hero"><div>'+title(cs?'Portfolio I  /  Teacher preparation':'Portfolio II  /  OT3')+'<h1>'+(cs?'Computer Science <br><em>&amp; Inclusion</em>':'Digitally-Rich <br><em>Teaching</em>')+'</h1><p>'+(cs?'What can a teacher learn from a wrong turn? Follow Piter García from a robot’s first square to the decisions learners make for themselves.':'How does a tool change whose thinking a teacher can see? Start with a child who spotted a pattern in a bracelet. Follow the paper bee route, a circuit test and the chance to redesign a sail car.')+'</p><div class="actions">'+link('#'+d.primary[0],cs?'Begin with P1':'Begin with §2.1')+link('#library','Explore evidence','quiet')+'</div></div>'+(cs?heroPhoto(d):quiz())+'</section>'+
- '<nav class="stats" aria-label="Browse this portfolio">'+[[d.primary.length,cs?'Proficiencies':'Core sections','#chapters'],[d.records.length,'Evidence entries','#library'],[d.refs.length,'References','#References'],[d.courses.length,'Courses','#Courses']].map(([n,s,u])=>'<a href="'+u+'"><strong>'+n+'</strong>'+s+arrow+'</a>').join('')+'</nav>'+
- '<section id="chapters">'+intro('Reading path',cs?'Ten teaching proficiencies':'Five connected questions','Read in sequence or choose a branch of the Puzzle Plan to follow one idea across lessons.')+'<div id="finder">'+finder()+'</div></section>'+front(d);
+ main.innerHTML='<section class="hero"><div>'+title(cs?'Portfolio I  /  Teacher preparation':'Portfolio II  /  OT3')+'<h1>'+(cs?'Computer Science <br><em>&amp; Inclusion</em>':'Digitally-Rich <br><em>Teaching</em>')+'</h1><p>'+(cs?'What can a teacher learn from a wrong turn? Follow Piter García from a robot’s first square to the decisions learners make for themselves.':'One group spotted a stereotype in a Nike film. A third grader found a pattern in a string of beads. We ran out of time to redesign our LEGO sail cars. At camp, young people asked to keep looking through the microscope. When did I need to pause and let them lead?')+'</p><div class="actions">'+link(cs?'#'+d.primary[0]:'#Overview',cs?'Begin with P1':'Begin with the beads')+link('#library','Explore evidence','quiet')+'</div></div>'+(cs?heroPhoto(d):quiz())+'</section>'+
+ '<nav class="stats" aria-label="Browse this portfolio">'+[[d.primary.length,cs?'Proficiencies':'Questions in §2','#chapters'],[d.records.length,'Evidence entries','#library'],[d.refs.length,'References','#References'],[d.courses.length,'Courses','#Courses']].map(([n,s,u])=>'<a href="'+u+'"><strong>'+n+'</strong>'+s+arrow+'</a>').join('')+'</nav>'+
+ (cs?'':'<section class="lead">'+title('The Puzzle Plan · Three teaching decisions')+related(byId(d,'Overview'))+'</section>')+
+ '<section id="chapters">'+intro('Reading path',cs?'Ten teaching proficiencies':'Section 2 · Five connected questions','Read in sequence or choose a branch of the Puzzle Plan to follow one idea across lessons.')+'<div id="finder">'+finder()+'</div></section>'+front(d);
  const f=document.querySelector('#finder');
  f.onclick=e=>{const btn=e.target.closest('[data-branch]');if(!btn)return;f.innerHTML=finder(+btn.dataset.branch);f.querySelector('[data-branch="'+btn.dataset.branch+'"]').focus({preventScroll:true})};
  bindPhoto();bindQuiz();
@@ -137,7 +144,7 @@ function bySection(d,s){
  const parts=s.parts.filter(p=>p.prompt||p.numbers.length||p.links.length);
  if(parts.length)markup+='<div class="parts">'+parts.map((p,j)=>{
   p.links.forEach(i=>seen.add(i));
-  return '<article id="part-'+(j+1)+'"><div><h3><a href="#'+s.id+'/part-'+(j+1)+'">'+esc(p.h)+'</a></h3>'+(p.prompt?'<p>'+esc(p.prompt)+'</p>':'')+'<div class="pills">'+p.numbers.map(n=>'<a class="pill" href="#item-'+n+'">#'+n+'</a>').join('')+'</div></div>'+files(d,p.links)+'</article>';
+  return '<article id="part-'+(j+1)+'"><div><h3><a href="#'+s.id+'/part-'+(j+1)+'">'+esc(p.h)+'</a></h3>'+(p.prompt?'<p>'+esc(p.prompt)+'</p>':'')+related(p)+'<div class="pills">'+p.numbers.map(n=>'<a class="pill" href="#item-'+n+'">#'+n+'</a>').join('')+'</div></div>'+files(d,p.links)+'</article>';
  }).join('')+'</div>';
  const more=s.links.filter(i=>!seen.has(i));
  return markup+(more.length?'<h3 class="extra">'+(seen.size?'Additional materials':'Files and passages')+'</h3><div class="more">'+files(d,more)+'</div>':'');
@@ -147,7 +154,7 @@ function chapterView(s){
  const meta=[primary?tag(s.id):'',pgs(s.folio)].filter(Boolean).join('   /   ');
  const records=uniq(s.numbers).map(n=>d.records[n-1]);
  const nav='<nav class="pager" aria-label="Section pagination"><a href="#'+(prev?prev.id:'start')+'">← '+esc(prev?prev.title:'Portfolio')+'</a>'+link(next?'#'+next.id:'#start',next?next.title:'Back to portfolio','quiet')+'</nav>';
- main.innerHTML=crumbs(d,tag(s.id))+'<section class="lead">'+title(meta)+'<h1>'+esc(s.title)+'</h1><div class="pills">'+s.branches.map(n=>'<a href="'+base+'#B'+n+'" class="pill">B'+n+' · '+esc(short[n-1])+'</a>').join('')+'</div></section>'+
+ main.innerHTML=crumbs(d,tag(s.id))+'<section class="lead">'+title(meta)+'<h1>'+esc(s.title)+'</h1><div class="pills">'+s.branches.map(n=>'<a href="'+base+'#B'+n+'" class="pill">B'+n+' · '+esc(short[n-1])+'</a>').join('')+'</div>'+related(s)+'</section>'+
  (s.lesson?'<section class="story"><div>'+title(s.lesson)+'<h2>'+esc(s.question)+'</h2>'+link('#'+s.id+'/materials','Jump to evidence','quiet')+'</div><div>'+s.paragraphs.map(t=>'<p>'+esc(t)+'</p>').join('')+'</div></section>':'')+
  (s.id==='2.3'||s.id==='P4'?'<div id="binary" class="activity"><div>'+title('Teaching demonstration')+'<h2>One pattern, several ways to find it</h2><p>Make thirteen by switching on eight, four and one. Now work backwards from thirty-one. Which two positions will you turn off? The sequence of choices can change while the final pattern stays the same.</p></div>'+quiz(true)+'</div>':'')+
  (['P3','P7','P8'].includes(s.id)?gallery(d,s):'')+
@@ -214,10 +221,10 @@ function hub(b=1){
  const example=mediaFile(a,'bee-route-direction-cards.jpg');
  const sail=mediaFile(a,'lego-sail-car-assembly.jpg');
  const camp=mediaFile(a,'05-protect-the-sea.jpg');
- const cell=(d,t,ex,section)=>'<a class="portal" href="'+goto(d,'start')+'">'+title(d===a?'Portfolio I · Ten proficiencies':'Portfolio II · Five sections')+'<h2>'+esc(t)+'</h2><p>'+esc(ex)+'</p><strong>'+section+arrow+'</strong></a>';
+ const cell=(d,t,ex,section)=>'<a class="portal" href="'+goto(d,'start')+'">'+title(d===a?'Portfolio I · Ten proficiencies':'Portfolio II · Three sections')+'<h2>'+esc(t)+'</h2><p>'+esc(ex)+'</p><strong>'+section+arrow+'</strong></a>';
  main.innerHTML='<section class="hero hub"><div>'+title('Piter García  /  Teaching portfolios')+'<h1>Education, literacy <br><em>&amp; inclusion</em></h1><p>What might a learner already understand that a finished assignment leaves out? The Puzzle Plan brings computer science, classroom observation and learners’ own explanations together to answer that question.</p><div class="actions">'+link('cs/','CS & Inclusion')+link('ot3/','Digitally-Rich Teaching','quiet')+'</div></div><div class="collage">'+
  [[sail,'P8','LEGO sail cars'],[camp,'P3','Invisible Invaders'],[example,'P7','Block Coding with Bees']].map(([f,id,t])=>'<a href="cs/#'+id+'"><img src="'+esc(f.url)+'" alt="'+esc(f.title)+'"><span>'+esc(t)+' ↗</span></a>').join('')+'</div></section>'+
- '<section class="portals">'+cell(a,'Computer Science and Inclusion','Follow a learner’s explanation across a robot maze, a camp investigation and a team design challenge. Examine how Piter adjusts instruction while protecting the learner’s choices.','Explore Portfolio I')+cell(z,'Digitally-Rich Teaching','Trace what changes when a drawing becomes a program or when a teacher interprets an automated result. Try the five-bit lesson and examine its revision.','Explore Portfolio II')+'</section>'+
+ '<section class="portals">'+cell(a,'Computer Science and Inclusion','Follow a learner’s explanation across a robot maze, a camp investigation and a team design challenge. Examine how Piter adjusts instruction while protecting the learner’s choices.','Explore Portfolio I')+cell(z,'Digitally-Rich Teaching','A group challenged a stereotype in a Nike film. A child spotted a pattern. What did a LEGO race and a request for more time at camp teach Piter about when to step back?','Explore Portfolio II')+'</section>'+
  '<section id="branches">'+intro('The Puzzle Plan','Six educational branches','Each branch connects a question about teaching to examples in both portfolios. Select a branch to compare the lessons.')+
  '<div class="branch-map"><div>'+branches.map((n,i)=>'<a href="#B'+(i+1)+'" class="branch b'+(i+1)+'" '+(b===i+1?'aria-current="true"':'')+'>'+chapter('B'+(i+1))+esc(n)+arrow+'</a>').join('')+'</div><div class="branch-work">'+title('B'+b+'  /  '+short[b-1])+'<h2>'+esc(questions[b-1])+'</h2>'+docs.map(d=>'<h3>'+esc(label(d))+'</h3>'+d.sections.filter(s=>s.branches.includes(b)).map(s=>link(goto(d,s.id),tag(s.id)+' · '+s.lesson,'path')).join('')).join('')+'</div></div></section>'+
  '<section class="reading b4">'+title('EDE477  /  Computer science, STEM and ethical digital pedagogy')+'<h2>Which water samples belong together?</h2><p>Follow the EDE477 paper through 24 water samples collected in October 2026. Compare two outlets, trace a salt reading and check why a percentage of schools differs from a percentage of outlets. Six CRISP-DM phases guide the investigation.</p>'+link('activities/ede477-water/','Explore the water investigation')+'</section>'+
@@ -239,7 +246,7 @@ function render(initial=false){
  }else if(byId(doc,id)){
   if(doc.portfolio==='OT3'&&id==='2.5'){
    const former={'source-58':'source-58','source-104':'source-58','source-59':'source-103','source-103':'source-103','source-105':'source-106','source-106':'source-106'};
-   if(Object.hasOwn(former,sub)){location.replace('#Scope/'+former[sub]);return}
+   if(Object.hasOwn(former,sub)&&!byId(doc,id).links.includes(Number(sub.slice(7)))){location.replace('#Scope/'+former[sub]);return}
   }
   chapterView(byId(doc,id));focus=sub;
   if(/^source-\d+$/.test(sub||'')){

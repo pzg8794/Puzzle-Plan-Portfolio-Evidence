@@ -10,6 +10,8 @@
 
 ## A.1 Designing Evidence for Instructional Decisions
 
+Read with [§1.2](Vision.md#vision-2) · [§2.1](2.1.md) · [§2.4](2.4.md) · [§2.5](2.5.md) · [B.4](Scope.md#scope-4)
+
 I asked whether the paper bee game helped. In Minecraft I would ask partners to locate the first unexpected move. Compare the March plan with the May assessment, planning sheet and role card.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
@@ -27,11 +29,14 @@ I asked whether the paper bee game helped. In Minecraft I would ask partners to 
 
 ## A.2 EQUITAS and the Nike discussion
 
+Read with [§1.2](Vision.md#vision-2) · [§2.5](2.5.md) · [B.3](Scope.md#scope-3)
+
 The lunch scene belongs to a lesson I designed. The October 21 transcript records groups interpreting the same film from different perspectives. What evidence would change a first impression?
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
 | <a id="item-3"></a>3 | [Understanding Our Classmates — Everyone Has a Story](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source document |
+| 3 | [EQUITAS · comparing two readings of a scene · p. 7](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=7) | PDF | Lesson plan |
 | 3 | [EQUITAS · exit ticket and scoring guide · p. 2](https://drive.google.com/file/d/1YdeD_F4gBeLnToUaSIqyZrE0JDNArMhA/view#page=2) | PDF | Related EQUITAS rubric |
 | <a id="item-33"></a>33 | [Nike film · images, sound and inclusion · October 21 · L25–403](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/2026-10-21-nike-inclusion-campaign.md?plain=1#L25-L403) | MD | Edited transcript |
 
@@ -39,7 +44,9 @@ The lunch scene belongs to a lesson I designed. The October 21 transcript record
 
 ## A.3 Teaching AI as a learning partner
 
-Follow the cheerleading question from the classroom exchange to the decision I would ask a learner to explain on an exit ticket.
+Read with [§1.2](Vision.md#vision-2) · [§2.4](2.4.md) · [§2.5](2.5.md) · [§3.2](Synthesis.md#synthesis-2) · [B.3](Scope.md#scope-3)
+
+A child chose cheerleading. Page 4 of the project plan gives me a chance to ask what the child would change midway through the work. The exit ticket leaves room to explain one decision without sharing a whole conversation.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
@@ -53,19 +60,24 @@ Follow the cheerleading question from the classroom exchange to the decision I w
 
 ## A.4 Classroom teaching and when code runs
 
+Read with [§2.4](2.4.md) · [§2.5](2.5.md) · [B.2](Scope.md#scope-2)
+
 My cooperating teacher demonstrated the light response. I helped learners build it. I later introduced JavaScript. Compare what starts an action in those lessons, Turtle Rescue and a physical circuit. The photo shows equipment from a later circuit session.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
 | <a id="item-34"></a>34 | [Sphero · ambient light and events · March 6 · L31–199](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260306-grade-3-sphero-class-review.md?plain=1#L31-L199) | MD | Edited transcript |
 | <a id="item-23"></a>23 | [Minecraft · when the Agent moves · March 18 · L13–43](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260318-grade-4-turtle-rescue.md?plain=1#L13-L43) | MD | Edited transcript |
-| <a id="item-35"></a>35 | [Sphero · JavaScript functions and parameters · May 8 · L85–295](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260508-grade-5-javascript-functions-parameters.md?plain=1#L85-L295) | MD | Edited transcript |
+| <a id="item-35"></a>35 | [Sphero · JavaScript functions and parameters · May 8 · L85–319](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260508-grade-5-javascript-functions-parameters.md?plain=1#L85-L319) | MD | Edited transcript |
+| 35 | [Sphero · calling for hands and offering a second spin · May 8 · L245–247](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260508-grade-5-javascript-functions-parameters.md?plain=1#L245-L247) | MD | Edited transcript |
 | <a id="item-44"></a>44 | [Squishy Circuits · March 5 · L55–97](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260305-kindergarten-typing-circuits.md?plain=1#L55-L97) | MD | Edited transcript |
 | 44 | [March 26 · Battery and dough contacts](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/squishy-circuits-battery.jpg) | JPG | Related equipment |
 
 <a id="exhibit-5"></a>
 
 ## A.5 Assessed reflection · simplifying without losing the purpose
+
+Read with [§2.2](2.2.md) · [§2.5](2.5.md) · [§3.1](Synthesis.md#synthesis-1) · [§3.3](Synthesis.md#synthesis-3) · [§3.4](Synthesis.md#synthesis-4) · [B.3](Scope.md#scope-3)
 
 Read the November 28 reflection and December 4 journal separately. In April my demonstration continued after a child had recognized a pattern. The sail-car race left no time for redesign. Both lessons make me ask when to hand the work back to learners.
 
@@ -74,22 +86,27 @@ Read the November 28 reflection and December 4 journal separately. In April my d
 | <a id="item-36"></a>36 | [Digital teaching reflection · concept map](https://github.com/pzg8794/EDE484A-Final-Reflection-Concept-Map/blob/1c8713ab83c0093f8632183eb1193cd3dbf4652d/readers/EDE484A-final-reflection-concept-map.pdf) | PDF | Source document |
 | <a id="item-7"></a>7 | [Digitally Rich Teaching for Equitable Futures · November 28, 2025](https://drive.google.com/file/d/196OGum4W1_kQXV_FwozMLSGij_GrBVaR/view) | MD | November 28 companion |
 | <a id="item-8"></a>8 | [Digitally-Rich Teaching as a Justice-Centered Puzzle · December 4, 2025 · p. 2](https://github.com/pzg8794/EDE484A-Final-Reflection-Journal/blob/28bdcd916eaef0ee55631e22296dd62a56551c00/readers/EDE484A-final-reflection-journal.pdf#page=2) | PDF | Reader excerpt |
+| 8 | [Digitally-Rich Teaching as a Justice-Centered Puzzle · anonymous posting · p. 3](https://github.com/pzg8794/EDE484A-Final-Reflection-Journal/blob/28bdcd916eaef0ee55631e22296dd62a56551c00/readers/EDE484A-final-reflection-journal.pdf#page=3) | PDF | Reader excerpt |
 | <a id="item-43"></a>43 | [Morse code · April 16 debrief · L321–345](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260416-grade-3-morse-code-pattern-recognition-planning.md?plain=1#L321-L345) | MD | Edited transcript |
 | <a id="item-40"></a>40 | [Bead patterns · April 17 · L121–205](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260417-grade-3-software-morse-code-loop-patterns-beads.md?plain=1#L121-L205) | MD | Edited transcript |
 | <a id="item-15"></a>15 | [Binary Literacy — From Bits to Cultural Communication](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view) | DOCX | Four-day unit |
 | <a id="item-45"></a>45 | [LEGO sail cars · April 9 · L13–445](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md?plain=1#L13-L445) | MD | Edited transcript |
+| 45 | [LEGO sail cars · the request for a second part · April 9 · L185–193](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md?plain=1#L185-L193) | MD | Edited transcript |
 
 <a id="exhibit-6"></a>
 
 ## A.6 Binary literacy · one pattern, several strategies
 
-Check the position of the ones place in the October and December materials. The Human Bits plan shows where I would ask partners to verify 01101 together.
+Read with [§2.3](2.3.md) · [§2.4](2.4.md) · [§2.5](2.5.md) · [B.1](Scope.md#scope-1)
+
+In October I put the ones place on the left and directed learners to the right to check for odd numbers. The December lesson repeats the legend. With the weights 16, 8, 4, 2 and 1 in that order, partners can check why thirteen has one pattern, 01101, even when they find it in different ways.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
 | <a id="item-37"></a>37 | [Binary place value · initial outline · p. 15](https://drive.google.com/file/d/1f3x0ZWFsIfeyPDoOeW01sxKaErD61aZ2/view#page=15) | PDF | October outline |
 | <a id="item-38"></a>38 | [Binary place value · subsequent lesson · p. 7](https://drive.google.com/file/d/1BncGgY8Jnmdt0ck0lAKEP4vlMdzSAXv5/view#page=7) | PDF | December lesson |
 | 15 | [Binary Literacy · Human Bits lesson · p. 6](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=6) | PDF | Four-day unit |
+| 15 | [Binary Literacy · closing question · p. 7](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=7) | PDF | Unit plan |
 
 ## Further teaching materials
 

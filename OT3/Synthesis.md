@@ -4,13 +4,20 @@
 
 **3 · Reconsidering the next lesson**
 
+[§3.1](#synthesis-1) · [§3.2](#synthesis-2) · [§3.3](#synthesis-3) · [§3.4](#synthesis-4)
+
+<a id="synthesis-1"></a>
+
 ## 3.1 What we lost at the finish line
 
-We reached the race but ran out of time for redesign. My ED452C reflection asks why the part teams could direct was the first thing we dropped.
+Read with [A.5](Exhibits.md#exhibit-5) · [B.2](Scope.md#scope-2)
+
+Someone asked for the second part of our LEGO lesson. We reached the race and ran out of time for teams to change their cars. In my ED452C reflection I asked why the decision the children could make for themselves was the first thing we lost.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
 | <a id="item-45"></a>45 | [LEGO sail cars · April 9 · L13–445](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md?plain=1#L13-L445) | MD | Edited transcript |
+| 45 | [LEGO sail cars · the request for a second part · April 9 · L185–193](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md?plain=1#L185-L193) | MD | Edited transcript |
 | 45 | [Fitting the paper sail](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-assembly.jpg) | JPG | April 9 assembly |
 | 45 | [Mast and chassis](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-mast.jpg) | JPG | April 9 assembly |
 | 45 | [Wheel arrangement](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-wheel-layout.jpg) | JPG | April 9 assembly |
@@ -19,7 +26,11 @@ We reached the race but ran out of time for redesign. My ED452C reflection asks 
 | <a id="item-15"></a>15 | [Binary Literacy — From Bits to Cultural Communication](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view) | DOCX | Four-day unit |
 | <a id="item-3"></a>3 | [Understanding Our Classmates — Everyone Has a Story](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view) | PDF | Source document |
 
+<a id="synthesis-2"></a>
+
 ## 3.2 Whose idea gets a turn?
+
+Read with [A.3](Exhibits.md#exhibit-3) · [B.3](Scope.md#scope-3)
 
 When a child asked whether cheerleading counted as a topic, I said yes. The exit ticket gives each learner a chance to explain which suggestion they kept, changed or set aside. In the sail-car redesign, I would ask both partners what they wanted to try.
 
@@ -29,9 +40,13 @@ When a child asked whether cheerleading counted as a topic, I said yes. The exit
 | <a id="item-25"></a>25 | [MagicSchool · project planning questions · p. 3](https://drive.google.com/file/d/16TKpaEh9E8jz7cVnxEVijagOhVdoxSf7/view#page=3) | PDF | Project plan |
 | 25 | [MagicSchool · exit ticket · L37–47](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Instructional-Materials/classroom-implementation-materials.md?plain=1#L37-L47) | MD | Exit ticket |
 
+<a id="synthesis-3"></a>
+
 ## 3.3 What the campers asked us to change
 
-Our camp team planned the sand investigation. The microscope photograph shows the view. The July 31 feedback explains why young people wanted more time and why we reconsidered the fish activity.
+Read with [A.5](Exhibits.md#exhibit-5) · [B.4](Scope.md#scope-4)
+
+At Invisible Invaders, I thought equal turns at the microscope were fair. Campers wanted more time to keep looking. The video memo and day recap in my communication plan give me an idea for the next investigation. A learner could mark a detail in a photograph and show us where to begin tomorrow.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
@@ -40,11 +55,15 @@ Our camp team planned the sand investigation. The microscope photograph shows th
 | <a id="item-30"></a>30 | [Camp feedback · time for hands-on investigation](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-31-day6-youth-retrospective.md#1-more-time-and-more-hands-on-investigation)<br>[Camp feedback · sensory concerns](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-31-day6-youth-retrospective.md#2-sensory-feedback-about-the-fish-activity) | MD | Edited camp record |
 | 30 | [Invisible Invaders · post-camp revisions · p. 2](https://github.com/pzg8794/EDU486/blob/828e303c893b1801d356894d5094f9486cf956fc/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2) | PDF | Camp team |
 | <a id="item-29"></a>29 | [Invisible Invaders · revised teaching framework · p. 3](https://github.com/pzg8794/EDU486/blob/828e303c893b1801d356894d5094f9486cf956fc/public-submissions/grounding-frameworks-part2.pdf#page=3) | PDF | Camp team |
-| <a id="item-31"></a>31 | [Communication and Positive Behavioral Support portfolio plan · L25–31](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/portfolio/portfolio-plan.md?plain=1#L25-L31) | MD | Source document |
+| <a id="item-31"></a>31 | [Communication plan · student video memo and day recap · L25–31](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/portfolio/portfolio-plan.md?plain=1#L25-L31) | MD | Source document |
+
+<a id="synthesis-4"></a>
 
 ## 3.4 When a child changes the lesson
 
-I would leave the bracelet open and ask the learner to show me the part that repeats. The camp model and its revision offer a second way to see an idea change.
+Read with [A.5](Exhibits.md#exhibit-5) · [B.3](Scope.md#scope-3)
+
+I needed more time to find the words in English. With the beads, I was the one who needed to pause. In Computer Science and Inclusion I ask how to help without taking over. Here I would hand the beads to the child and ask which part to repeat. The Puzzle Plan brings my own timing, the materials and the child’s explanation into the same decision.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|

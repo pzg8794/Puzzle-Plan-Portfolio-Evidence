@@ -4,15 +4,22 @@
 
 **B · What each source can tell us**
 
+[B.1](#scope-1) · [B.2](#scope-2) · [B.3](#scope-3) · [B.4](#scope-4)
+
 <a id="scope-1"></a>
 
 ## B.1 Basis of the evidence
 
-I designed the RNA activity and revisited my readmission calculations. I examined the healthcare case, whose authorship is unresolved. My cooperating educator proposed the word wall and I helped troubleshoot it.
+Read with [§2.3](2.3.md) · [§2.4](2.4.md) · [§2.5](2.5.md) · [A.6](Exhibits.md#exhibit-6)
+
+My October outline and December lesson show how a reversed legend could change a learner’s answer. I designed the RNA activity and revisited my readmission calculations. I critiqued a healthcare unit of uncertain authorship. My cooperating educator proposed the word wall and I helped troubleshoot it.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
 | <a id="item-17"></a>17 | [RNA Bias Detection Lab](https://drive.google.com/file/d/1x6uqH51l2N5UTXnjfR-zKVFa-3xqIKR5/view) | PDF | Source document |
+| 17 | [RNA Bias Detection Lab · simulated values · p. 13](https://drive.google.com/file/d/1x6uqH51l2N5UTXnjfR-zKVFa-3xqIKR5/view#page=13) | PDF | Lab activity |
+| Related | [Binary place value · initial outline · p. 15](https://drive.google.com/file/d/1f3x0ZWFsIfeyPDoOeW01sxKaErD61aZ2/view#page=15) | PDF | October outline |
+| Related | [Binary place value · subsequent lesson · p. 7](https://drive.google.com/file/d/1BncGgY8Jnmdt0ck0lAKEP4vlMdzSAXv5/view#page=7) | PDF | December lesson |
 | <a id="item-21"></a>21 | [Hospital readmissions · coding the outcome · p. 14](https://drive.google.com/file/d/1RHLyW19uH10JMPUrm9DRNSsQjZ5JIsXt/view#page=14)<br>[Hospital readmissions · prediction counts · p. 130](https://drive.google.com/file/d/1RHLyW19uH10JMPUrm9DRNSsQjZ5JIsXt/view#page=130) | PDF | Revised report |
 | <a id="item-19"></a>19 | [AI Ethics in Healthcare · case for critique](https://drive.google.com/file/d/1M9d5Ovi0S2MvIqeeXxhX7GhiQlutdkQb/view) | TXT | Authorship unresolved |
 | <a id="item-20"></a>20 | [LEGO word wall · classroom transcript · February 12](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260212-grade-1-lego-wall.md) | MD | Edited transcript |
@@ -21,12 +28,18 @@ I designed the RNA activity and revisited my readmission calculations. I examine
 
 ## B.2 Coursework and classroom practice
 
-Warner describes the EDF490 practicum. The sail-car transcript and photograph come from student teaching (EDF436). My ED452C reflection explains why I would protect a second trial.
+Read with [§2.4](2.4.md) · [§2.5](2.5.md) · [§3.1](Synthesis.md#synthesis-1) · [A.4](Exhibits.md#exhibit-4)
+
+Warner describes the EDF490 practicum. In student teaching (EDF436), the bulb stayed dark. I would now test the circuit first. My cooperating teacher demonstrated the light trigger on Sphero and I helped learners program it. I introduced JavaScript in May. My ED452C reflection revisits the time we lost for redesign after the LEGO race.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
 | <a id="item-39"></a>39 | [Warner School · EDF490 internship requirement](https://www.warner.rochester.edu/degree/coursework/advanced-certificate-digitally-rich-teaching-k-12-schools#3629) | Web | Program context only |
+| Related | [Squishy Circuits · March 5 · L55–97](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260305-kindergarten-typing-circuits.md?plain=1#L55-L97) | MD | Edited transcript |
+| Related | [Sphero · ambient light and events · March 6 · L31–199](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260306-grade-3-sphero-class-review.md?plain=1#L31-L199) | MD | Edited transcript |
+| Related | [Sphero · JavaScript functions and parameters · May 8 · L85–319](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260508-grade-5-javascript-functions-parameters.md?plain=1#L85-L319) | MD | Edited transcript |
 | <a id="item-45"></a>45 | [LEGO sail cars · April 9 · L13–445](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md?plain=1#L13-L445) | MD | Edited transcript |
+| 45 | [LEGO sail cars · the request for a second part · April 9 · L185–193](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md?plain=1#L185-L193) | MD | Edited transcript |
 | 45 | [Fitting the paper sail](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-assembly.jpg) | JPG | April 9 assembly |
 | <a id="item-46"></a>46 | [Why did redesign come last? · ED452C · L10–14](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/discussions/session-04-discussion-post.md#L10-L14) | MD | ED452C · Session 4 |
 
@@ -34,16 +47,23 @@ Warner describes the EDF490 practicum. The sail-car transcript and photograph co
 
 ## B.3 Privacy and access to sources
 
-I use edited excerpts that omit names. Transcription can introduce errors. A speaker number alone cannot establish who taught a lesson. The portfolio strategy explains how I select and connect these materials.
+Read with [§1.2](Vision.md#vision-2) · [§2.2](2.2.md) · [§3.2](Synthesis.md#synthesis-2) · [§3.4](Synthesis.md#synthesis-4)
+
+The edited bead exchange omits names. A speaker number alone cannot tell us who taught the lesson, and a transcript may contain errors. The exit ticket shows how I can ask for one decision while leaving the rest of a learner’s conversation private.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
 | <a id="item-1"></a>1 | [The Puzzle Plan · Portfolio Strategy and Academic Registry](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | MD | Published strategy |
+| 1 | [Portfolio strategy · Journals and reflections · p. 5](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=5) | PDF | Portfolio strategy |
+| Related | [Morse code and bead patterns · the child identifies the repeat · L169–181](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260417-grade-3-software-morse-code-loop-patterns-beads.md?plain=1#L169-L181) | MD | Edited transcript |
+| Related | [Classroom exit ticket · what I chose to leave out · L37–47](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Instructional-Materials/classroom-implementation-materials.md?plain=1#L37-L47) | MD | Teacher materials |
 | <a id="reading-0"></a>1 | [The Puzzle Plan · six educational branches · source view · L14–31](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/strategy/portfolio-strategy.md?plain=1#L14-L31) | MD | Published strategy |
 
 <a id="scope-4"></a>
 
 ## B.4 How I connect research with my teaching
+
+Read with [§2.1](2.1.md) · [§3.3](Synthesis.md#synthesis-3) · [A.1](Exhibits.md#exhibit-1) · [A.5](Exhibits.md#exhibit-5)
 
 A learner can move an arrow, trace a path or explain a turn. Campers asked for more time to investigate. Their feedback tells me something the microscope image alone cannot.
 

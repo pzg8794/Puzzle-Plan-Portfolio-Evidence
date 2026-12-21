@@ -21,12 +21,13 @@ Compare the assessment question with the choice to draw, point or write.
 
 ## Which choices matter?
 
-The November 28 concept-map companion and the December 4 final journal are distinct works.
+In November I connected equity with my responsibility as a teacher. In December I considered how choosing whether to sign a response could affect a learner’s willingness to share it.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
 | <a id="item-7"></a>7 | [Digitally Rich Teaching for Equitable Futures · November 28, 2025](https://drive.google.com/file/d/196OGum4W1_kQXV_FwozMLSGij_GrBVaR/view) | MD | November 28 companion |
 | <a id="item-8"></a>8 | [Digitally-Rich Teaching as a Justice-Centered Puzzle · December 4, 2025](https://github.com/pzg8794/EDE484A-Final-Reflection-Journal/blob/28bdcd916eaef0ee55631e22296dd62a56551c00/readers/EDE484A-final-reflection-journal.pdf) | PDF | Reader excerpt |
+| 8 | [Digitally-Rich Teaching as a Justice-Centered Puzzle · anonymous posting · p. 3](https://github.com/pzg8794/EDE484A-Final-Reflection-Journal/blob/28bdcd916eaef0ee55631e22296dd62a56551c00/readers/EDE484A-final-reflection-journal.pdf#page=3) | PDF | Reader excerpt |
 
 ## Whose experience is missing?
 
