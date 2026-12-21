@@ -2,7 +2,7 @@
 
 # Portfolio Orientation
 
-[1 · Understanding the context](Vision.md) · [2 · Examining the tool](Teaching.md) · [3 · Reconsidering the next lesson](Synthesis.md) · [A · Exhibits](Exhibits.md) · [B · Source notes](Scope.md)
+[1 · See the child](Vision.md) · [2 · Follow the idea](Teaching.md) · [3 · Revise the lesson](Synthesis.md) · [A · Exhibits](Exhibits.md) · [B · Source notes](Scope.md)
 
 **The first clue came from a string of beads.**
 
@@ -16,7 +16,7 @@ I was still demonstrating when a third grader explained what I had repeated. At 
 
 ## Reading the portfolio
 
-In Computer Science and Inclusion I ask how to help without taking over. The Puzzle Plan brings the child, the task and the classroom into that decision. Here I follow what a tool lets me notice and how my next move can give the learner a turn.
+In Computer Science and Inclusion I ask how to help without taking over. Here I follow the choices that a film, a robot and a sail car made possible for my students. What changed when I stopped to ask what they had noticed?
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|

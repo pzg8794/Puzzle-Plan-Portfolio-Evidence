@@ -12,7 +12,7 @@
 
 Read with [A.5](Exhibits.md#exhibit-5) · [B.2](Scope.md#scope-2)
 
-Someone asked for the second part of our LEGO lesson. We reached the race and ran out of time for teams to change their cars. In my ED452C reflection I asked why the decision the children could make for themselves was the first thing we lost.
+The paper sail had fallen off once. As I offered my solution, what did I leave for the builders to decide? We raced and ran out of time to redesign. My reflection led me to plan a second run. A sketch or replay could help partners identify the moment they want to investigate.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
@@ -30,7 +30,7 @@ Someone asked for the second part of our LEGO lesson. We reached the race and ra
 
 Read with [A.3](Exhibits.md#exhibit-3) · [B.3](Scope.md#scope-3)
 
-A child asked whether cheerleading counted as a topic. I said yes. I had invited everyone to choose, yet I was still approving the choice. In the proposed sail-car exit ticket each partner identifies a change worth testing and explains why.
+A child asked whether cheerleading counted as a topic. I said yes. Who gets to say yes when partners disagree? In the proposed sail-car exit ticket, a sketch of the design they set aside can help both builders explain a choice.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|

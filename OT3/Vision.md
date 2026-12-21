@@ -58,7 +58,7 @@ I developed EQUITAS (Equity-Quantified Integrated Trauma-Aware Systems) to study
 
 Read with [A.2](Exhibits.md#exhibit-2) · [B.3](Scope.md#scope-3)
 
-In our discussion of the Nike film, one group noticed how others saw athletes with disabilities. I went back to the child in my story. What might make it hard to join the conversation in that lunchroom?
+I asked the class for an observation and a clue. When my cooperating teacher asked me what I meant by a clue, I returned to the side-by-side images. Listen for the different readings of those images. What can I tell about the child in my lunchroom story from the seating arrangement alone?
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|

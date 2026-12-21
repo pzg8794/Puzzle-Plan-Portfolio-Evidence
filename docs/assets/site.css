@@ -47,3 +47,8 @@ footer{border-top:1px solid var(--line);padding:32px 0;background:#f0f2ec}footer
 .reuse a{padding:4px 0}
 #materials .file:target,#materials .file[id]{outline:2px solid var(--teal);outline-offset:2px;scroll-margin-top:6rem}
 #binary{scroll-margin-top:6rem}
+/* Match the manuscripts where the narrative column has room for justification. */
+:is([data-site="cs"],[data-site="ot3"]) :is(.story > div:last-child,.parts article > div:first-child,.connect){container-type:inline-size}
+@container (min-width: 26rem){
+  :is([data-site="cs"],[data-site="ot3"]) :is(.story,.parts article,.connect) p{ text-align:justify;hyphens:auto;-webkit-hyphens:auto;text-align-last:start }
+}

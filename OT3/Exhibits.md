@@ -12,7 +12,7 @@
 
 Read with [§1.2](Vision.md#vision-2) · [§2.1](2.1.md) · [§2.4](2.4.md) · [§2.5](2.5.md) · [B.4](Scope.md#scope-4)
 
-I asked whether the paper bee game helped. In Minecraft I noticed that a movement could run twice. Read the classroom exchange in A.4 alongside the planning sheet and role card here to see what a finished route can leave out.
+Each child can choose a direction card and trace a turn from the bee’s position. Compare that prediction with the Minecraft role card. In the gold-plate reflection, the first question was whether both partners knew the goal. The revised plan makes the need for simultaneous activation explicit.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
@@ -46,7 +46,7 @@ The lunch scene belongs to a lesson I designed. The October 21 transcript record
 
 Read with [§1.2](Vision.md#vision-2) · [§2.4](2.4.md) · [§2.5](2.5.md) · [§3.2](Synthesis.md#synthesis-2) · [B.3](Scope.md#scope-3)
 
-A child chose cheerleading. Page 4 of the project plan gives me a chance to ask what the child would change midway through the work. The exit ticket leaves room to explain one decision without sharing a whole conversation.
+A learner asked about cheerleading as we neared the end of the lesson. The April 8 exchange leaves the final project open. Page 4 of my project plan asks about a decision midway through the work. The exit ticket invites learners to explain one choice without sharing their whole conversation.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|

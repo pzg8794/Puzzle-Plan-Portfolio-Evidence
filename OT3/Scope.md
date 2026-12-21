@@ -66,7 +66,7 @@ The edited bead exchange omits names. A speaker number alone cannot tell us who 
 
 Read with [§2.1](2.1.md) · [§3.3](Synthesis.md#synthesis-3) · [A.1](Exhibits.md#exhibit-1) · [A.5](Exhibits.md#exhibit-5)
 
-A learner can move an arrow, trace a path or explain a turn. Campers asked for more time to investigate. Their feedback tells me something the microscope image alone cannot.
+An arrow shows which way a learner expects to turn. A microscope image lets a camper point to a detail. I need the learner’s account to understand what drew their attention and what they want to investigate next.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
