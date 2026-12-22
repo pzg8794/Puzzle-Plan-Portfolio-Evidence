@@ -2,6 +2,8 @@
 
 # Portfolio Overview
 
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Overview"><img src="../docs/assets/previews/f792f2a99040483.webp" height="195" alt="Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF"></a>
+
 <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Overview">Play the materials</a> · 4 previews
 
 [Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7)
@@ -12,7 +14,7 @@ Use the [contents](README.md) to follow the paper in order or jump to [the numbe
 
 ## The Puzzle Plan — Understanding Context, Designing Equity
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Overview/part-1">Play this comparison</a>  ·  <a href="https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7"><img src="../docs/assets/previews/f792f2a99040483.webp" height="73" alt="Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/05-protect-the-sea.jpg"><img src="../docs/assets/previews/d8a026fd0c3ce52.webp" height="73" alt="Protect the Sea · showcase shirt · JPG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Overview/part-1">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/scene.jpg"><img src="../docs/assets/previews/acc9a227ce8ef5e.webp" width="240" alt="From an observation to another possible explanation · JPG"></a>  <a href="https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/public-submissions/invisible-invaders-field-friday-visual-guide.pdf#page=7"><img src="../docs/assets/previews/a1b8a083ad1f958.webp" height="73" alt="Invisible Invaders · choosing and changing science roles · PDF"></a>
 
 Which decisions become possible when a learner adds context to a piece of work?
 
@@ -38,7 +40,7 @@ How do computer science and inclusive teaching inform the same lesson?
 
 ## Integrated academic approach
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Overview/part-3">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/teacher-learning-scientist-evidence-map.png"><img src="../docs/assets/previews/54e02704dbe042f.webp" height="73" alt="Teacher as learning scientist · PNG"></a>  <a href="https://drive.google.com/file/d/1NQduQbw2D3m88etVvkH6L-oOMTh4EXHo/view"><img src="../docs/assets/previews/ef667b0599fe70e.webp" height="73" alt="Sphero · event programming · PDF"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Overview/part-3">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/teacher-learning-scientist-evidence-map.png"><img src="../docs/assets/previews/54e02704dbe042f.webp" height="73" alt="Teacher as learning scientist · PNG"></a>  <a href="https://github.com/pzg8794/EDE484A-Final-Reflection-Concept-Map/blob/1c8713ab83c0093f8632183eb1193cd3dbf4652d/readers/EDE484A-final-reflection-concept-map.pdf"><img src="../docs/assets/previews/faad052a2e60928.webp" height="73" alt="Digital teaching reflection · concept map · PDF"></a>
 
 **Materials** · [Understanding Our Classmates · a child at lunch · p. 7 · PDF](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=7) · [EQUITAS classmates lesson · three-point rubric · p. 2 · PDF](https://drive.google.com/file/d/1YdeD_F4gBeLnToUaSIqyZrE0JDNArMhA/view#page=2)
 
@@ -54,7 +56,7 @@ Follow a question from a research plan to a classroom exchange and a change in i
 
 ## Portfolio organization
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Overview/part-4">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-assembly.jpg"><img src="../docs/assets/previews/59341278f53db7f.webp" height="73" alt="Fitting the paper sail · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/03-microscope-view.jpg"><img src="../docs/assets/previews/43e5ee04204fac2.webp" height="73" alt="Sand investigation · microscope display · JPG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Overview/part-4">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-mast.jpg"><img src="../docs/assets/previews/9aa488fee5a4547.webp" height="73" alt="Mast and chassis · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/invisible-invaders-evidence-to-agency-map.png"><img src="../docs/assets/previews/9cdce1e97ded578.webp" height="73" alt="Invisible Invaders · from evidence to agency · PNG"></a>
 
 Trace one teaching decision from its guiding principle to an example in Appendix A.
 
@@ -140,20 +142,23 @@ A separate lesson simulation proposes four peer actions for approaching a classm
 
 ## Visual sources and comparisons
 
-- [Bee route and arrows · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/bee-route-direction-cards.jpg) · March 9 · paper route before the screen puzzle
-- [Sand investigation · microscope display · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/03-microscope-view.jpg)
 - [LEGO sail car · curved sail and mast · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/apr14-sail.jpg) · April 14 · a later build for comparison
-- [Protect the Sea · showcase shirt · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/05-protect-the-sea.jpg)
 - [Connecting the club to coursework · PNG](https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-4.png) · EDU486 · teaching and reflection diagram
 - [Particle movement · the group’s initial model · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/02-shared-model.jpg)
 - [Teacher as learning scientist · PNG](https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/teacher-learning-scientist-evidence-map.png) · EDU486 · teaching and reflection diagram
-- [Sphero · event programming · PDF](https://drive.google.com/file/d/1NQduQbw2D3m88etVvkH6L-oOMTh4EXHo/view) · Planning slides
-- [Fitting the paper sail · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-assembly.jpg)
 - [Sand investigation · transferring a sample · MP4](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/01-sand-transfer.mp4)
 - [Science as an evidence cycle · PNG](https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-2.png) · EDU486 · teaching and reflection diagram
 - [MagicSchool · From a topic to a guide · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/magicschool-slide-5.jpg) · April 21 · later planning slide 5
 - [Shirt workshop · placing a patch · MP4](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/04-shirt-workshop.mp4)
 - [EQUITAS · choose an exit response · PDF](https://drive.google.com/file/d/1YdeD_F4gBeLnToUaSIqyZrE0JDNArMhA/view#page=1) · Lesson design for grades 1–3 · detail from page 1
+
+- [Block Coding with Bees · lesson sequence · p. 2 · PDF](https://drive.google.com/file/d/1bZoaPF2Ur4Yu429T9xcb0brkUAzvYzCV/view#page=2) · Bee, hive, flowers and hazard · route legend
+- [Sand investigation · marking a sampling site · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/01-sampling-site.jpg)
+- [From an observation to another possible explanation · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/scene.jpg) · OT3 Figure A.2 · comparing a story with the film discussion
+- [Invisible Invaders · choosing and changing science roles · PDF](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/public-submissions/invisible-invaders-field-friday-visual-guide.pdf#page=7)
+- [Digital teaching reflection · concept map · PDF](https://github.com/pzg8794/EDE484A-Final-Reflection-Concept-Map/blob/1c8713ab83c0093f8632183eb1193cd3dbf4652d/readers/EDE484A-final-reflection-concept-map.pdf)
+- [Mast and chassis · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-mast.jpg)
+- [Invisible Invaders · from evidence to agency · PNG](https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/invisible-invaders-evidence-to-agency-map.png) · EDU486 · investigation map
 
 ---
 

@@ -2,7 +2,9 @@
 
 # Course code key
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Courses">Play the materials</a> · 2 previews
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Courses"><img src="../docs/assets/previews/0526dae678fd250.webp" height="195" alt="Connecting the club to coursework · PNG"></a>
+
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Courses">Play the materials</a> · 3 previews
 
 [Portfolio strategy · Educational preparation and planning · p. 3 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=3) · [Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7)
 

@@ -2,7 +2,9 @@
 
 # References
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#References">Play the materials</a> · 2 previews
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#References"><img src="../docs/assets/previews/e7460aa6e831735.webp" height="195" alt="Readmissions · put the counts back into recall · JPG"></a>
+
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#References">Play the materials</a> · 3 previews
 
 The linked titles open the cited academic works or their publisher records. Access to a full article can depend on a library subscription. The [exhibits](Exhibits.md) connect classroom materials with the decisions discussed in the portfolio.
 
@@ -38,8 +40,10 @@ Sentance, S., Waite, J., & Kallia, M. (2019). [Teaching computer programming wit
 
 ## Visual sources and comparisons
 
-- [Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7) · The six branches · detail from page 7
 - [Teacher as learning scientist · PNG](https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/teacher-learning-scientist-evidence-map.png) · EDU486 · teaching and reflection diagram
+
+- [Readmissions · put the counts back into recall · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/read.jpg) · OT3 Figure 2.1 · denominators behind the two rates
+- [Minecraft · unit rubric · p. 11 · PDF](https://drive.google.com/file/d/1ehlLUZwdryAxCAPGk4Ka4V1YgEmckgyz/view#page=11) · Two rubric rows · using support and explaining a choice
 
 ---
 

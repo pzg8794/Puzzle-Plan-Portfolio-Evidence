@@ -191,3 +191,18 @@ footer{border-top:1px solid var(--line);padding:32px 0;background:#f0f2ec}footer
 .source-pair .file:focus-visible{outline-offset:-4px}
 .source-pair .file:hover{background:#e4f2ef}
 @media(max-width:590px){.exchanges .source-pair .file:last-child{grid-template-columns:67px minmax(0,1fr) 13px}}
+/* Read a narrow extract at its own resolution without leaving the lesson. */
+.playbar .enlarge{padding:0 .55em;font-size:.8rem}
+.playbar{flex-wrap:wrap}
+.reading-note:has(>small:only-child){columns:1}
+.reading-note small:only-child{margin:0;max-width:85ch;font-size:.98rem}
+.enlargement{margin:auto;padding:0;border:0;border-radius:14px;width:min(96vw,1500px);max-width:96vw;max-height:94dvh;color:var(--ink)}
+.enlargement::backdrop{background:rgb(7 24 31 / .82)}
+.enlargement>div:first-child{display:flex;justify-content:space-between;background:var(--ink);color:white;padding:10px 14px}
+.enlargement button{border:1px solid #85aaa9;border-radius:7px;padding:7px 13px}
+.enlargement button:hover,.enlargement button:focus-visible{background:var(--mint);color:var(--ink)}
+.enlargement>div:nth-child(2){overflow:auto;max-height:62dvh;background:#eaf1ef}
+.enlargement img{display:block;margin:auto;max-width:100%;max-height:62dvh}
+.enlargement .actual img{max-width:none;max-height:none}
+.enlargement .caption{background:white}
+@media(max-width:365px){.playbar .enlarge{font-size:.74rem}.playbar [data-play]{width:68px;gap:4px}}

@@ -2,13 +2,15 @@
 
 # An Integrated Educational Vision
 
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Vision"><img src="../docs/assets/previews/33295ac40291ee9.webp" width="600" alt="Particle movement · the group’s revised model · JPG"></a>
+
 <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Vision">Play the materials</a> · 3 previews
 
 I developed EQUITAS (Equity-Quantified Integrated Trauma-Aware Systems) to study fairness in medical artificial intelligence. In a lesson I designed about classmates, I brought that question closer to home. What can a child tell from seeing someone sit alone, and what would they need to ask?
 
 ## Six educational branches
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Vision/part-1">Play this comparison</a>  ·  <a href="https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7"><img src="../docs/assets/previews/f792f2a99040483.webp" height="73" alt="Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/03-microscope-view.jpg"><img src="../docs/assets/previews/43e5ee04204fac2.webp" height="73" alt="Sand investigation · microscope display · JPG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Vision/part-1">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-4.png"><img src="../docs/assets/previews/0526dae678fd250.webp" height="73" alt="Connecting the club to coursework · PNG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/invisible-invaders-evidence-to-agency-map.png"><img src="../docs/assets/previews/9cdce1e97ded578.webp" height="73" alt="Invisible Invaders · from evidence to agency · PNG"></a>
 
 **Materials** · [Portfolio strategy · Educational preparation and planning · p. 3 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=3)
 
@@ -34,7 +36,7 @@ The six strategy pieces describe how I organize my work. The branches identify w
 
 ## The learner’s explanation
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Vision/part-2">Play this comparison</a>  ·  <a href="https://drive.google.com/file/d/1cV589CQWunKF194aun5p9TRWDY1kXyCj/view"><img src="../docs/assets/previews/860aceb913a0b93.webp" height="73" alt="Code a Square · Farming Bots · PDF"></a>  <a href="https://drive.google.com/file/d/1ynpVadN0MveGDMkdYWkTUjJhs7HmPStH/view"><img src="../docs/assets/previews/0b1b8283607e507.webp" height="73" alt="Sphero · Maze Navigation · PDF"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Vision/part-2">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/square.jpg"><img src="../docs/assets/previews/3895bb7fa723cd9.webp" width="240" alt="Sphero · predict the next turn · JPG"></a>  <a href="https://drive.google.com/file/d/1ynpVadN0MveGDMkdYWkTUjJhs7HmPStH/view"><img src="../docs/assets/previews/0b1b8283607e507.webp" height="73" alt="Sphero · Maze Navigation · PDF"></a>
 
 **Materials** · [Code a Square · Farming Bots · PDF](https://drive.google.com/file/d/1cV589CQWunKF194aun5p9TRWDY1kXyCj/view) · [Sphero · Maze Navigation · PDF](https://drive.google.com/file/d/1ynpVadN0MveGDMkdYWkTUjJhs7HmPStH/view)
 
@@ -50,7 +52,7 @@ What could a conversation about a finished program reveal that its output leaves
 
 ## 1.1 Six Educational Branches
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Vision/part-3">Play this comparison</a>  ·  <a href="https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7"><img src="../docs/assets/previews/f792f2a99040483.webp" height="73" alt="Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF"></a>  <a href="https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-4.png"><img src="../docs/assets/previews/0526dae678fd250.webp" height="73" alt="Connecting the club to coursework · PNG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Vision/part-3">Play this comparison</a>  ·  <a href="https://drive.google.com/file/d/1ynpVadN0MveGDMkdYWkTUjJhs7HmPStH/view#page=4"><img src="../docs/assets/previews/ed20bc9d8db87e7.webp" height="73" alt="Sphero maze · partner troubleshooting · PDF"></a>  <a href="https://drive.google.com/file/d/1ehlLUZwdryAxCAPGk4Ka4V1YgEmckgyz/view#page=21"><img src="../docs/assets/previews/24543b5a8d37529.webp" width="240" alt="Minecraft · partner roles and teacher conference · p. 21 · PDF"></a>
 
 Which branches come together when a learner explains a coding decision to a partner?
 
@@ -61,7 +63,7 @@ Which branches come together when a learner explains a coding decision to a part
 
 ## 1.2 Recognizing Patterns Across Educational Contexts
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Vision/part-4">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/phone-discussion-2.jpg"><img src="../docs/assets/previews/8537c2184efea67.webp" height="73" alt="What could help the next customer? · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-1.png"><img src="../docs/assets/previews/973f0913ff8be14.webp" height="73" alt="Start with a system barrier · PNG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Vision/part-4">Play this comparison</a>  ·  <a href="https://drive.google.com/file/d/1ynpVadN0MveGDMkdYWkTUjJhs7HmPStH/view#page=5"><img src="../docs/assets/previews/5b3a8f53cf316a0.webp" height="73" alt="Sphero maze · show a decision · PDF"></a>  <a href="https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-1.png"><img src="../docs/assets/previews/973f0913ff8be14.webp" height="73" alt="Start with a system barrier · PNG"></a>
 
 **Materials** · [Deconstructing bias in classroom observation · PDF](https://drive.google.com/file/d/1BCawSaTVRlPuv4LY5iXedz4xGOzyIIPJ/view)
 
@@ -87,7 +89,7 @@ Where can a learner challenge a teacher’s first interpretation and change what
 
 ## Figure 1.1 · How context guides a teaching decision
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Vision/part-6">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/02-shared-model.jpg"><img src="../docs/assets/previews/ed8aa6f6adc936e.webp" height="73" alt="Particle movement · the group’s initial model · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/04-revised-model.jpg"><img src="../docs/assets/previews/33295ac40291ee9.webp" height="73" alt="Particle movement · the group’s revised model · JPG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Vision/part-6">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-2.png"><img src="../docs/assets/previews/524835adf659067.webp" height="73" alt="Science as an evidence cycle · PNG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/scene.jpg"><img src="../docs/assets/previews/acc9a227ce8ef5e.webp" width="240" alt="From an observation to another possible explanation · JPG"></a>
 
 **Materials** · [EQUITAS classmates lesson · three-point rubric · p. 2 · PDF](https://drive.google.com/file/d/1YdeD_F4gBeLnToUaSIqyZrE0JDNArMhA/view#page=2)
 
@@ -155,15 +157,20 @@ The lesson compares separate movement commands with a repeat block and asks lear
 ## Visual sources and comparisons
 
 - [Particle movement · the group’s revised model · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/04-revised-model.jpg)
-- [Protect the Sea · showcase shirt · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/05-protect-the-sea.jpg)
-- [Sand investigation · microscope display · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/03-microscope-view.jpg)
 - [Connecting the club to coursework · PNG](https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-4.png) · EDU486 · teaching and reflection diagram
-- [What could help the next customer? · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/phone-discussion-2.jpg) · September 25 · customer feedback discussion, slide 2
 - [Start with a system barrier · PNG](https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-1.png) · EDU486 · teaching and reflection diagram
 - [Access and STEM design · PNG](https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-3.png) · EDU486 · teaching and reflection diagram
 - [Invisible Invaders · choosing and changing science roles · PDF](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/public-submissions/invisible-invaders-field-friday-visual-guide.pdf#page=7)
-- [Particle movement · the group’s initial model · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/02-shared-model.jpg)
 - [EQUITAS · choose an exit response · PDF](https://drive.google.com/file/d/1YdeD_F4gBeLnToUaSIqyZrE0JDNArMhA/view#page=1) · Lesson design for grades 1–3 · detail from page 1
+
+- [EQUITAS · Maya sits alone at lunch · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/maya.jpg) · Classmates lesson design · slide 9, opening question
+- [Invisible Invaders · from evidence to agency · PNG](https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/invisible-invaders-evidence-to-agency-map.png) · EDU486 · investigation map
+- [Sphero · predict the next turn · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/square.jpg) · CS Figure 3.1 · proposed square prompt
+- [Sphero maze · partner troubleshooting · PDF](https://drive.google.com/file/d/1ynpVadN0MveGDMkdYWkTUjJhs7HmPStH/view#page=4) · Planning slides
+- [Minecraft · partner roles and teacher conference · p. 21 · PDF](https://drive.google.com/file/d/1ehlLUZwdryAxCAPGk4Ka4V1YgEmckgyz/view#page=21) · Stop, read, predict, run and debug · detail from page 21
+- [Sphero maze · show a decision · PDF](https://drive.google.com/file/d/1ynpVadN0MveGDMkdYWkTUjJhs7HmPStH/view#page=5) · Planning slides
+- [Science as an evidence cycle · PNG](https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-2.png) · EDU486 · teaching and reflection diagram
+- [From an observation to another possible explanation · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/scene.jpg) · OT3 Figure A.2 · comparing a story with the film discussion
 
 ---
 

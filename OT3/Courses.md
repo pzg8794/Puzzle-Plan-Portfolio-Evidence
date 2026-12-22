@@ -2,7 +2,9 @@
 
 # Course code key
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Courses">Play the materials</a> · 2 previews
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Courses"><img src="../docs/assets/previews/faad052a2e60928.webp" height="195" alt="Digital teaching reflection · concept map · PDF"></a>
+
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Courses">Play the materials</a> · 3 previews
 
 [Portfolio strategy · Educational preparation and planning · p. 3 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=3) · [Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7)
 
@@ -76,7 +78,7 @@ Use the course codes in the page footers to locate the corresponding course in t
 
 ## How the four courses come together
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Courses/part-1">Play this comparison</a>  ·  <a href="https://drive.google.com/file/d/1TBjFjuVKbTV3-zR9sCHrr5wi3hI694u8/view"><img src="../docs/assets/previews/8fcc410731fff95.webp" height="73" alt="Sphero · Illuminating Events · PDF"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/03-microscope-view.jpg"><img src="../docs/assets/previews/43e5ee04204fac2.webp" height="73" alt="Sand investigation · microscope display · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/04-shirt-workshop.mp4"><img src="../docs/assets/previews/40eb4d6cba28d83.webp" height="73" alt="Shirt workshop · placing a patch · MP4"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Courses/part-1">Play this comparison</a>  ·  <a href="https://drive.google.com/file/d/1NQduQbw2D3m88etVvkH6L-oOMTh4EXHo/view"><img src="../docs/assets/previews/ef667b0599fe70e.webp" height="73" alt="Sphero · event programming · PDF"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/02-escape-the-wind.mp4"><img src="../docs/assets/previews/1f1ce4200e6efa1.webp" height="73" alt="Escape the Wind · testing a transport model · MP4"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/stories.jpg"><img src="../docs/assets/previews/2cd82755e671bcd.webp" height="73" alt="EQUITAS · what could explain the behavior? · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/bits.jpg"><img src="../docs/assets/previews/48767c65e3ff6df.webp" width="240" alt="Thirteen · five places, one bit pattern · JPG"></a>
 
 The practicum listing describes the program. The other files show a unit, a classroom story and the camp team’s revision.
 
@@ -101,12 +103,17 @@ The practicum listing describes the program. The other files show a unit, a clas
 - [Connecting the club to coursework · PNG](https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-4.png) · EDU486 · teaching and reflection diagram
 - [Sphero · Illuminating Events · PDF](https://drive.google.com/file/d/1TBjFjuVKbTV3-zR9sCHrr5wi3hI694u8/view) · Planning slides
 - [Sand investigation · microscope display · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/03-microscope-view.jpg)
-- [Shirt workshop · placing a patch · MP4](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/04-shirt-workshop.mp4)
 - [Minecraft · startup checklist and route planning · p. 20 · PDF](https://drive.google.com/file/d/1ehlLUZwdryAxCAPGk4Ka4V1YgEmckgyz/view#page=20) · Debugging log · detail from page 20
 - [Fitting the paper sail · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-assembly.jpg)
 - [Invisible Invaders · choosing and changing science roles · PDF](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/public-submissions/invisible-invaders-field-friday-visual-guide.pdf#page=7)
 - [EQUITAS · choose an exit response · PDF](https://drive.google.com/file/d/1YdeD_F4gBeLnToUaSIqyZrE0JDNArMhA/view#page=1) · Lesson design for grades 1–3 · detail from page 1
 - [Start with a system barrier · PNG](https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-1.png) · EDU486 · teaching and reflection diagram
+
+- [Science as an evidence cycle · PNG](https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-2.png) · EDU486 · teaching and reflection diagram
+- [Sphero · event programming · PDF](https://drive.google.com/file/d/1NQduQbw2D3m88etVvkH6L-oOMTh4EXHo/view) · Planning slides
+- [Escape the Wind · testing a transport model · MP4](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/02-escape-the-wind.mp4)
+- [EQUITAS · what could explain the behavior? · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/stories.jpg) · Classmates lesson design · slide 5
+- [Thirteen · five places, one bit pattern · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/bits.jpg) · OT3 Figure A.6 · corrected example for the unit design
 
 ---
 

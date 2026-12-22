@@ -46,7 +46,7 @@ function reuse(d,i){
  });
  return links.length?'<details class="reuse"><summary>Also used in '+links.length+(links.length===1?' section':' sections')+'</summary><div>'+links.join('')+'</div></details>':'';
 }
-const preview=f=>base+'assets/previews/'+f.preview+'?v=views5';
+const preview=f=>base+'assets/previews/'+f.preview+'?v=match6';
 const context=f=>f.role==='context'||/\/transcripts?\/|classroom-transcripts/i.test(f.url);
 const kind=f=>f.format==='TEX'?'LaTeX':f.format;
 function thumbnail(f){
@@ -86,10 +86,50 @@ function player(d,entry,heading){
  const controls='<div class="playbar"><button type="button" data-play aria-pressed="false" aria-label="Play slides"><span aria-hidden="true">▶</span> Play</button><button type="button" data-advance="-1" aria-label="Previous material">←</button><span class="counter" aria-live="polite">1 / '+ids.length+'</span><button type="button" data-advance="1" aria-label="Next material">→</button></div>';
  return '<figure class="viewer" role="group" aria-roledescription="carousel" aria-label="'+esc(heading)+' · interactive materials">'+frames.join('')+controls+'</figure>';
 }
+// Keep the source link one click away even when a small-screen reader zooms a diagram.
+function enlargeFrame(frame){
+ const img=frame.querySelector('.frame-link img');
+ if(!img)return;
+ const dialog=document.createElement('dialog');
+ dialog.className='enlargement';
+ dialog.setAttribute('aria-label',img.alt);
+ const toolbar=document.createElement('div'),pan=document.createElement('div');
+ const zoom=document.createElement('button'),close=document.createElement('button');
+ const source=frame.querySelector('.caption').cloneNode(true);
+ close.textContent='Close';
+ close.onclick=()=>dialog.close();
+ zoom.textContent='Actual size';
+ zoom.setAttribute('aria-pressed','false');
+ zoom.onclick=()=>{
+  const full=pan.classList.toggle('actual');
+  zoom.textContent=full?'Fit image':'Actual size';
+  zoom.setAttribute('aria-pressed',String(full));
+  pan.scrollTo(0,0);
+ };
+ const picture=img.cloneNode();
+ picture.loading='eager';
+ toolbar.append(close,zoom);
+ pan.append(picture);
+ pan.tabIndex=0;
+ pan.setAttribute('aria-label','Image. Use the arrow keys to scroll at actual size.');
+ dialog.append(toolbar,pan,source);
+ dialog.addEventListener('close',()=>dialog.remove(),{once:true});
+ dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
+ document.body.append(dialog);
+ dialog.showModal();
+}
 function setupPlayers(){
  for(const root of main.querySelectorAll('.viewer')){
   const frames=[...root.querySelectorAll('.frame')],play=root.querySelector('[data-play]'),counter=root.querySelector('.counter');
   let index=0,timer=0,playing=false;
+  const enlarge=document.createElement('button');
+  enlarge.className='enlarge';
+  enlarge.type='button';
+  enlarge.textContent='Enlarge';
+  enlarge.setAttribute('aria-haspopup','dialog');
+  enlarge.hidden=!!frames[0].querySelector('video');
+  enlarge.onclick=()=>{pause();enlargeFrame(frames[index])};
+  play.after(enlarge);
   const pause=()=>{
    clearTimeout(timer);playing=false;
    root.querySelectorAll('video').forEach(v=>v.pause());
@@ -100,6 +140,7 @@ function setupPlayers(){
   const show=n=>{
    frames[index].querySelector('video')?.pause();
    frames[index].hidden=true;index=(n+frames.length)%frames.length;
+   enlarge.hidden=!!frames[index].querySelector('video');
    frames[index].hidden=false;counter.textContent=(index+1)+' / '+frames.length;
   };
   const advance=()=>{
@@ -156,7 +197,7 @@ function bindQuiz(){
 }
 const photos=key==='ot3'?[
  ['bee-route-direction-cards.jpg','2.1','Bee route and direction cards','Block Coding with Bees','Which child chose the next turn?'],
- ['squishy-circuits-airplane.jpg','2.4','Dough airplane and power pack','Squishy Circuits','What did the dark bulb tell us?'],
+ ['squishy-circuits-airplane.jpg','2.4','March 26 · dough airplane and power pack','Squishy Circuits','Which connections can you trace on the airplane?'],
  ['lego-sail-car-assembly.jpg','Synthesis/part-1','Fitting the paper sail','LEGO sail cars','What did we lose when we ran out of time?'],
  ['03-microscope-view.jpg','Synthesis/part-3','A sample under the microscope','Invisible Invaders','Who needed more time to look?']
 ]:[
@@ -224,19 +265,19 @@ function bySection(d,s){
   r.links.forEach(i=>seen.add(i));
  }
  const parts=s.parts.filter(p=>p.prompt||p.numbers.length||p.links.length);
- const displayed=s.timeline?new Set([s,...parts].flatMap(e=>e.display)):null;
+ const displayed=new Set([s,...parts].flatMap(e=>e.display||[]));
  if(parts.length)markup+='<div class="parts">'+parts.map((p,j)=>{
   const heading='<h3><a href="#'+s.id+'/part-'+(j+1)+'">'+esc(p.h)+'</a></h3>';
   const numbers=p.numbers.length?'<div class="pills">'+p.numbers.map(n=>'<a class="pill" href="#item-'+n+'">#'+n+'</a>').join('')+'</div>':'';
   const display=player(d,p,p.h);
   const scope=p.numbers.map(n=>byNumber(d,n)).filter(r=>r?.status).map(r=>'<p class="restricted">'+esc(r.title)+' · '+esc(r.status)+'</p>').join('');
   // Keep repeated printed references in their numbered records, with the work in view once.
-  const visible=displayed?p.links.filter(i=>p.display.includes(i)||(!displayed.has(i)&&!seen.has(i))):p.links;
+  const visible=p.links.filter(i=>p.display?.includes(i)||(!displayed.has(i)&&!seen.has(i)));
   visible.forEach(i=>seen.add(i));
-  return '<article id="part-'+(j+1)+'"><div>'+(p.aliases||[]).map(n=>'<span id="ref-'+n+'"></span>').join('')+heading+numbers+display+(p.prompt?'<p>'+esc(p.prompt)+'</p>':'')+related(p)+'</div>'+(visible.length?files(d,visible):'<div>'+scope+'<small>Private review only. No public preview.</small></div>')+'</article>';
+  return '<article id="part-'+(j+1)+'"><div>'+(p.aliases||[]).map(n=>'<span id="ref-'+n+'"></span>').join('')+heading+numbers+display+(p.prompt?'<p>'+esc(p.prompt)+'</p>':'')+related(p)+'</div>'+(visible.length?files(d,visible):scope?'<div>'+scope+'<small>Private review only. No public preview.</small></div>':'')+'</article>';
  }).join('')+'</div>';
  const more=s.links.filter(i=>!seen.has(i));
- if(s.timeline&&more.length)return markup+'<details class="archive"><summary>Additional originals and related readings ('+more.length+')</summary><div class="more">'+files(d,more)+'</div></details>';
+ if(parts.length&&more.length)return markup+'<details class="archive"><summary>Additional originals and related readings ('+more.length+')</summary><div class="more">'+files(d,more)+'</div></details>';
  return markup+(more.length?'<h3 class="extra">'+(more.every(i=>context(d.sources[i]))?'Classroom context':seen.size?'Additional materials':'Files and passages')+'</h3><div class="more">'+files(d,more)+'</div>':'');
 }
 // The folio belongs to the manuscript. Its neighbours follow the reading order.
@@ -262,7 +303,7 @@ function timelineView(d,s){
  }).join('');
  const tabs=moments.map((m,i)=>'<li><button type="button" data-cue="'+i+'" aria-controls="sequence" aria-pressed="'+(i===0)+'"><img alt="" src="'+preview(d.sources[m.visual])+'"><span><small>'+esc(m.date)+'</small>'+esc(m.heading)+'</span><time>'+watch(i)+'</time></button></li>').join('');
  return '<section id="timeline" class="timeline" aria-labelledby="sequence-title">'+title('Classroom sequence · 2026')+'<h2 id="sequence-title">'+esc(heading)+'</h2><p class="key">Choose a moment or play the silent sequence. Each date marks a teaching decision. Captions identify the activity on screen, including examples from other days. The links below open the materials and the original exchanges.</p>'+
- '<div class="screening"><video id="sequence" controls playsinline muted preload="none" poster="'+src+'.jpg?v=views5" src="'+src+'.mp4?v=views5" aria-label="'+esc(heading)+' · silent sequence of classroom images, teaching slides and field footage" aria-describedby="scene-note"></video><ol class="cue-list">'+tabs+'</ol></div>'+
+ '<div class="screening"><video id="sequence" controls playsinline muted preload="none" poster="'+src+'.jpg?v=match6" src="'+src+'.mp4?v=match6" aria-label="'+esc(heading)+' · silent sequence of classroom images, teaching slides and field footage" aria-describedby="scene-note"></video><ol class="cue-list">'+tabs+'</ol></div>'+
  '<div class="current-scene"><p id="scene-note">'+esc(moments[0].body+' · '+moments[0].caption)+'</p><div class="scene-links"></div></div><ol class="moment-grid">'+cards+'</ol></section>';
 }
 function bindTimeline(d,s){
@@ -306,9 +347,9 @@ function chapterView(s){
  const records=uniq(s.numbers).map(n=>byNumber(d,n));
  const nav='<nav class="pager" aria-label="Section pagination"><a href="#'+(prev?prev.id:'start')+'">← '+esc(prev?prev.title:'Portfolio')+'</a>'+link(next?'#'+next.id:'#start',next?next.title:'Back to portfolio','quiet')+'</nav>';
  main.innerHTML=crumbs(d,tag(s.id))+'<section class="lead showcase"><div>'+proficiencyNav(d,s,meta,prev,next)+'<h1>'+esc(s.title)+'</h1><div class="pills">'+s.branches.map(n=>'<a href="'+base+'#B'+n+'" class="pill">B'+n+' · '+esc(short[n-1])+'</a>').join('')+'</div>'+related(s)+(s.lesson?'<div class="focus">'+title(s.lesson)+'<h2>'+esc(s.question)+'</h2></div>':'')+(s.timeline?link('#'+s.id+'/timeline','Watch the sequence','quiet go-time'):'')+link('#'+s.id+'/materials','Explore the materials','quiet')+'</div>'+player(d,s,s.title)+'</section>'+
- (s.lesson?'<section class="reading-note">'+s.paragraphs.map(t=>'<p>'+esc(t)+'</p>').join('')+(s.guide?'<small>'+esc(s.guide)+'</small>':'')+'</section>':'')+
+ (s.lesson||s.guide?'<section class="reading-note">'+(s.paragraphs||[]).map(t=>'<p>'+esc(t)+'</p>').join('')+(s.guide?'<small>'+esc(s.guide)+'</small>':'')+'</section>':'')+
  (s.timeline?timelineView(d,s):['P3','P7','P8'].includes(s.id)?gallery(d,s):'')+
- '<section id="materials">'+intro('The evidence',s.id==='Courses'?'Course guide':s.id==='References'?(cs?'Academic works and classroom evidence':'Works and reader editions'):'Explore the work','Select an image to open the source, or use the arrows to compare lessons. Each excerpt includes a related artifact. Numbers follow the manuscript footers.')+bySection(d,s)+'</section>'+
+ '<section id="materials">'+intro('The evidence',s.id==='Courses'?'Course guide':s.id==='References'?(cs?'Academic works and classroom evidence':'Works and reader editions'):'Explore the work','Select an image to open the source. Use Enlarge for details or the arrows to compare materials. Each excerpt includes a related artifact. Numbers follow the manuscript footers.')+bySection(d,s)+'</section>'+
  (records.length?'<details class="numbered"><summary>Numbered evidence and related readings ('+records.length+')</summary>'+records.map(r=>record(d,r)).join('')+'</details>':'')+
  (s.id==='P4'?'<div id="binary" class="activity"><div>'+title('Binary Literacy · unit design')+'<h2>One pattern, several ways to find it</h2><p>Make thirteen by switching on eight, four and one. Now work backwards from thirty-one. Which two positions will you turn off? The sequence of choices can change while the final pattern stays the same.</p></div>'+quiz(true)+'</div>':'')+
  (s.id==='2.3'?'<div id="binary" class="activity"><div>'+title('A.6 · Untaught unit design')+'<h2>One pattern, several ways to find it</h2><p>Make thirteen by switching on eight, four and one. Now work backwards from thirty-one. Which two positions will you turn off? The sequence of choices can change while the final pattern stays the same.</p></div>'+quiz(true)+'</div>':'')+
@@ -383,6 +424,7 @@ function hub(b=1){
  '<section class="reading" id="first-turn" tabindex="-1">'+title('A path across both portfolios')+'<h2>Who gets to explain the first turn?</h2><p>Start with the <a href="cs/#P7">bee route in P7</a>. A partner’s prediction makes direction visible before either learner runs a command. In <a href="ot3/#2.1">OT3 §2.1</a>, the class revisits the paper arrows after trying the screen puzzle. The <a href="cs/#P5">assessment tools in P5</a> take the comparison one step further. What question could a teacher ask to learn why a partner chose that particular move?</p>'+link('#library','Search both collections')+'</section>';
 }
 function render(initial=false){
+ document.querySelector('dialog.enlargement')?.close();
  stopShow?.();
  const path=location.hash.slice(1).split('?')[0], [id,sub]=path.split('/');
  if(id==='main'){main.focus();return}
@@ -415,12 +457,12 @@ function render(initial=false){
   const el=document.getElementById(focus);el.tabIndex=-1;el.focus({preventScroll:true});el.scrollIntoView();
  }else scrollTo(0,0);
 }
-Promise.all((home?['cs/','ot3/']:['']).map(p=>fetch(p+'evidence.json?v=views5').then(r=>{if(!r.ok)throw Error('Evidence unavailable');return r.json()}))).then(all=>{
+Promise.all((home?['cs/','ot3/']:['']).map(p=>fetch(p+'evidence.json?v=match6').then(r=>{if(!r.ok)throw Error('Evidence unavailable');return r.json()}))).then(all=>{
  docs=all;doc=home?null:docs[0];
  docs.forEach(indexUses);
  render(true);
  // Keep search local and preserve open disclosures if the companion arrives later.
- if(!home)fetch('../'+(cs?'ot3':'cs')+'/evidence.json?v=views5').then(r=>r.json()).then(other=>{
+ if(!home)fetch('../'+(cs?'ot3':'cs')+'/evidence.json?v=match6').then(r=>r.json()).then(other=>{
   indexUses(other);
   for(const el of main.querySelectorAll('.source-entry')){
    const old=el.querySelector('.reuse'),open=old?.open;

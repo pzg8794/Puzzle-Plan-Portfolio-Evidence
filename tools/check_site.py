@@ -9,6 +9,8 @@ def urls_in(path):
 def check(root=Path('.'), site=Path('docs')):
     all_links=set()
     previews=set()
+    comparisons={}
+    openings=set()
     for key, pieces, total, refs, courses in [('CS',10,55,23,13),('OT3',5,48,7,16)]:
         directory=site/key.lower()
         data=json.loads((directory/'evidence.json').read_text(encoding='utf-8'))
@@ -53,10 +55,14 @@ def check(root=Path('.'), site=Path('docs')):
             assert not data['retired'][0]['links']
             assert all(sources[i]['url'].endswith('export?format=pdf#page=9') for i in records[49]['links'])
         for s in data['sections']:
+            opening = sources[s['display'][0]]['preview']
+            assert opening not in openings, (key, s['id'], 'repeated opening visual')
+            openings.add(opening)
+            # Within one page every slide is a new view. A cross-portfolio
+            # comparison can revisit an item while changing its context.
+            views = [sources[i]['preview'] for entry in [s, *s['parts']] for i in entry.get('display', [])]
+            assert len(views) == len(set(views)), (key, s['id'], 'repeated slide')
             if key == 'CS' and s['id'] in data['primary'] and s['id'] != 'P3':
-                # The intro and subsection players must not cycle through the same slides.
-                views = [sources[i]['preview'] for entry in [s, *s['parts']] for i in entry['display']]
-                assert len(views) == len(set(views)), s['id']
                 timeline = s['timeline']
                 moments = timeline['moments']
                 assert timeline['seconds'] > 0 and len({m['date'] for m in moments}) > 1
@@ -79,6 +85,11 @@ def check(root=Path('.'), site=Path('docs')):
                     assert poster.read(2) == bytes.fromhex('ffd8')
             for entry in [s]+s['parts']:
                 slides=entry.get('display',[])
+                if slides:
+                    group = tuple(sorted(sources[i]['preview'] for i in slides))
+                    label = (key, s['id'], entry.get('h', 'opening'))
+                    assert group not in comparisons, (label, 'repeats', comparisons.get(group))
+                    comparisons[group] = label
                 if entry is s or entry['links'] or s['id'] in data['primary']:
                     assert all(sources[i].get('visualKind') and (sources[i]['format'] in ('MP4','JPG') or not sources[i].get('portrait')) for i in slides), entry.get('h',s['id'])
                     assert set(slides)<=set(entry['links']), s['id']
@@ -137,6 +148,16 @@ def check(root=Path('.'), site=Path('docs')):
                     assert '<img ' in line or '[![' in line, (s['id'], 'missing companion')
             for img in re.findall(r'<img [^>]*src="([^"]+)"', body):
                 assert (root/key/img).is_file(), (s['id'],img)
+            assert sources[s['display'][0]]['preview'] in body, (key, s['id'], 'missing GitHub opening')
+            played=set()
+            for line in body.splitlines():
+                part = re.search(r'/part-(\d+)">Play this comparison</a>', line)
+                if part:
+                    played.add(int(part[1]))
+                    target = s['parts'][int(part[1])-1]
+                    images = re.findall(r'previews/([a-f0-9]+\.webp)', line)
+                    assert images == [sources[i]['preview'] for i in target['display']], (key, s['id'], part[1])
+            assert played == {j for j, part in enumerate(s['parts'], 1) if part.get('display')}, s['id']
             for n in s['numbers']:
                 assert body.count(f'id="item-{n}"')==1, (s['id'],n)
             if key == 'OT3':
@@ -146,7 +167,7 @@ def check(root=Path('.'), site=Path('docs')):
         public=sum(bool(r['links']) for r in data['records'])
         print(key,len(ids),'sections,',public,'of',total,'numbered entries with reader links,',len(src),'destinations')
     assert previews==set((site/'assets/previews').glob('*.webp'))
-    print(len(previews),'unique source previews')
+    print(len(previews),'unique source previews,',len(comparisons),'distinct player selections')
     for f in (root/'Artifacts').rglob('*'):
         if f.is_file():
             assert any(unquote(urlsplit(u).path).endswith('/'+f.relative_to(root).as_posix()) for u in all_links), f

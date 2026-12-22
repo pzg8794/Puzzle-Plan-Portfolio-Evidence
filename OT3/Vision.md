@@ -2,11 +2,13 @@
 
 # An Integrated Educational Vision
 
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Vision"><img src="../docs/assets/previews/962d327313dcb1b.webp" width="600" alt="EQUITAS · Maya sits alone at lunch · JPG"></a>
+
 <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Vision">Play the materials</a> · 3 previews
 
 [October 21 · measuring campaign results · PDF](https://drive.google.com/file/d/17OiwSWFhOjMIAI7rGhs-p1RwvfZFAuNU/view#page=3)
 
-The weekly plan sets out the October 21 campaign metrics. The Nike activity was added later. The EQUITAS lesson is a separate design for comparison.
+The October 21 exchange records the film discussion. The marketing plan covers campaign measures. My EQUITAS slides and our disability-in-media card offer two other ways to examine an assumption.
 
 **1 · Understanding the context**
 
@@ -36,7 +38,7 @@ The six strategy pieces describe how I organize my work. The branches identify w
 
 ## 1.1 Six educational branches
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Vision/part-1">Play this comparison</a>  ·  <a href="https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7"><img src="../docs/assets/previews/f792f2a99040483.webp" height="73" alt="Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF"></a>  <a href="https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-4.png"><img src="../docs/assets/previews/0526dae678fd250.webp" height="73" alt="Connecting the club to coursework · PNG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Vision/part-1">Play this comparison</a>  ·  <a href="https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7"><img src="../docs/assets/previews/f792f2a99040483.webp" height="73" alt="Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/stories.jpg"><img src="../docs/assets/previews/2cd82755e671bcd.webp" height="73" alt="EQUITAS · what could explain the behavior? · JPG"></a>
 
 Read with [A.2](Exhibits.md#exhibit-2) · [B.3](Scope.md#scope-3)
 
@@ -50,7 +52,7 @@ The six educational branches give me different ways to look at the same moment. 
 
 ## From research to a story
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Vision/part-2">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/teacher-learning-scientist-evidence-map.png"><img src="../docs/assets/previews/54e02704dbe042f.webp" height="73" alt="Teacher as learning scientist · PNG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/02-shared-model.jpg"><img src="../docs/assets/previews/ed8aa6f6adc936e.webp" height="73" alt="Particle movement · the group’s initial model · JPG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Vision/part-2">Play this comparison</a>  ·  <a href="https://github.com/pzg8794/ISTE780-clinical-drive-mirror/blob/8e07d9a4d3fd35386407d0128e3cf7d1402e7659/Project/ISTE780_Project_Presentation.pdf#page=5"><img src="../docs/assets/previews/cdf26dc3b6c51dd.webp" height="73" alt="EQUITAS · interpreting a before-and-after chart · PDF"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/robot.jpg"><img src="../docs/assets/previews/53f876849d87edf.webp" height="73" alt="EQUITAS · what could a robot miss? · JPG"></a>
 
 I developed EQUITAS (Equity-Quantified Integrated Trauma-Aware Systems) to study fairness in medical artificial intelligence. In research I ask whose experience a data set represents. In my classroom story I ask what I could learn by hearing the child’s own account. Page 9 of my strategy traces that connection back to June 2025.
 
@@ -66,7 +68,7 @@ I developed EQUITAS (Equity-Quantified Integrated Trauma-Aware Systems) to study
 
 ## 1.2 The same question across different settings
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Vision/part-3">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/phone-discussion-1.jpg"><img src="../docs/assets/previews/cadd670c56f1e33.webp" height="73" alt="How a phone changes a snack purchase · JPG"></a>  <a href="https://drive.google.com/file/d/1YdeD_F4gBeLnToUaSIqyZrE0JDNArMhA/view#page=1"><img src="../docs/assets/previews/ff89e34fbea1cc1.webp" height="73" alt="EQUITAS · choose an exit response · PDF"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Vision/part-3">Play this comparison</a>  ·  <a href="https://drive.google.com/file/d/17OiwSWFhOjMIAI7rGhs-p1RwvfZFAuNU/view#page=3"><img src="../docs/assets/previews/0c22e4c868e539f.webp" width="240" alt="October 21 · measuring campaign results · PDF"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/scene.jpg"><img src="../docs/assets/previews/acc9a227ce8ef5e.webp" width="240" alt="From an observation to another possible explanation · JPG"></a>
 
 Read with [A.2](Exhibits.md#exhibit-2) · [B.3](Scope.md#scope-3)
 
@@ -80,7 +82,7 @@ I asked the class for an observation and a clue. When my cooperating teacher ask
 
 ## Strategic Academic Work Integration
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Vision/part-4">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-2.png"><img src="../docs/assets/previews/524835adf659067.webp" height="73" alt="Science as an evidence cycle · PNG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/03-microscope-view.jpg"><img src="../docs/assets/previews/43e5ee04204fac2.webp" height="73" alt="Sand investigation · microscope display · JPG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Vision/part-4">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-1.png"><img src="../docs/assets/previews/973f0913ff8be14.webp" height="73" alt="Start with a system barrier · PNG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/EDE448/6a28ea054913bdad83382171615f96ba0780090f/modules/Module3/assignments/aac-review/assets/td-snap-access-to-agency.png"><img src="../docs/assets/previews/bf9df646a814acf.webp" width="240" alt="TD Snap · communication access and agency · PNG"></a>
 
 **Materials** · [Portfolio strategy · Academic evidence · p. 4 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=4)
 
@@ -92,26 +94,32 @@ Follow the decision about access from the classroom evidence map into lesson pla
 | 5 | [Inclusive classroom evidence map](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/portfolio/puzzle-plan-evidence-map.md) | MD | Source document <br><a href="https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7"><img src="../docs/assets/previews/f792f2a99040483.webp" height="52" alt="Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF"></a> <a href="https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7">Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF</a> <em>Framework diagram for the accompanying notes.</em> |
 | Related | [How the academic catalogue connects the two portfolios · L64–72](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md#L64-L72) | MD | Published strategy <br><a href="https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7"><img src="../docs/assets/previews/f792f2a99040483.webp" height="52" alt="Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF"></a> <a href="https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7">Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF</a> <em>Framework diagram for the accompanying notes.</em> |
 | 1 | [Portfolio strategy · Term planning structure · p. 6](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=6) | PDF | Portfolio strategy |
-| Related | [Disability in media · separate EDU442 group activity · L39–54](https://github.com/pzg8794/EDU442-Week12-GroupB-Activity/blob/48e3b5c8139a6f5b77573ca917c06e0c5f7c1452/WEEK12_ACTIVITY_PLAN.md?plain=1#L39-L54) | MD | Related work <br><a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/phone-discussion-2.jpg"><img src="../docs/assets/previews/8537c2184efea67.webp" height="52" alt="What could help the next customer? · JPG"></a> <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/phone-discussion-2.jpg">What could help the next customer? · JPG</a> <em>Compare with this teaching material</em> |
+| Related | [Disability in media · separate EDU442 group activity · L39–54](https://github.com/pzg8794/EDU442-Week12-GroupB-Activity/blob/48e3b5c8139a6f5b77573ca917c06e0c5f7c1452/WEEK12_ACTIVITY_PLAN.md?plain=1#L39-L54) | MD | Related work <br><a href="https://raw.githubusercontent.com/pzg8794/EDU442-Week12-GroupB-Activity/48e3b5c8139a6f5b77573ca917c06e0c5f7c1452/hexagon-cards/EDU%20442%20Week%2012%20%E2%80%94%20Hexagon%20Cards.pdf#page=5"><img src="../docs/assets/previews/3dab5f048f01d3c.webp" height="52" alt="Disability in media · television and stereotypes · PDF"></a> <a href="https://raw.githubusercontent.com/pzg8794/EDU442-Week12-GroupB-Activity/48e3b5c8139a6f5b77573ca917c06e0c5f7c1452/hexagon-cards/EDU%20442%20Week%2012%20%E2%80%94%20Hexagon%20Cards.pdf#page=5">Disability in media · television and stereotypes · PDF</a> <em>Card 5 from the same group activity.</em> |
 | <a id="reading-24"></a>Related | [Many Ways to Be a Good Classmate · separate activity · L13–22](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/modules/Module1/assignments/teach-a-kit-for-kids-lesson/final.md?plain=1#L13-L22) | MD | Related work <br><a href="https://drive.google.com/file/d/1YdeD_F4gBeLnToUaSIqyZrE0JDNArMhA/view#page=1"><img src="../docs/assets/previews/ff89e34fbea1cc1.webp" height="52" alt="EQUITAS · choose an exit response · PDF"></a> <a href="https://drive.google.com/file/d/1YdeD_F4gBeLnToUaSIqyZrE0JDNArMhA/view#page=1">EQUITAS · choose an exit response · PDF</a> <em>An assessment option from the classmates lesson.</em> |
 
 <a id="reading-0"></a> Related reading · [The Puzzle Plan · six educational branches · source view · L14–31 · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/strategy/portfolio-strategy.md?plain=1#L14-L31)<br><a href="https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7"><img src="../docs/assets/previews/f792f2a99040483.webp" height="52" alt="Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF"></a> <a href="https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7">Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF</a> <em>Framework diagram for the accompanying notes.</em>
 
 <a id="reading-3"></a> Related reading · [From RNA analysis to classroom inquiry · p. 2 · PDF](https://github.com/pzg8794/EDE477-Science_Experience_Reflection-Journal/blob/d6efbe34fe0ed3214ef4aaad7fdb3fc218ffc8da/readers/EDE477-science-experience-reflection.pdf#page=2)
 
+### Further reading
+
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Vision/part-5">Play this comparison</a>  ·  <a href="https://drive.google.com/file/d/1YdeD_F4gBeLnToUaSIqyZrE0JDNArMhA/view#page=1"><img src="../docs/assets/previews/ff89e34fbea1cc1.webp" width="240" alt="EQUITAS · choose an exit response · PDF"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/fair.jpg"><img src="../docs/assets/previews/52c52b33f06a843.webp" height="73" alt="EQUITAS · different ways to take part · JPG"></a>
+
 ## Visual sources and comparisons
 
-- [What could help the next customer? · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/phone-discussion-2.jpg) · September 25 · customer feedback discussion, slide 2
-- [Particle movement · the group’s revised model · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/04-revised-model.jpg)
 - [Connecting the club to coursework · PNG](https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-4.png) · EDU486 · teaching and reflection diagram
-- [Teacher as learning scientist · PNG](https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/teacher-learning-scientist-evidence-map.png) · EDU486 · teaching and reflection diagram
-- [Particle movement · the group’s initial model · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/02-shared-model.jpg)
-- [How a phone changes a snack purchase · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/phone-discussion-1.jpg) · September 25 · classroom presentation, slide 1
 - [EQUITAS · choose an exit response · PDF](https://drive.google.com/file/d/1YdeD_F4gBeLnToUaSIqyZrE0JDNArMhA/view#page=1) · Lesson design for grades 1–3 · detail from page 1
-- [Science as an evidence cycle · PNG](https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-2.png) · EDU486 · teaching and reflection diagram
-- [Sand investigation · microscope display · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/03-microscope-view.jpg)
 - [Start with a system barrier · PNG](https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-1.png) · EDU486 · teaching and reflection diagram
-- [Access and STEM design · PNG](https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-3.png) · EDU486 · teaching and reflection diagram
+
+- [EQUITAS · Maya sits alone at lunch · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/maya.jpg) · Classmates lesson design · slide 9, opening question
+- [Disability in media · television and stereotypes · PDF](https://raw.githubusercontent.com/pzg8794/EDU442-Week12-GroupB-Activity/48e3b5c8139a6f5b77573ca917c06e0c5f7c1452/hexagon-cards/EDU%20442%20Week%2012%20%E2%80%94%20Hexagon%20Cards.pdf#page=5) · EDU442 · media and stereotypes, discussion card 5
+- [Listen and Speak · identifying the audience · PDF](https://drive.google.com/file/d/16rCM8O9jIwzaMJhU0BhpJHx8tvEWiL_e/view#page=7)
+- [EQUITAS · what could explain the behavior? · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/stories.jpg) · Classmates lesson design · slide 5
+- [EQUITAS · interpreting a before-and-after chart · PDF](https://github.com/pzg8794/ISTE780-clinical-drive-mirror/blob/8e07d9a4d3fd35386407d0128e3cf7d1402e7659/Project/ISTE780_Project_Presentation.pdf#page=5) · Research presentation · values as originally reported · detail from page 5
+- [EQUITAS · what could a robot miss? · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/robot.jpg) · Classmates lesson design · slide 13
+- [From an observation to another possible explanation · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/scene.jpg) · OT3 Figure A.2 · comparing a story with the film discussion
+- [TD Snap · communication access and agency · PNG](https://raw.githubusercontent.com/pzg8794/EDE448/6a28ea054913bdad83382171615f96ba0780090f/modules/Module3/assignments/aac-review/assets/td-snap-access-to-agency.png) · EDE448 · choices with a communication device
+- [EQUITAS · different ways to take part · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/fair.jpg) · Classmates lesson design · slide 12
 
 ---
 
