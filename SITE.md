@@ -30,6 +30,10 @@ Expand **Also used in** beside an artifact to jump to the same destination in an
 
 ## Playing the materials
 
+Use the links beside the page span to move between proficiencies. [P1 · Learner development](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#P1/timeline) follows a question about readiness from a robot’s first turn to a group comparing two measurements. Choose a date to seek within the silent edit. Each card links to the related work and to a passage or plan.
+
+The nine edited sequences use eight seconds per scene. The source links give elapsed times in the original recordings, session notes or planned lesson intervals. A photograph can show an earlier activity discussed in a later class. The captions identify those comparisons. [P3 · Learning environments](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#P3) retains the original five-day gallery.
+
 Select **Play** on a chapter or subsection to follow the work in order. Use the arrows to step through individual pages, photographs and clips. Escape pauses playback. Select a page or its caption to open the source. The player starts only on request.
 
 The previews come from public materials. Only the video frames show recorded motion. The slides illustrate planning and design. A companion activity from another grade is labeled separately. Expand **Classroom context** for transcript passages. Private evaluation and coursework records remain available only through the authorized review process.
@@ -47,7 +51,7 @@ A number such as [CS #37](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Eviden
 | Reference entries indexed | 23 | 7 |
 | Course entries indexed | 13 | 16 |
 
-All 37 files in the public artifact collection appear in the two dashboards. The shared search lists 365 destinations across 213 source addresses. Separate passages, mirrors and public excerpts do not represent additional works.
+All 37 files in the public artifact collection appear in the two dashboards. The shared search lists 409 destinations across 216 source addresses. Separate passages, mirrors and public excerpts do not represent additional works.
 
 OT3 links to 180 destinations across 116 source addresses. The June 2025 chronology comes from the retrospective on page 9 of the portfolio strategy. Direct passages include the option to post anonymously, the invitation to raise hands in the Sphero lesson and the request for a second part of the LEGO activity. The 48 numbered entries include 47 with academic material and one institutional listing. The public collection identifies the scope of each edition. CS #39 is retired. [CS #38](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#item-38) pairs planning slides with the classroom exchange about time and speed. [CS #56](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#item-56) pairs related Minecraft materials with the March 18 exchange about startup and chat commands. CS #46–48 belong to authorized program review. CS #51–52 are navigation aids. OT3 #28 opens the read-only presentation at slide 4. The report in #21 is a separate work. OT3 #39 links to the program requirements only. The sail-car records are #45 and #46. The Sphero excerpts in #47 and #48 show setup and the missing move in the collision example. The CS manuscript has 207 evidence markers across the text (184) and visuals (23). The 146 numbered footer placements are searchable by printed page. The 14 guide links on pp. 33–34 are searchable separately from those placements. The 23 academic works on CS pp. 31–32 are followed by the [classroom evidence guide](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#References/part-1) on pp. 33–34. Other related readings are grouped separately. The account of team roles in P7 comes from a separate debrief beyond the public excerpt.
 
@@ -55,7 +59,7 @@ OT3 links to 180 destinations across 116 source addresses. The June 2025 chronol
 
 The December 16, 2026 signed-out check covered 288 destinations across 183 source addresses. Readers could open 287 directly. For Susan Flynn’s article, the [publisher’s abstract](https://www.tandfonline.com/doi/full/10.1080/09687599.2022.2070061) was accessible, while the Trinity manuscript download remained unverified.
 
-CS lists 297 destinations and OT3 lists 180. The two collections share 112, counted once in the total. Distinct page, line and section links can share one source address. Browser checks confirmed both 29-page Wenner and Campbell PDFs even though automated requests were blocked.
+CS lists 342 destinations and OT3 lists 180. The two collections share 113, counted once in the total. Distinct page, line and section links can share one source address. Browser checks confirmed both 29-page Wenner and Campbell PDFs even though automated requests were blocked.
 
 A link may lead to a full article, a public excerpt, or a source passage. For PDFs, use the page number shown if the viewer opens on the first page. For the EDU442 HTML activity, the GitHub link opens the source lines for the discussion steps.
 

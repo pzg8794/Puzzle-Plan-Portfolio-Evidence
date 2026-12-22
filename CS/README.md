@@ -6,9 +6,9 @@
 
 A request for more seconds leads to a question about speed. What I do next depends on whether I check that interpretation. In the Puzzle Plan, I bring the learner’s account, the task and the setting together before deciding what to change.
 
-| [P1 Evidence](P1.md) | [P2 Evidence](P2.md) | [Understanding Our Classmates · a child at lunch · p. 7 · PDF](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=7) · [October 21 · measuring campaign results · PDF](https://drive.google.com/file/d/17OiwSWFhOjMIAI7rGhs-p1RwvfZFAuNU/view#page=3) |
+| [P1 Evidence](P1.md) | [P2 Evidence](P2.md) | [P3 Evidence](P3.md) | [P4 Evidence](P4.md) | [P5 Evidence](P5.md) |
 | :---: | :---: | :---: | :---: | :---: |
-| [P6 Evidence](P6.md) | [P7 Evidence](P7.md) | [Bee route and arrows · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/bee-route-direction-cards.jpg) · [Run, repeat, action and end · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/bee-route-command-blocks.jpg) |
+| [P6 Evidence](P6.md) | [P7 Evidence](P7.md) | [P8 Evidence](P8.md) | [P9 Evidence](P9.md) | [P10 Evidence](P10.md) |
 
 ## Following a teaching decision
 

@@ -218,25 +218,90 @@ function bySection(d,s){
   r.links.forEach(i=>seen.add(i));
  }
  const parts=s.parts.filter(p=>p.prompt||p.numbers.length||p.links.length);
+ const displayed=s.timeline?new Set([s,...parts].flatMap(e=>e.display)):null;
  if(parts.length)markup+='<div class="parts">'+parts.map((p,j)=>{
-  p.links.forEach(i=>seen.add(i));
   const heading='<h3><a href="#'+s.id+'/part-'+(j+1)+'">'+esc(p.h)+'</a></h3>';
   const numbers=p.numbers.length?'<div class="pills">'+p.numbers.map(n=>'<a class="pill" href="#item-'+n+'">#'+n+'</a>').join('')+'</div>':'';
   const display=player(d,p,p.h);
   const scope=p.numbers.map(n=>byNumber(d,n)).filter(r=>r?.status).map(r=>'<p class="restricted">'+esc(r.title)+' · '+esc(r.status)+'</p>').join('');
-  return '<article id="part-'+(j+1)+'"><div>'+(p.aliases||[]).map(n=>'<span id="ref-'+n+'"></span>').join('')+heading+numbers+display+(p.prompt?'<p>'+esc(p.prompt)+'</p>':'')+related(p)+'</div>'+(p.links.length?files(d,p.links):'<div>'+scope+'<small>Private review only. No public preview.</small></div>')+'</article>';
+  // Keep repeated printed references in their numbered records, with the work in view once.
+  const visible=displayed?p.links.filter(i=>p.display.includes(i)||(!displayed.has(i)&&!seen.has(i))):p.links;
+  visible.forEach(i=>seen.add(i));
+  return '<article id="part-'+(j+1)+'"><div>'+(p.aliases||[]).map(n=>'<span id="ref-'+n+'"></span>').join('')+heading+numbers+display+(p.prompt?'<p>'+esc(p.prompt)+'</p>':'')+related(p)+'</div>'+(visible.length?files(d,visible):'<div>'+scope+'<small>Private review only. No public preview.</small></div>')+'</article>';
  }).join('')+'</div>';
  const more=s.links.filter(i=>!seen.has(i));
+ if(s.timeline&&more.length)return markup+'<details class="archive"><summary>Additional originals and related readings ('+more.length+')</summary><div class="more">'+files(d,more)+'</div></details>';
  return markup+(more.length?'<h3 class="extra">'+(more.every(i=>context(d.sources[i]))?'Classroom context':seen.size?'Additional materials':'Files and passages')+'</h3><div class="more">'+files(d,more)+'</div>':'');
+}
+// The folio belongs to the manuscript. Its neighbours follow the reading order.
+function proficiencyNav(d,s,meta,prev,next){
+ if(!cs||!d.primary.includes(s.id))return title(meta);
+ const jump=(dest,back)=>{
+  const txt=dest.id;
+  const name=(back?'Previous':'Next')+' · '+txt+' · '+dest.title;
+  return '<a href="#'+dest.id+'" title="'+esc(name)+'" aria-label="'+esc(name)+'">'+(back?'← ':'')+txt+(back?'':' →')+'</a>';
+ };
+ return '<nav class="folio-nav" aria-label="Portfolio reading order">'+jump(prev,true)+title(meta)+jump(next,false)+'</nav>';
+}
+function timelineView(d,s){
+ const {moments,seconds,title:heading}=s.timeline,src=base+'assets/sequences/'+s.id;
+ const watch=(i)=>Math.floor(i*seconds/60)+':'+String(i*seconds%60).padStart(2,'0');
+ const open=(f,text)=>'<a href="'+esc(f.url)+'" target="_blank" rel="noopener noreferrer">'+esc(text)+' ↗</a>';
+ const cards=moments.map(m=>{
+  const f=d.sources[m.visual],r=d.sources[m.source],film=f.format==='MP4';
+  const text=m.recorded?'Transcript · '+m.mark:m.mark.startsWith('Plan')?m.mark:r.format==='MD'&&context(r)?'Session · '+m.mark:m.mark;
+  const media=film?'<video controls playsinline muted preload="none" aria-label="'+esc(f.title)+' · original silent clip" poster="'+preview(f)+'" src="'+esc(f.url)+'"></video>':
+   '<a class="still" href="'+esc(f.url)+'" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="'+preview(f)+'" alt="'+esc(f.title)+'"></a>';
+  return '<li>'+media+'<div class="moment"><span class="kicker">'+esc(m.date)+' · '+(film?'Field clip':f.format==='JPG'?'Photograph':'Teaching material')+'</span><h3>'+esc(m.heading)+'</h3><p>'+esc(m.body)+'</p><div>'+open(f,kind(f)+' · '+f.title+(locator(f.url)&&!f.title.includes(' · p. ')?' · '+locator(f.url):''))+open(r,text+' · '+r.format)+'</div></div></li>';
+ }).join('');
+ const tabs=moments.map((m,i)=>'<li><button type="button" data-cue="'+i+'" aria-controls="sequence" aria-pressed="'+(i===0)+'"><img alt="" src="'+preview(d.sources[m.visual])+'"><span><small>'+esc(m.date)+'</small>'+esc(m.heading)+'</span><time>'+watch(i)+'</time></button></li>').join('');
+ return '<section id="timeline" class="timeline" aria-labelledby="sequence-title">'+title('Classroom sequence · 2026')+'<h2 id="sequence-title">'+esc(heading)+'</h2><p class="key">Play the silent sequence or choose a moment. The chapter times refer to this video. Each scene pairs a photograph, document or field clip with a link to the original lesson record.</p>'+
+ '<div class="screening"><video id="sequence" controls playsinline muted preload="none" poster="'+src+'.jpg" src="'+src+'.mp4" aria-label="'+esc(heading)+' · silent sequence of documents, photographs and field footage" aria-describedby="scene-note"></video><ol class="cue-list">'+tabs+'</ol></div>'+
+ '<div class="current-scene"><p id="scene-note">'+esc(moments[0].body)+'</p><div class="scene-links"></div></div><ol class="moment-grid">'+cards+'</ol></section>';
+}
+function bindTimeline(d,s){
+ const v=main.querySelector('#sequence');
+ if(!v)return;
+ const {seconds,moments}=s.timeline;
+ const buttons=[...main.querySelectorAll('[data-cue]')],note=main.querySelector('#scene-note');
+ const links=main.querySelector('.scene-links'),cards=main.querySelectorAll('.moment-grid li');
+ let shown=-1,pending=null;
+ function select(n){
+  if(n===shown)return;
+  buttons[shown]?.setAttribute('aria-pressed','false');
+  buttons[n].setAttribute('aria-pressed','true');
+  shown=n;note.textContent=moments[n].body;
+  const [work,record]=[...cards[n].querySelectorAll('.moment>div a')].map(a=>a.cloneNode(true));
+  work.title=work.textContent;
+  work.textContent='Open '+d.sources[moments[n].visual].format+' ↗';
+  links.replaceChildren(work,record);
+ }
+ select(0);
+ function seek(){
+  if(pending===null)return;
+  v.currentTime=pending*seconds+0.01;pending=null;
+ }
+ v.onloadedmetadata=seek;
+ v.ontimeupdate=()=>{if(pending===null)select(Math.min(buttons.length-1,Math.floor(v.currentTime/seconds)))};
+ buttons.forEach((btn,i)=>btn.onclick=()=>{
+  select(i);pending=i;
+  if(v.readyState)seek();else if(v.networkState!==v.NETWORK_LOADING)v.load();
+  v.play().catch(()=>{ /* Native play and direct sources remain available. */ });
+ });
+ for(const player of main.querySelectorAll('.timeline video')){
+  const pause=()=>{player.pause();if(stopShow===pause)stopShow=null};
+  player.onplay=()=>{if(stopShow!==pause)stopShow?.();stopShow=pause};
+  player.onkeydown=e=>{if(e.key==='Escape')pause()};
+ }
 }
 function chapterView(s){
  const d=doc,idx=d.sections.indexOf(s),next=d.sections[idx+1],prev=d.sections[idx-1],primary=d.primary.includes(s.id);
  const meta=[primary?tag(s.id):'',pgs(s.folio)].filter(Boolean).join('   /   ');
  const records=uniq(s.numbers).map(n=>byNumber(d,n));
  const nav='<nav class="pager" aria-label="Section pagination"><a href="#'+(prev?prev.id:'start')+'">← '+esc(prev?prev.title:'Portfolio')+'</a>'+link(next?'#'+next.id:'#start',next?next.title:'Back to portfolio','quiet')+'</nav>';
- main.innerHTML=crumbs(d,tag(s.id))+'<section class="lead showcase"><div>'+title(meta)+'<h1>'+esc(s.title)+'</h1><div class="pills">'+s.branches.map(n=>'<a href="'+base+'#B'+n+'" class="pill">B'+n+' · '+esc(short[n-1])+'</a>').join('')+'</div>'+related(s)+(s.lesson?'<div class="focus">'+title(s.lesson)+'<h2>'+esc(s.question)+'</h2></div>':'')+link('#'+s.id+'/materials','Explore the materials','quiet')+'</div>'+player(d,s,s.title)+'</section>'+
+ main.innerHTML=crumbs(d,tag(s.id))+'<section class="lead showcase"><div>'+proficiencyNav(d,s,meta,prev,next)+'<h1>'+esc(s.title)+'</h1><div class="pills">'+s.branches.map(n=>'<a href="'+base+'#B'+n+'" class="pill">B'+n+' · '+esc(short[n-1])+'</a>').join('')+'</div>'+related(s)+(s.lesson?'<div class="focus">'+title(s.lesson)+'<h2>'+esc(s.question)+'</h2></div>':'')+(s.timeline?link('#'+s.id+'/timeline','Watch the sequence','quiet go-time'):'')+link('#'+s.id+'/materials','Explore the materials','quiet')+'</div>'+player(d,s,s.title)+'</section>'+
  (s.lesson?'<section class="reading-note">'+s.paragraphs.map(t=>'<p>'+esc(t)+'</p>').join('')+(s.guide?'<small>'+esc(s.guide)+'</small>':'')+'</section>':'')+
- (['P3','P7','P8'].includes(s.id)?gallery(d,s):'')+
+ (s.timeline?timelineView(d,s):['P3','P7','P8'].includes(s.id)?gallery(d,s):'')+
  '<section id="materials">'+intro('The evidence',s.id==='Courses'?'Course guide':s.id==='References'?(cs?'Academic works and classroom evidence':'Works and reader editions'):'Explore the work','Play the sequence or step through it. Open any page or photograph for the original file. The numbers match the manuscript footers.')+bySection(d,s)+'</section>'+
  (records.length?'<details class="numbered"><summary>Numbered evidence and related readings ('+records.length+')</summary>'+records.map(r=>record(d,r)).join('')+'</details>':'')+
  (s.id==='P4'?'<div id="binary" class="activity"><div>'+title('Binary Literacy · unit design')+'<h2>One pattern, several ways to find it</h2><p>Make thirteen by switching on eight, four and one. Now work backwards from thirty-one. Which two positions will you turn off? The sequence of choices can change while the final pattern stays the same.</p></div>'+quiz(true)+'</div>':'')+
@@ -244,7 +309,7 @@ function chapterView(s){
  (s.connection?'<aside class="connect">'+title('Connecting the pieces')+'<p>'+esc(s.connection)+'</p></aside>':'')+
  (['P7','P5','2.1'].includes(s.id)?'<div class="actions">'+link('../#first-turn','Compare bee routes and Minecraft predictions','quiet')+'</div>':'')+
  '<div class="actions">'+link(git+d.portfolio+'/'+s.id+'.md','Source notes on GitHub','quiet')+link('#library','Search all evidence','quiet')+'</div>'+nav;
- bindQuiz();setupPlayers();
+ bindQuiz();setupPlayers();bindTimeline(d,s);
 }
 
 function library(){
@@ -333,7 +398,7 @@ function render(initial=false){
   chapterView(byId(doc,id));focus=sub;
   if(/^source-\d+$/.test(sub||'')){
    const target=main.querySelector('#materials [data-source="'+sub.slice(7)+'"]');
-   if(target){target.id=sub;const expandable=target.closest('details');if(expandable)expandable.open=true}
+   if(target){target.id=sub;for(let node=target.parentElement;node;node=node.parentElement)if(node.tagName==='DETAILS')node.open=true}
   }
  }else{
   dashboard();if(id==='chapters')focus='chapters';
@@ -344,12 +409,12 @@ function render(initial=false){
   const el=document.getElementById(focus);el.tabIndex=-1;el.focus({preventScroll:true});el.scrollIntoView();
  }else scrollTo(0,0);
 }
-Promise.all((home?['cs/','ot3/']:['']).map(p=>fetch(p+'evidence.json?v=work3').then(r=>{if(!r.ok)throw Error('Evidence unavailable');return r.json()}))).then(all=>{
+Promise.all((home?['cs/','ot3/']:['']).map(p=>fetch(p+'evidence.json?v=moments4').then(r=>{if(!r.ok)throw Error('Evidence unavailable');return r.json()}))).then(all=>{
  docs=all;doc=home?null:docs[0];
  docs.forEach(indexUses);
  render(true);
  // Keep search local and preserve open disclosures if the companion arrives later.
- if(!home)fetch('../'+(cs?'ot3':'cs')+'/evidence.json?v=work3').then(r=>r.json()).then(other=>{
+ if(!home)fetch('../'+(cs?'ot3':'cs')+'/evidence.json?v=moments4').then(r=>r.json()).then(other=>{
   indexUses(other);
   for(const el of main.querySelectorAll('.source-entry')){
    const old=el.querySelector('.reuse'),open=old?.open;

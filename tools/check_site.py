@@ -49,6 +49,27 @@ def check(root=Path('.'), site=Path('docs')):
             assert not data['retired'][0]['links']
             assert all(sources[i]['url'].endswith('export?format=pdf#page=9') for i in records[49]['links'])
         for s in data['sections']:
+            if key == 'CS' and s['id'] in data['primary'] and s['id'] != 'P3':
+                # The intro and subsection players must not cycle through the same slides.
+                views = [sources[i]['preview'] for entry in [s, *s['parts']] for i in entry['display']]
+                assert len(views) == len(set(views)), s['id']
+                timeline = s['timeline']
+                moments = timeline['moments']
+                assert timeline['seconds'] > 0 and len({m['date'] for m in moments}) > 1
+                assert len({sources[m['visual']]['preview'] for m in moments}) == len(moments)
+                assert any(sources[m['visual']]['format'] == 'MP4' for m in moments)
+                for m in moments:
+                    assert m['visual'] in s['links'] and m['source'] in s['links']
+                    assert m['heading'] and m['body'] and m['mark']
+                    assert sources[m['visual']]['format'] in ('PDF', 'PPTX', 'JPG', 'MP4', 'DOCX')
+                    if m['recorded']:
+                        fragment = urlsplit(sources[m['source']]['url']).fragment
+                        assert fragment == 't-' + m['mark'].replace(':', '').zfill(6)
+                asset = site / 'assets/sequences' / s['id']
+                with asset.with_suffix('.mp4').open('rb') as clip:
+                    assert clip.read(8)[4:] == b'ftyp'
+                with asset.with_suffix('.jpg').open('rb') as poster:
+                    assert poster.read(2) == bytes.fromhex('ffd8')
             for entry in [s]+s['parts']:
                 slides=entry.get('display',[])
                 if entry is s or entry['links'] or s['id'] in data['primary']:

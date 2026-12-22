@@ -123,3 +123,60 @@ footer{border-top:1px solid var(--line);padding:32px 0;background:#f0f2ec}footer
  .numbered{padding-inline:9px}
 }
 @media print{.playbar{display:none}.viewer{break-inside:avoid}.reading-note{columns:1}}
+
+/* Reading order and time-linked classroom evidence */
+.folio-nav{display:inline-flex;align-items:center;flex-wrap:nowrap;gap:clamp(6px,1.2vw,16px);font-size:.88rem;color:var(--teal)}
+.folio-nav .kicker{white-space:nowrap}
+.folio-nav a{display:inline-flex;align-items:center;min-height:42px;padding:0 .8em;border-radius:10px;background:#fff;border:1px solid #c6d8d3;white-space:nowrap;font-weight:600}
+.folio-nav a:hover,.folio-nav a:focus-visible{background:var(--mint);border-color:var(--teal)}
+.showcase .go-time{margin-right:16px}
+.timeline{padding:40px 0 36px;border-bottom:1px solid var(--line)}
+.timeline h2{margin:10px 0 14px;max-width:36ch}
+.timeline .key{max-width:79ch}
+.timeline ol{list-style:none;margin:0;padding:0}
+.screening{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(295px,1fr);align-items:center;gap:22px;margin-top:24px}
+#sequence{background:#eaf1ef;display:block;width:100%;aspect-ratio:5/3;border-radius:14px;border:1px solid #cad6d2}
+.cue-list{display:grid;gap:5px}
+.cue-list button{display:grid;grid-template-columns:56px 1fr auto;align-items:center;gap:12px;padding:8px 11px;width:100%;text-align:left;font-size:.94rem;font-weight:550;line-height:1.22;border-radius:10px;background:#fff;border:1px solid var(--line)}
+.cue-list small{display:block;font-size:.69rem;letter-spacing:.07em;text-transform:uppercase;color:var(--teal);margin-bottom:3px}
+.cue-list button:hover{border-color:var(--teal)}
+.cue-list button[aria-pressed=true]{background:var(--mint);border-color:var(--teal);box-shadow:inset 3px 0 0 var(--teal)}
+.cue-list time{font-size:.81rem;font-variant-numeric:tabular-nums;color:var(--soft)}
+.cue-list img{display:block;width:56px;height:44px;object-fit:contain;background:#f0f4f2;border-radius:4px}
+.current-scene{margin:20px 0 28px;border-left:3px solid var(--gold);padding:2px 19px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.scene-links{flex:0 0 225px;display:grid;gap:3px;font-size:.9rem;color:var(--teal);font-weight:600}
+.scene-links a{padding:4px 0}
+#scene-note{font:1.21rem/1.48 var(--serif);max-width:77ch;min-height:4.6em;align-content:center}
+.moment-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.moment-grid li{background:white;border-radius:12px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line)}
+.moment-grid :is(img,video){width:100%;aspect-ratio:1.65;display:block;object-fit:contain;background:#e9efec}
+.moment-grid video{background:#152e3a}
+.moment-grid .still:focus-visible{outline-offset:-4px}
+.moment{padding:20px;flex:1;display:flex;flex-direction:column}
+.moment h3{margin:6px 0 10px}
+.moment p{font-size:.96rem;margin-bottom:18px}
+.moment>div{margin-top:auto;border-top:1px solid var(--line);padding-top:8px}
+.moment>div a{display:block;color:var(--teal);font-weight:540;font-size:.89rem;line-height:1.4;padding:5px 0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.moment>div a+a{color:var(--text)}
+.archive{margin:18px 0 26px}
+.archive>summary{padding:14px 0;cursor:pointer;font-weight:600;color:var(--teal)}
+@media(max-width:980px){
+ .moment-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .screening{grid-template-columns:1fr;gap:12px}
+ .current-scene{display:block;padding-left:14px}
+ .scene-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+ .cue-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cue-list button{height:100%}
+}
+@media(max-width:610px){
+ .timeline{padding-top:28px}
+ .moment-grid{grid-template-columns:1fr}
+ .cue-list button{padding:8px;gap:4px;grid-template-columns:1fr;font-size:.83rem}
+ .cue-list button img{display:none}
+ .cue-list time{font-size:.75rem}
+ #scene-note{font-size:1.08rem}
+ .folio-nav{font-size:.8rem}
+ .folio-nav .kicker{font-size:.68rem;letter-spacing:.06em}
+ .folio-nav a{padding:0 .57em}
+}
+@media print{.screening,.folio-nav a,#scene-note,.go-time{display:none}.moment-grid li{break-inside:avoid}}
