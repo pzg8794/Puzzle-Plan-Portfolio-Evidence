@@ -56,7 +56,7 @@ I begin with a child who saw a pattern in my beads. Section 1 asks what I might 
 
 ## Original materials and reader copies
 
-Open the artifact itself below. The reader folder is in the same UofR Drive folder as the two existing portfolios. Original sources remain unchanged; these are verified copies or clearly labeled transcript/media derivatives.
+Open a file below or play the sequence on each section page. The classroom transcripts are optional context. The reader folder is in the same UofR Drive folder as the two existing portfolios. Original sources remain unchanged; these are verified copies or clearly labeled transcript/media derivatives.
 
 | Artifact — direct file | Format | What to read |
 |:--|:--|:--|
@@ -69,9 +69,9 @@ Open the artifact itself below. The reader folder is in the same UofR Drive fold
 | [23-Block-Coding-with-Bees.pdf](https://drive.google.com/file/d/1bZoaPF2Ur4Yu429T9xcb0brkUAzvYzCV/view) | PDF | Bee coding lesson packet |
 | [magicschool-student-choice-ai-partner-project.pdf](https://drive.google.com/file/d/16TKpaEh9E8jz7cVnxEVijagOhVdoxSf7/view) | PDF | AI-partner project and rubric |
 | [DSCI633-Project-PiterGarcia-V2.pdf](https://drive.google.com/file/d/1RHLyW19uH10JMPUrm9DRNSsQjZ5JIsXt/view) | PDF | Research report |
-| [Sphero — pairing, aiming and square-path loops](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260227-grade-3-sphero-loops.md) | Markdown transcript excerpt (.md) | Timestamped source words, with names removed. |
-| [Nike inclusion campaign — classroom analysis and graph discussion](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/2026-10-21-nike-inclusion-campaign.md) | Markdown transcript excerpt (.md) | Timestamped source words, with names removed. |
-| [LEGO sail cars — construction, peer help and race](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md) | Markdown transcript excerpt (.md) | Timestamped source words, with names removed. |
+| [Code a Square · Farming Bots · PDF](https://drive.google.com/file/d/1cV589CQWunKF194aun5p9TRWDY1kXyCj/view) | PDF | Slide deck for the square activity |
+| [October 21 · measuring campaign results · PDF](https://drive.google.com/file/d/17OiwSWFhOjMIAI7rGhs-p1RwvfZFAuNU/view#page=3) | PDF | October 21 weekly plan for campaign metrics. The film was a later addition. |
+| [Fitting the paper sail · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-assembly.jpg) | JPG | Construction photograph |
 | [Classroom participation video (.mp4)](https://drive.google.com/file/d/1DP6gThtKL3qskbJdocBUFE7wBbtc1-Gg/view) | MP4 · 35 seconds | Existing classroom recording, identifying face region blurred and audio removed. General classroom context; not attributed to a specific competition or dated lesson. |
 | [Classroom still at 02 seconds (.jpg)](https://drive.google.com/file/d/11LbwQPJGKU7gkIX3EmbfvW18bBO8lss3/view) | JPEG | Frame from the same anonymized recording; not a separate event. |
 | [Classroom still at 24 seconds (.jpg)](https://drive.google.com/file/d/1OEutu37BLh9xo-KhnA0rdZVZ5gtVHI-g/view) | JPEG | Frame from the same anonymized recording; not a separate event. |

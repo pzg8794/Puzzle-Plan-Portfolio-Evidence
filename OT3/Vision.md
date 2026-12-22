@@ -2,6 +2,12 @@
 
 # An Integrated Educational Vision
 
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Vision">Play the materials</a> · 3 previews
+
+[October 21 · measuring campaign results · PDF](https://drive.google.com/file/d/17OiwSWFhOjMIAI7rGhs-p1RwvfZFAuNU/view#page=3)
+
+The weekly plan sets out the October 21 campaign metrics. The Nike activity was added later. The EQUITAS lesson is a separate design for comparison.
+
 **1 · Understanding the context**
 
 [§1.1](#vision-1) · [§1.2](#vision-2)
@@ -60,12 +66,15 @@ Read with [A.2](Exhibits.md#exhibit-2) · [B.3](Scope.md#scope-3)
 
 I asked the class for an observation and a clue. When my cooperating teacher asked me what I meant by a clue, I returned to the side-by-side images. Listen for the different readings of those images. What can I tell about the child in my lunchroom story from the seating arrangement alone?
 
-| Evidence | Artifact — opens the file | Format | Edition / access |
+| Evidence | Materials and classroom context | Format | Edition / access |
 |:--|:--|:--|:--|
+| Material | <a href="https://drive.google.com/file/d/17OiwSWFhOjMIAI7rGhs-p1RwvfZFAuNU/view#page=3">October 21 · measuring campaign results</a> | PDF | Weekly plan · campaign metrics only |
 | <a id="item-33"></a>33 | [Nike film · images, sound and inclusion · October 21 · L25–403](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/2026-10-21-nike-inclusion-campaign.md?plain=1#L25-L403) | MD | Edited transcript |
 | 33 | [Nike campaign · introducing the task · 00:04:52](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/2026-10-21-nike-inclusion-campaign.md#t-000452) | MD | Edited transcript |
 
 ## Strategic Academic Work Integration
+
+**Materials** · [Portfolio strategy · Academic evidence · p. 4 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=4)
 
 Follow the decision about access from the classroom evidence map into lesson planning. The disability activity and the second classmate lesson are separate designs.
 

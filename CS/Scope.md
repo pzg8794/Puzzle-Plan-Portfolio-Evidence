@@ -2,19 +2,28 @@
 
 # Evidence scope and source notes
 
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Scope">Play the materials</a> · 2 previews
+
+[Portfolio strategy · the two portfolios · p. 8 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=8) · [Portfolio strategy · Academic evidence · p. 4 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=4)
+
 A timestamp takes you to the exchange I discuss. My reflections include observations beyond those excerpts. The two evaluations and the content preparation worksheet are available only to authorized reviewers through the shared manuscript.
 
 ## B.1 Basis of the evidence
+
+**Materials** · [Robot logic and conditional coding · PDF](https://drive.google.com/file/d/1K3BXHJwXN1Zn5UR8SgRTMXOgLNZV5wtS/view)
 
 **Reading**  [Functions · MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions) · [Sphero Events · programming guide](https://sites.google.com/sphero.com/sphero-edu-javascript-wiki/events)
 
 Read A.4 and A.5 together. I explained why a robot needed an event. A learner explained why a sequence was a pattern. How does the shift in who explains the idea change the way I read those classroom exchanges?
 
-| Evidence | Artifact — opens the file | Format | Edition / access |
+| Evidence | Materials and classroom context | Format | Edition / access |
 |:--|:--|:--|:--|
+| Material | <a href="https://drive.google.com/file/d/1K3BXHJwXN1Zn5UR8SgRTMXOgLNZV5wtS/view">Robot logic and conditional coding</a> | PDF | Planning slides · no JavaScript demonstration |
 | 31 | [Sphero — square debugging and collision events — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260313-grade-5-sphero-events-and-minecraft.md#t-001443) | Transcript excerpt (.md) | Public reader · de-identified excerpt |
 
 ## B.2 Limits of the documented record
+
+**Materials** · [Field Friday · participation board · p. 16 · PDF](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/public-submissions/invisible-invaders-field-friday-print-artifacts.pdf#page=16) · [Understanding Our Classmates · a child at lunch · p. 7 · PDF](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=7) · [Binary Literacy · notebook and message encoding · p. 4 · PDF](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=4)
 
 Identify who led, assisted or collaborated, and distinguish a proposed revision from a classroom event.
 
@@ -59,12 +68,15 @@ How does subject preparation relate to the examples of teaching practice?
 
 ## B.4 Reading scope
 
+**Materials** · [Sphero · Illuminating Events · PDF](https://drive.google.com/file/d/1TBjFjuVKbTV3-zR9sCHrr5wi3hI694u8/view)
+
 Which questions call for technical documentation, and which call for educational research?
 
 **Supporting artifacts**
 
-| Evidence | Artifact — opens the file | Format | Edition / access |
+| Evidence | Materials and classroom context | Format | Edition / access |
 |:--|:--|:--|:--|
+| Material | <a href="https://drive.google.com/file/d/1TBjFjuVKbTV3-zR9sCHrr5wi3hI694u8/view">Sphero · Illuminating Events</a> | PDF | Planning slides |
 | 30 | [Sphero — light sensors and event-driven programming — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-sphero-class-review.md#t-001351) | Transcript excerpt (.md) | Public reader · de-identified excerpt |
 | 32 | [Sphero — JavaScript functions and parameters — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260508-grade-5-javascript-functions-parameters.md#t-000000) | Transcript excerpt (.md) | Public reader · de-identified excerpt |
 
@@ -76,13 +88,13 @@ Page numbers below refer to the printed portfolio. “Related” identifies supp
 |:--|:--|:--|:--|:--|
 | <a id="item-1"></a>**1** | [Binary Literacy · unit design and closing prompt.docx](https://drive.google.com/file/d/1UflJ3ktgV3snaQuf9f1Yh7LBCeviMw4g/view)| Word (.docx) | 30 | The four-day design connects physical bits, Python and message encoding. In the proposed revision, learners find 13 in different ways while the five fixed weights give only one pattern, 01101. |
 | <a id="item-28"></a>**28** | [Understanding Our Classmates — Everyone Has a Story.pdf · p. 4](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=4)<br>[Understanding Our Classmates — Everyone Has a Story.pdf · p. 6](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=6) | PDF | 30 | The planned EQUITAS lesson invites several readings of the same fictional situation. The exit task offers opportunities to draw, speak or write without having to disclose a personal experience. |
-| <a id="item-30"></a>**30** | [Sphero — light sensors and event-driven programming — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-sphero-class-review.md#t-001351) | Transcript excerpt (.md) | Related | The cooperating teacher demonstrated a threshold with a display and sound. The author asked why an event was needed and connected the class discussion of sensing to the instructions that run. |
-| <a id="item-31"></a>**31** | [Sphero — square debugging and collision events — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260313-grade-5-sphero-events-and-minecraft.md#t-001443) | Transcript excerpt (.md) | 30 | After co-teaching square-path debugging, the author introduced collision events. A colleague’s observation about a robot waiting for contact prompted a distinction between starting movement and triggering a response. |
-| <a id="item-32"></a>**32** | [Sphero — JavaScript functions and parameters — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260508-grade-5-javascript-functions-parameters.md#t-000000) | Transcript excerpt (.md) | Related | The author led a comparison of scrolling and spoken messages. The proposed follow-up distinguishes a parameter in the definition from an argument supplied in a call. |
 | <a id="item-35"></a>**35** | [Invisible Invaders · facilitation guide.md](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/assignments/03-camp-unit-plan/invisible-invaders-camp-operations-guide.md#daily-youth-informed-facilitation-pattern) | Markdown document (.md) | 30 | The co-planned camp paired a visible agenda and starting example with thinking time, movement choices and several ways to respond. The routines give participants a route into the investigation after observing. |
 | <a id="item-46"></a>**46** | Student teaching · first placement evaluation (CPAST) (private evaluator exhibit; use the adviser-shared portfolio)<br>Access required | Protected file · format unverified | 30 | This private program exhibit provides a starting point for reflecting on growth between placements. Only authorized reviewers can consult the evaluation. |
 | <a id="item-47"></a>**47** | Student teaching · second placement evaluation (CPAST) (private evaluator exhibit; use the adviser-shared portfolio)<br>Access required | Protected file · format unverified | 30 | The second placement evaluation gives authorized readers a point of comparison with the first placement. |
 | <a id="item-48"></a>**48** | Computer science · content preparation worksheet (private evaluator exhibit; use the adviser-shared portfolio)<br>Access required | Protected file · format unverified | 30 | The worksheet concerns preparation in the discipline. It serves a different purpose from the classroom examples that show how a computing concept was taught. |
+| <a id="item-30"></a>**30** | [Sphero — light sensors and event-driven programming — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-sphero-class-review.md#t-001351) | Transcript excerpt (.md) | Related | The cooperating teacher demonstrated a threshold with a display and sound. The author asked why an event was needed and connected the class discussion of sensing to the instructions that run. |
+| <a id="item-31"></a>**31** | [Sphero — square debugging and collision events — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260313-grade-5-sphero-events-and-minecraft.md#t-001443) | Transcript excerpt (.md) | 30 | After co-teaching square-path debugging, the author introduced collision events. A colleague’s observation about a robot waiting for contact prompted a distinction between starting movement and triggering a response. |
+| <a id="item-32"></a>**32** | [Sphero — JavaScript functions and parameters — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260508-grade-5-javascript-functions-parameters.md#t-000000) | Transcript excerpt (.md) | Related | The author led a comparison of scrolling and spoken messages. The proposed follow-up distinguishes a parameter in the definition from an argument supplied in a call. |
 
 ## Supplementary academic work
 

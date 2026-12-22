@@ -8,6 +8,7 @@ def urls_in(path):
 
 def check(root=Path('.'), site=Path('docs')):
     all_links=set()
+    previews=set()
     for key, pieces, total, refs, courses in [('CS',10,55,23,13),('OT3',5,48,7,16)]:
         directory=site/key.lower()
         data=json.loads((directory/'evidence.json').read_text(encoding='utf-8'))
@@ -16,6 +17,13 @@ def check(root=Path('.'), site=Path('docs')):
         src={s['url'] for s in sources}
         assert len(src)==len(sources)
         for s in sources:
+            if s.get('preview'):
+                name=s['preview']
+                assert re.fullmatch(r'[0-9a-f]+[.]webp',name)
+                image=site/'assets/previews'/name
+                with image.open('rb') as preview:
+                    assert preview.read(12)[8:]==b'WEBP', name
+                previews.add(image)
             u=urlsplit(s['url'])
             assert u.scheme=='https' and u.hostname and not u.username and not u.password
             assert not re.search(r'/(?:tree|folders|edit)(?:/|$)',u.path), u.path
@@ -42,6 +50,13 @@ def check(root=Path('.'), site=Path('docs')):
             assert all(sources[i]['url'].endswith('export?format=pdf#page=9') for i in records[49]['links'])
         for s in data['sections']:
             for entry in [s]+s['parts']:
+                slides=entry.get('display',[])
+                if entry is s or entry['links'] or s['id'] in data['primary']:
+                    assert set(slides)<=set(entry['links']), s['id']
+                    assert len({sources[i]['preview'] for i in slides})>=2, s['id']
+                    assert all(sources[i].get('role')!='context' for i in slides), s['id']
+                else:
+                    assert not slides
                 for route in entry.get('related',{}).values():
                     head,_,tail=route.partition('/')
                     assert head in ids, route
@@ -58,6 +73,12 @@ def check(root=Path('.'), site=Path('docs')):
             assert entry['sections']==[s['id'] for s in data['sections'] if entry['id'] in s['numbers']]
             if key == 'OT3':
                 assert entry['links'] and len(entry['links'])==len(set(entry['links']))
+            # OT3 39 is the institutional program listing. All other public
+            # entries must open with a visual artifact, including discussions.
+            if entry['links'] and not (key=='OT3' and entry['id']==39):
+                lead=sources[entry['links'][0]]
+                assert lead.get('preview') and lead.get('role')!='context', (key,entry['id'])
+                assert lead['format'] not in ('MD','TXT','TEX'), (key,entry['id'])
             assert entry['note'].strip()
         for s in data['sections']:
             assert set(s['numbers'])<=numbers
@@ -85,6 +106,8 @@ def check(root=Path('.'), site=Path('docs')):
         assert covered==set(range(len(sources)))
         public=sum(bool(r['links']) for r in data['records'])
         print(key,len(ids),'sections,',public,'of',total,'numbered entries with reader links,',len(src),'destinations')
+    assert previews==set((site/'assets/previews').glob('*.webp'))
+    print(len(previews),'unique source previews')
     for f in (root/'Artifacts').rglob('*'):
         if f.is_file():
             assert any(unquote(urlsplit(u).path).endswith('/'+f.relative_to(root).as_posix()) for u in all_links), f

@@ -2,6 +2,8 @@
 
 # References
 
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#References">Play the materials</a> · 3 previews
+
 The linked titles open the cited academic works or their publisher records. Access to a full article can depend on a library subscription. The [exhibits](Exhibits.md) connect classroom materials with the decisions discussed in the portfolio.
 
 ## Page 20

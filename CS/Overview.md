@@ -2,6 +2,10 @@
 
 # Portfolio Overview
 
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Overview">Play the materials</a> · 3 previews
+
+[Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7)
+
 As my third graders moved from a square to a maze, I could see the path each robot took. To understand a turn I had to hear what the learner expected. The Puzzle Plan is my framework for bringing a learner’s perspective, the task and the learning environment into the same decision.
 
 Use the [contents](README.md) to follow the paper in order or jump to [the numbered exhibits](Exhibits.md). The [other portfolio](../OT3/README.md) revisits some of the same lessons through a different teaching question.
@@ -14,6 +18,7 @@ Which decisions become possible when a learner adds context to a piece of work?
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
+| Material | <a href="https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7">Portfolio strategy · The Puzzle Plan framework · p. 7</a> | PDF | Open the source shown in the player. |
 | 50 | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | Markdown document (.md) | Published strategy |
 
 ## Academic pathways
@@ -28,6 +33,8 @@ How do computer science and inclusive teaching inform the same lesson?
 | 50 | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | Markdown document (.md) | Published strategy |
 
 ## Integrated academic approach
+
+**Materials** · [Understanding Our Classmates · a child at lunch · p. 7 · PDF](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=7) · [EQUITAS classmates lesson · three-point rubric · p. 2 · PDF](https://drive.google.com/file/d/1YdeD_F4gBeLnToUaSIqyZrE0JDNArMhA/view#page=2)
 
 Follow a question from a research plan to a classroom exchange and a change in instruction.
 
@@ -65,6 +72,7 @@ How does the digital teaching portfolio revisit the same activities through the 
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
+| Material | <a href="https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=8">Portfolio strategy · the two portfolios · p. 8</a> | PDF | Open the source shown in the player. |
 | 50 | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | Markdown document (.md) | Published strategy |
 
 ## Artifact index

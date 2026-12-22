@@ -46,14 +46,84 @@ function reuse(d,i){
  });
  return links.length?'<details class="reuse"><summary>Also used in '+links.length+(links.length===1?' section':' sections')+'</summary><div>'+links.join('')+'</div></details>':'';
 }
-function file(d,i){
- const f=d.sources[i],loc=locator(f.url),format=f.format==='TEX'?'LaTeX':f.format;
- const thumb=d.portfolio==='OT3'&&f.format==='JPG'&&f.url.startsWith('https://raw.githubusercontent.com/')?'<img src="'+esc(f.url)+'" loading="lazy" alt="" style="display:block;max-height:110px;max-width:100%;margin-bottom:.6em">':'';
- const txt=f.title.replace(/ · (?:p\. |lines? )\d+[–\d]*$/,'');
- const showLocator=loc&&!(d.portfolio==='OT3'&&(txt.endsWith(' · L'+loc.slice(3))||txt.endsWith(' · slide '+loc.slice(3))));
- return '<a data-source="'+i+'" class="file" href="'+esc(f.url)+'" target="_blank" rel="noopener noreferrer"><span class="format">'+esc(format)+'</span><span>'+thumb+esc(txt)+(showLocator?' <b>'+esc(loc)+'</b>':'')+'</span><span class="out" aria-label="opens in new tab">↗</span></a>';
+const preview=f=>base+'assets/previews/'+f.preview;
+const context=f=>f.role==='context'||/\/transcripts?\/|classroom-transcripts/i.test(f.url);
+const kind=f=>f.format==='TEX'?'LaTeX':f.format;
+function thumbnail(f){
+ if(f.preview)return '<img class="mini" loading="lazy" decoding="async" src="'+preview(f)+'" alt="">';
+ const mark=context(f)?'recording':f.format==='Web'?'web':'text';
+ const graphic=mark==='recording'?'<path d="M3 19v6m4-11v16m4-23v30m4-25v20m4-15v10m4-15v20m4-28v36m4-29v22m4-18v14m4-12v10"/>':mark==='web'?'<circle cx="21" cy="22" r="15"/><ellipse cx="21" cy="22" rx="7" ry="15"/><path d="M6 22h30M10 12h22M10 32h22"/>':'<path d="M9 4h17l7 7v29H9zM25 4v9h8M14 19h14M14 25h14M14 31h9"/>';
+ return '<span class="mini symbol '+mark+'" aria-hidden="true"><svg width="36" height="40" viewBox="0 0 42 44" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">'+graphic+'</svg></span>';
 }
-function files(d,arr){return '<div class="files">'+uniq(arr).map(i=>'<div class="source-entry">'+file(d,i)+reuse(d,i)+'</div>').join('')+'</div>'}
+function file(d,i){
+ const f=d.sources[i],loc=locator(f.url);
+ const txt=f.title.replace(/ · (?:p\. |lines? )\d+[–\d]*$/,'');
+ const show=loc&&!txt.endsWith(' · L'+loc.slice(3))&&!txt.endsWith(' · slide '+loc.slice(3));
+ const detail=f.detail|| (context(f)?'Transcript excerpt':'');
+ return '<a data-source="'+i+'" class="file" href="'+esc(f.url)+'" target="_blank" rel="noopener noreferrer">'+thumbnail(f)+'<span class="filecopy"><span class="file-meta"><span class="format">'+esc(kind(f))+'</span>'+(show?'<b>'+esc(loc)+'</b>':'')+'</span>'+esc(txt)+(detail?'<small>'+esc(detail)+'</small>':'')+'</span><span class="out" aria-label="opens in new tab">↗</span></a>';
+}
+function files(d,arr){
+ const rows=uniq(arr),extra=rows.filter(i=>context(d.sources[i]));
+ const card=i=>'<div class="source-entry">'+file(d,i)+reuse(d,i)+'</div>';
+ const work=rows.filter(i=>!extra.includes(i));
+ return '<div class="files">'+work.map(card).join('')+(extra.length?'<details class="exchanges"><summary>Classroom context · transcript excerpts ('+extra.length+')</summary>'+extra.map(card).join('')+'</details>':'')+'</div>';
+}
+// The player uses the original source links. A slide is a page or photograph, never simulated footage.
+let stopShow=null;
+function player(d,entry,heading){
+ const ids=entry.display||[];
+ if(!ids.length)return '';
+ const frames=ids.map((i,j)=>{
+  const f=d.sources[i],loc=locator(f.url),clip=f.format==='MP4';
+  const media=clip?'<video muted controls preload="none" playsinline poster="'+preview(f)+'" src="'+esc(f.url)+'" aria-label="'+esc(f.title)+'"></video>':'<a class="frame-link" href="'+esc(f.url)+'" target="_blank" rel="noopener noreferrer"><img alt="'+esc(f.title)+'" '+(j?'loading="lazy" ':'')+'src="'+preview(f)+'"></a>';
+  return '<div class="frame"'+(j?' hidden':'')+'>'+media+'<a class="caption" href="'+esc(f.url)+'" target="_blank" rel="noopener noreferrer"><span>'+esc(f.title.replace(/ · p\. \d+$/,''))+(f.detail?'<small>'+esc(f.detail)+'</small>':'')+'</span><strong>'+esc(clip?'Silent clip':kind(f))+(loc?' · '+esc(loc):'')+' ↗</strong></a></div>';
+ });
+ const controls='<div class="playbar"><button type="button" data-play aria-pressed="false" aria-label="Play slides"><span aria-hidden="true">▶</span> Play</button><button type="button" data-advance="-1" aria-label="Previous material">←</button><span class="counter" aria-live="polite">1 / '+ids.length+'</span><button type="button" data-advance="1" aria-label="Next material">→</button></div>';
+ return '<figure class="viewer" role="group" aria-roledescription="carousel" aria-label="'+esc(heading)+' · interactive materials">'+frames.join('')+controls+'</figure>';
+}
+function setupPlayers(){
+ for(const root of main.querySelectorAll('.viewer')){
+  const frames=[...root.querySelectorAll('.frame')],play=root.querySelector('[data-play]'),counter=root.querySelector('.counter');
+  let index=0,timer=0,playing=false;
+  const pause=()=>{
+   clearTimeout(timer);playing=false;
+   root.querySelectorAll('video').forEach(v=>v.pause());
+   play.setAttribute('aria-pressed','false');play.setAttribute('aria-label','Play slides');
+   play.innerHTML='<span aria-hidden="true">▶</span> Play';
+   if(stopShow===pause)stopShow=null;
+  };
+  const show=n=>{
+   frames[index].querySelector('video')?.pause();
+   frames[index].hidden=true;index=(n+frames.length)%frames.length;
+   frames[index].hidden=false;counter.textContent=(index+1)+' / '+frames.length;
+  };
+  const advance=()=>{
+   if(!playing)return;
+   const next=()=>{if(!playing)return;if(index===frames.length-1){pause();return}show(index+1);advance()};
+   const video=frames[index].querySelector('video');
+   if(video){video.onended=next;video.play().catch(pause)}
+   else timer=setTimeout(next,5200);
+  };
+  play.onclick=()=>{
+   if(playing){pause();return}
+   stopShow?.();stopShow=pause;playing=true;
+   if(index===frames.length-1)show(0);
+   play.setAttribute('aria-pressed','true');play.setAttribute('aria-label','Pause slides');
+   play.innerHTML='<span aria-hidden="true">Ⅱ</span> Pause';advance();
+  };
+  for(const b of root.querySelectorAll('[data-advance]'))b.onclick=()=>{pause();show(index+Number(b.dataset.advance))};
+  root.onkeydown=e=>{
+   if(e.target.localName==='video')return;
+   if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();pause();show(index+(e.key==='ArrowRight'?1:-1))}
+   if(e.key==='Escape')pause();
+  };
+  for(const v of root.querySelectorAll('video')){
+   v.onplay=()=>{if(stopShow!==pause)stopShow?.();stopShow=pause};
+   v.onpause=()=>{if(playing&&!v.ended&&v===frames[index].querySelector('video'))pause()};
+  }
+ }
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stopShow?.()});
 function related(entry){
  if(!entry.related)return '';
  const pills=Object.entries(entry.related).map(([name,route])=>'<a class="pill" href="#'+esc(route)+'">'+esc(name)+'</a>');
@@ -109,7 +179,7 @@ function bindPhoto(){
 }
 function chapterCard(p){
  const id=p.id;
- return '<a class="card b'+p.branches[0]+'" href="#'+id+'"><div class="row">'+chapter(id)+'<span class="sr">'+tag(id)+'</span><span class="meta">'+pgs(p.folio)+'</span>'+arrow+'</div><h3>'+esc(p.title)+'</h3><p>'+esc(p.lesson)+'</p><div class="tags">'+p.branches.map(i=>'<span>B'+i+' · '+short[i-1]+'</span>').join('')+'</div></a>';
+ return '<a class="card b'+p.branches[0]+'" href="#'+id+'"><div class="row">'+chapter(id)+'<span class="sr">'+tag(id)+'</span><span class="meta">'+pgs(p.folio)+'</span>'+arrow+'</div>'+(p.display?'<img class="card-image" src="'+preview(doc.sources[p.display[0]])+'" alt="" loading="lazy">':'')+'<h3>'+esc(p.title)+'</h3><p>'+esc(p.lesson)+'</p><div class="tags">'+p.branches.map(i=>'<span>B'+i+' · '+short[i-1]+'</span>').join('')+'</div></a>';
 }
 function front(d){
  return '<section class="supplement">'+intro('Read alongside the manuscript','From vision to exhibits','Open the introduction, supporting work, scholarship and course guide in their printed order.')+'<div class="list">'+d.sections.filter(s=>!d.primary.includes(s.id)).map(s=>'<a href="#'+s.id+'"><span class="meta">'+pgs(s.folio)+'</span><strong>'+esc(s.title)+'</strong>'+arrow+'</a>').join('')+'</div></section>';
@@ -137,7 +207,7 @@ function gallery(d,p){
  }).join('')+'</div></section>';
 }
 function record(d,r,summary=false){
- return '<article class="record"><div class="n"><a title="Link to this entry" href="'+goto(d,'item-'+r.id)+'">#'+r.id+'</a></div><div><div class="meta">'+esc(label(d))+(r.pages.length?' · '+(r.pages.length>1?'pp. ':'p. ')+esc(r.pages.join(', ')):'')+'</div><h3>'+esc(r.title)+'</h3>'+(r.guide_pages?'<small>Classroom evidence guide · p. '+esc(r.guide_pages.join(', '))+'</small>':'')+(r.status||r.edition?'<span class="flag">'+esc(r.status||r.edition)+'</span>':'')+'<p>'+esc(r.note)+'</p><div class="pills">'+r.sections.map(id=>pill(d,id)).join('')+'</div></div>'+(summary?'':files(d,r.links))+'</article>';
+ return '<article class="record"><div class="n"><a title="Link to this entry" href="'+goto(d,'item-'+r.id)+'">#'+r.id+'</a></div><div><div class="meta">'+esc(label(d))+(r.pages.length?' · '+(r.pages.length>1?'pp. ':'p. ')+esc(r.pages.join(', ')):'')+'</div><h3>'+esc(r.title)+'</h3>'+(r.guide_pages?'<small>Classroom evidence guide · p. '+esc(r.guide_pages.join(', '))+'</small>':'')+(r.status||r.edition?'<span class="flag">'+esc(r.status||r.edition)+'</span>':'')+'<p>'+esc(r.note)+'</p>'+(r.scope?'<small class="source-scope">'+esc(r.scope)+'</small>':'')+'<div class="pills">'+r.sections.map(id=>pill(d,id)).join('')+'</div></div>'+(summary?'':files(d,r.links))+'</article>';
 }
 function bySection(d,s){
  const seen=new Set();
@@ -150,27 +220,31 @@ function bySection(d,s){
  const parts=s.parts.filter(p=>p.prompt||p.numbers.length||p.links.length);
  if(parts.length)markup+='<div class="parts">'+parts.map((p,j)=>{
   p.links.forEach(i=>seen.add(i));
-  return '<article id="part-'+(j+1)+'"><div>'+(p.aliases||[]).map(n=>'<span id="ref-'+n+'"></span>').join('')+'<h3><a href="#'+s.id+'/part-'+(j+1)+'">'+esc(p.h)+'</a></h3>'+(p.prompt?'<p>'+esc(p.prompt)+'</p>':'')+related(p)+'<div class="pills">'+p.numbers.map(n=>'<a class="pill" href="#item-'+n+'">#'+n+'</a>').join('')+'</div></div>'+files(d,p.links)+'</article>';
+  const heading='<h3><a href="#'+s.id+'/part-'+(j+1)+'">'+esc(p.h)+'</a></h3>';
+  const numbers=p.numbers.length?'<div class="pills">'+p.numbers.map(n=>'<a class="pill" href="#item-'+n+'">#'+n+'</a>').join('')+'</div>':'';
+  const display=player(d,p,p.h);
+  const scope=p.numbers.map(n=>byNumber(d,n)).filter(r=>r?.status).map(r=>'<p class="restricted">'+esc(r.title)+' · '+esc(r.status)+'</p>').join('');
+  return '<article id="part-'+(j+1)+'"><div>'+(p.aliases||[]).map(n=>'<span id="ref-'+n+'"></span>').join('')+heading+numbers+display+(p.prompt?'<p>'+esc(p.prompt)+'</p>':'')+related(p)+'</div>'+(p.links.length?files(d,p.links):'<div>'+scope+'<small>Private review only. No public preview.</small></div>')+'</article>';
  }).join('')+'</div>';
  const more=s.links.filter(i=>!seen.has(i));
- return markup+(more.length?'<h3 class="extra">'+(seen.size?'Additional materials':'Files and passages')+'</h3><div class="more">'+files(d,more)+'</div>':'');
+ return markup+(more.length?'<h3 class="extra">'+(more.every(i=>context(d.sources[i]))?'Classroom context':seen.size?'Additional materials':'Files and passages')+'</h3><div class="more">'+files(d,more)+'</div>':'');
 }
 function chapterView(s){
  const d=doc,idx=d.sections.indexOf(s),next=d.sections[idx+1],prev=d.sections[idx-1],primary=d.primary.includes(s.id);
  const meta=[primary?tag(s.id):'',pgs(s.folio)].filter(Boolean).join('   /   ');
  const records=uniq(s.numbers).map(n=>byNumber(d,n));
  const nav='<nav class="pager" aria-label="Section pagination"><a href="#'+(prev?prev.id:'start')+'">← '+esc(prev?prev.title:'Portfolio')+'</a>'+link(next?'#'+next.id:'#start',next?next.title:'Back to portfolio','quiet')+'</nav>';
- main.innerHTML=crumbs(d,tag(s.id))+'<section class="lead">'+title(meta)+'<h1>'+esc(s.title)+'</h1><div class="pills">'+s.branches.map(n=>'<a href="'+base+'#B'+n+'" class="pill">B'+n+' · '+esc(short[n-1])+'</a>').join('')+'</div>'+related(s)+'</section>'+
- (s.lesson?'<section class="story"><div>'+title(s.lesson)+'<h2>'+esc(s.question)+'</h2>'+link('#'+s.id+'/materials','Jump to evidence','quiet')+'</div><div>'+s.paragraphs.map(t=>'<p>'+esc(t)+'</p>').join('')+'</div></section>':'')+
- (s.id==='P4'?'<div id="binary" class="activity"><div>'+title('Binary Literacy · unit design')+'<h2>One pattern, several ways to find it</h2><p>Make thirteen by switching on eight, four and one. Now work backwards from thirty-one. Which two positions will you turn off? The sequence of choices can change while the final pattern stays the same.</p></div>'+quiz(true)+'</div>':'')+
+ main.innerHTML=crumbs(d,tag(s.id))+'<section class="lead showcase"><div>'+title(meta)+'<h1>'+esc(s.title)+'</h1><div class="pills">'+s.branches.map(n=>'<a href="'+base+'#B'+n+'" class="pill">B'+n+' · '+esc(short[n-1])+'</a>').join('')+'</div>'+related(s)+(s.lesson?'<div class="focus">'+title(s.lesson)+'<h2>'+esc(s.question)+'</h2></div>':'')+link('#'+s.id+'/materials','Explore the materials','quiet')+'</div>'+player(d,s,s.title)+'</section>'+
+ (s.lesson?'<section class="reading-note">'+s.paragraphs.map(t=>'<p>'+esc(t)+'</p>').join('')+(s.guide?'<small>'+esc(s.guide)+'</small>':'')+'</section>':'')+
  (['P3','P7','P8'].includes(s.id)?gallery(d,s):'')+
- '<section id="materials">'+intro('The evidence',s.id==='Courses'?'Course guide':s.id==='References'?(cs?'Academic works and classroom evidence':'Works and reader editions'):'Read the source material','File labels show the format. Numbers beginning with # correspond to the manuscript’s evidence footers. Files open in a new tab.')+bySection(d,s)+'</section>'+
- (records.length?'<details class="numbered"><summary>Numbered evidence and related readings ('+records.length+')</summary>'+records.map(r=>record(d,r,d.portfolio==='OT3')).join('')+'</details>':'')+
+ '<section id="materials">'+intro('The evidence',s.id==='Courses'?'Course guide':s.id==='References'?(cs?'Academic works and classroom evidence':'Works and reader editions'):'Explore the work','Play the sequence or step through it. Open any page or photograph for the original file. The numbers match the manuscript footers.')+bySection(d,s)+'</section>'+
+ (records.length?'<details class="numbered"><summary>Numbered evidence and related readings ('+records.length+')</summary>'+records.map(r=>record(d,r)).join('')+'</details>':'')+
+ (s.id==='P4'?'<div id="binary" class="activity"><div>'+title('Binary Literacy · unit design')+'<h2>One pattern, several ways to find it</h2><p>Make thirteen by switching on eight, four and one. Now work backwards from thirty-one. Which two positions will you turn off? The sequence of choices can change while the final pattern stays the same.</p></div>'+quiz(true)+'</div>':'')+
  (s.id==='2.3'?'<div id="binary" class="activity"><div>'+title('A.6 · Untaught unit design')+'<h2>One pattern, several ways to find it</h2><p>Make thirteen by switching on eight, four and one. Now work backwards from thirty-one. Which two positions will you turn off? The sequence of choices can change while the final pattern stays the same.</p></div>'+quiz(true)+'</div>':'')+
  (s.connection?'<aside class="connect">'+title('Connecting the pieces')+'<p>'+esc(s.connection)+'</p></aside>':'')+
  (['P7','P5','2.1'].includes(s.id)?'<div class="actions">'+link('../#first-turn','Compare bee routes and Minecraft predictions','quiet')+'</div>':'')+
  '<div class="actions">'+link(git+d.portfolio+'/'+s.id+'.md','Source notes on GitHub','quiet')+link('#library','Search all evidence','quiet')+'</div>'+nav;
- bindQuiz();
+ bindQuiz();setupPlayers();
 }
 
 function library(){
@@ -200,7 +274,7 @@ function library(){
     for(const r of d.records){
      if((s&&!r.sections.includes(s))||(pg&&![...r.pages,...(r.guide_pages||[])].includes(pg))||(format&&!r.links.some(i=>d.sources[i].format===format))||(mode==='scope'&&!r.status&&!(d.portfolio==='OT3'&&[19,28,39].includes(r.id))))continue;
      if(num!==null?num!==r.id:!match(entryText(r)+' '+r.links.map(i=>d.sources[i].title+' '+d.sources[i].format).join(' ')))continue;
-     rows.push(record(d,format?{...r,links:r.links.filter(i=>d.sources[i].format===format)}:r));
+     rows.push(record(d,r));
     }
    }else{
     for(const [i,f] of d.sources.entries()){
@@ -238,6 +312,7 @@ function hub(b=1){
  '<section class="reading" id="first-turn" tabindex="-1">'+title('A path across both portfolios')+'<h2>Who gets to explain the first turn?</h2><p>Start with the <a href="cs/#P7">bee route in P7</a>. A partner’s prediction makes direction visible before either learner runs a command. In <a href="ot3/#2.1">OT3 §2.1</a>, the class revisits the paper arrows after trying the screen puzzle. The <a href="cs/#P5">assessment tools in P5</a> take the comparison one step further. What question could a teacher ask to learn why a partner chose that particular move?</p>'+link('#library','Search both collections')+'</section>';
 }
 function render(initial=false){
+ stopShow?.();
  const path=location.hash.slice(1).split('?')[0], [id,sub]=path.split('/');
  if(id==='main'){main.focus();return}
  let focus=null;
@@ -258,7 +333,7 @@ function render(initial=false){
   chapterView(byId(doc,id));focus=sub;
   if(/^source-\d+$/.test(sub||'')){
    const target=main.querySelector('#materials [data-source="'+sub.slice(7)+'"]');
-   if(target)target.id=sub;
+   if(target){target.id=sub;const expandable=target.closest('details');if(expandable)expandable.open=true}
   }
  }else{
   dashboard();if(id==='chapters')focus='chapters';
@@ -269,12 +344,12 @@ function render(initial=false){
   const el=document.getElementById(focus);el.tabIndex=-1;el.focus({preventScroll:true});el.scrollIntoView();
  }else scrollTo(0,0);
 }
-Promise.all((home?['cs/','ot3/']:['']).map(p=>fetch(p+'evidence.json').then(r=>{if(!r.ok)throw Error('Evidence unavailable');return r.json()}))).then(all=>{
+Promise.all((home?['cs/','ot3/']:['']).map(p=>fetch(p+'evidence.json?v=work3').then(r=>{if(!r.ok)throw Error('Evidence unavailable');return r.json()}))).then(all=>{
  docs=all;doc=home?null:docs[0];
  docs.forEach(indexUses);
  render(true);
  // Keep search local and preserve open disclosures if the companion arrives later.
- if(!home)fetch('../'+(cs?'ot3':'cs')+'/evidence.json').then(r=>r.json()).then(other=>{
+ if(!home)fetch('../'+(cs?'ot3':'cs')+'/evidence.json?v=work3').then(r=>r.json()).then(other=>{
   indexUses(other);
   for(const el of main.querySelectorAll('.source-entry')){
    const old=el.querySelector('.reuse'),open=old?.open;

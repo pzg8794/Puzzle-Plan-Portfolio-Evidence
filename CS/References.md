@@ -2,6 +2,10 @@
 
 # References and classroom evidence guide
 
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#References">Play the materials</a> · 3 previews
+
+[When support takes over · p. 3 · PDF](https://github.com/pzg8794/ED452C-Learning_Assistant_Lesson-Final_Reflection/blob/e28a2f91e10aa84e865fe36284a6e492c3c38c4b/readers/ED452C-learning-assistant-lesson-final-reflection.pdf#page=3)
+
 The 23 academic references on pages 31–32 support the discussion. The [classroom evidence guide](#guide-1) on pages 33–34 brings together the work I discuss in the portfolio. [Supplementary materials](#additional) are available separately.
 
 ## Page 31
@@ -239,6 +243,10 @@ The Boise State record provides the article information. Access to the manuscrip
 ### Confidential teaching records
 
 Private classroom notes and feedback remain outside this public collection. Authorized reviewers can consult the assessments through the shared manuscript.
+
+## Related materials
+
+[Sphero · Maze Navigation · PDF](https://drive.google.com/file/d/1ynpVadN0MveGDMkdYWkTUjJhs7HmPStH/view) · [October 21 · measuring campaign results · PDF](https://drive.google.com/file/d/17OiwSWFhOjMIAI7rGhs-p1RwvfZFAuNU/view#page=3) · [Robot logic and conditional coding · PDF](https://drive.google.com/file/d/1K3BXHJwXN1Zn5UR8SgRTMXOgLNZV5wtS/view) · [Minecraft · startup checklist and route planning · p. 20 · PDF](https://drive.google.com/file/d/1ehlLUZwdryAxCAPGk4Ka4V1YgEmckgyz/view#page=20) · [Bee route and arrows · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/bee-route-direction-cards.jpg) · [Fitting the paper sail · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-assembly.jpg) · [Battery and dough contacts · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/squishy-circuits-battery.jpg) · [Crack the Code · planning slides · PDF](https://drive.google.com/file/d/1sH9GdDdqdrf-JxQwq_xvynbuPEh-Xtxs/view) · [Teacher checklist for AI-supported projects · PDF](https://drive.google.com/file/d/1vOBtdzsgIZS8AcGnePOk3YN5rGPmJghW/view) · [Basic Moves · Plan Before You Code · PDF](https://drive.google.com/file/d/1TIghhrXs6vJGDOHNOqCnhjbZnaUTzYTM/view#page=26) · [Code a Square · Farming Bots · PDF](https://drive.google.com/file/d/1cV589CQWunKF194aun5p9TRWDY1kXyCj/view) · [Sphero · Illuminating Events · PDF](https://drive.google.com/file/d/1TBjFjuVKbTV3-zR9sCHrr5wi3hI694u8/view) · [Sphero · event programming · PDF](https://drive.google.com/file/d/1NQduQbw2D3m88etVvkH6L-oOMTh4EXHo/view)
 
 ---
 

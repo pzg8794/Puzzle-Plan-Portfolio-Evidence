@@ -2,6 +2,10 @@
 
 # Bringing Digitally-rich Teaching Together
 
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Synthesis">Play the materials</a> · 4 previews
+
+[Particle movement · the group’s revised model · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/04-revised-model.jpg)
+
 **3 · Reconsidering the next lesson**
 
 [§3.1](#synthesis-1) · [§3.2](#synthesis-2) · [§3.3](#synthesis-3) · [§3.4](#synthesis-4)
@@ -16,17 +20,19 @@ The paper sail had fallen off once. As I offered my solution, what did I leave f
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| <a id="item-45"></a>45 | [LEGO sail cars · April 9 · L13–445](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md?plain=1#L13-L445) | MD | Edited transcript |
-| 45 | [LEGO sail cars · the request for a second part · April 9 · L185–193](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md?plain=1#L185-L193) | MD | Edited transcript |
 | 45 | [Fitting the paper sail](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-assembly.jpg) | JPG | April 9 assembly |
 | 45 | [Mast and chassis](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-mast.jpg) | JPG | April 9 assembly |
 | 45 | [Wheel arrangement](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-wheel-layout.jpg) | JPG | April 9 assembly |
 | <a id="item-46"></a>46 | [Why did redesign come last? · ED452C · L10–14](https://github.com/pzg8794/ED452C/blob/f82de3737aa307356d6812b570399c67dd8f19ef/discussions/session-04-discussion-post.md#L10-L14) | MD | ED452C · Session 4 |
 | <a id="item-21"></a>21 | [Hospital readmission analysis · revised report](https://drive.google.com/file/d/1RHLyW19uH10JMPUrm9DRNSsQjZ5JIsXt/view) | PDF | Revised report |
+| <a id="item-45"></a>45 | [LEGO sail cars · April 9 · L13–445](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md?plain=1#L13-L445) | MD | Edited transcript |
+| 45 | [LEGO sail cars · the request for a second part · April 9 · L185–193](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260409-grade-3-lego-sail-car-construction.md?plain=1#L185-L193) | MD | Edited transcript |
 
 <a id="synthesis-2"></a>
 
 ## 3.2 Whose idea gets a turn?
+
+**Materials** · [MagicSchool · mid-project decision · p. 4 · PDF](https://drive.google.com/file/d/16TKpaEh9E8jz7cVnxEVijagOhVdoxSf7/view#page=4) · [Teacher checklist for AI-supported projects · PDF](https://drive.google.com/file/d/1vOBtdzsgIZS8AcGnePOk3YN5rGPmJghW/view)
 
 Read with [A.3](Exhibits.md#exhibit-3) · [B.3](Scope.md#scope-3)
 
@@ -34,13 +40,15 @@ A child asked whether cheerleading counted as a topic. I said yes. Who gets to s
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| <a id="item-26"></a>26 | [MagicSchool · from brainstorming to cheerleading · April 8 · L33–131](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260408-grade-3-brainstorming-with-ai.md?plain=1#L33-L131) | MD | Edited transcript |
 | <a id="item-25"></a>25 | [MagicSchool · project planning questions · p. 3](https://drive.google.com/file/d/16TKpaEh9E8jz7cVnxEVijagOhVdoxSf7/view#page=3) | PDF | Project plan |
 | 25 | [MagicSchool · exit ticket · L37–47](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Instructional-Materials/classroom-implementation-materials.md?plain=1#L37-L47) | MD | Exit ticket |
+| <a id="item-26"></a>26 | [MagicSchool · from brainstorming to cheerleading · April 8 · L33–131](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260408-grade-3-brainstorming-with-ai.md?plain=1#L33-L131) | MD | Edited transcript |
 
 <a id="synthesis-3"></a>
 
 ## 3.3 What the campers asked us to change
+
+**Materials** · [Communication That Changes What Happens Next · p. 6 · PDF](https://github.com/pzg8794/EDE448-Module3-Journal/blob/4c5743d9ce9033cd5edad432ea35fa0f7b5db577/readers/EDE448-module-3-meaningful-communication-and-aac.pdf#page=6)
 
 Read with [A.5](Exhibits.md#exhibit-5) · [B.4](Scope.md#scope-4)
 
@@ -50,14 +58,16 @@ At Invisible Invaders, I thought equal turns at the microscope were fair. Camper
 |:--|:--|:--|:--|
 | Related | [Sand investigation guide](https://drive.google.com/file/d/1gn0-Nh0TenbAvxtAMLPp2irXRw3VcNHz/view) | PDF | Camp team |
 | Related | [Sand investigation · microscope display](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/03-microscope-view.jpg) | JPG | Camp photograph |
-| <a id="item-30"></a>30 | [Camp feedback · time for hands-on investigation](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-31-day6-youth-retrospective.md#1-more-time-and-more-hands-on-investigation)<br>[Camp feedback · sensory concerns](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-31-day6-youth-retrospective.md#2-sensory-feedback-about-the-fish-activity) | MD | Edited camp record |
 | 30 | [Invisible Invaders · post-camp revisions · p. 2](https://github.com/pzg8794/EDU486/blob/828e303c893b1801d356894d5094f9486cf956fc/public-submissions/invisible-invaders-post-camp-revision-addendum.pdf#page=2) | PDF | Camp team |
 | <a id="item-29"></a>29 | [Invisible Invaders · revised teaching framework · p. 3](https://github.com/pzg8794/EDU486/blob/828e303c893b1801d356894d5094f9486cf956fc/public-submissions/grounding-frameworks-part2.pdf#page=3) | PDF | Camp team |
 | <a id="item-31"></a>31 | [Communication plan · student video memo and day recap · L25–31](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/portfolio/portfolio-plan.md?plain=1#L25-L31) | MD | Source document |
+| <a id="item-30"></a>30 | [Camp feedback · time for hands-on investigation](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-31-day6-youth-retrospective.md#1-more-time-and-more-hands-on-investigation)<br>[Camp feedback · sensory concerns](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-31-day6-youth-retrospective.md#2-sensory-feedback-about-the-fish-activity) | MD | Edited camp record |
 
 <a id="synthesis-4"></a>
 
 ## 3.4 When a child changes the lesson
+
+**Materials** · [Crack the Code · planning slides · PDF](https://drive.google.com/file/d/1sH9GdDdqdrf-JxQwq_xvynbuPEh-Xtxs/view)
 
 Read with [A.5](Exhibits.md#exhibit-5) · [B.3](Scope.md#scope-3)
 
@@ -65,13 +75,15 @@ I remember needing time to find the words in English. With the beads, I was the 
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| <a id="item-40"></a>40 | [Bead patterns · April 17 · L121–205](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260417-grade-3-software-morse-code-loop-patterns-beads.md?plain=1#L121-L205) | MD | Edited transcript |
 | Related | [Particle movement · the group’s initial model](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/02-shared-model.jpg) | JPG | Camp photograph |
-| Related | [Revising the group’s model of particle movement](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-29-day4-model-policy-advocacy.md#2-evidence-to-action-model-revision) | MD | Edited camp record |
 | <a id="reading-29"></a>Related | [Invisible Invaders · revising a model · p. 6](https://github.com/pzg8794/EDE477-Science_Major_Project-Journal/blob/1fde0090776b4bd8c637b054a843040682ca0980/readers/EDE477-science-major-project-invisible-invaders.pdf#page=6) | PDF | Related work |
 | <a id="reading-28"></a>Related | [Dignity, consent and neurodiversity · camp showcase and feedback · p. 4](https://github.com/pzg8794/EDE448-Module2_Journal/blob/ecd8413c3fd9a8198aa549b4fd93bc48609c44a2/readers/EDE448-module-2-dignity-consent-and-neurodiversity.pdf#page=4) | PDF | Related work |
+| <a id="item-40"></a>40 | [Bead patterns · April 17 · L121–205](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/087e7510d5b3987b4cdbf599831ba3cd409bbbc6/Artifacts/Classroom-Transcripts/260417-grade-3-software-morse-code-loop-patterns-beads.md?plain=1#L121-L205) | MD | Edited transcript |
+| Related | [Revising the group’s model of particle movement](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-29-day4-model-policy-advocacy.md#2-evidence-to-action-model-revision) | MD | Edited camp record |
 
 ### Further reading
+
+**Materials** · [Sphero · Illuminating Events · PDF](https://drive.google.com/file/d/1TBjFjuVKbTV3-zR9sCHrr5wi3hI694u8/view)
 
 These related works have their numbered citations elsewhere in the portfolio.
 

@@ -2,9 +2,15 @@
 
 # Bringing the pieces together
 
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Synthesis">Play the materials</a> · 4 previews
+
+[Bee route and arrows · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/bee-route-direction-cards.jpg) · [Sand investigation · microscope display · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/03-microscope-view.jpg) · [Fitting the paper sail · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-assembly.jpg) · [Teacher checklist for AI-supported projects · PDF](https://drive.google.com/file/d/1vOBtdzsgIZS8AcGnePOk3YN5rGPmJghW/view)
+
 At Invisible Invaders, young people asked for more time at the microscope. Our team proposed fewer activities. The next question for me is who would get to choose what to investigate with that time. A request from a learner can change how I plan, what I count as evidence and how I share responsibility for the next lesson.
 
 ## Learner identity · P1 and P2
+
+**Materials** · [Sphero · Maze Navigation · PDF](https://drive.google.com/file/d/1ynpVadN0MveGDMkdYWkTUjJhs7HmPStH/view) · [October 21 · measuring campaign results · PDF](https://drive.google.com/file/d/17OiwSWFhOjMIAI7rGhs-p1RwvfZFAuNU/view#page=3) · [Understanding Our Classmates · a child at lunch · p. 7 · PDF](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=7)
 
 A question about speed followed a request for more seconds. In the Nike discussion, students saw barriers to participation alongside a message of unity. Which possibilities did my first reading leave out?
 
@@ -18,6 +24,8 @@ A question about speed followed a request for more seconds. In the Nike discussi
 - [Nike · discussion of stereotypes · MD](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/2026-10-21-nike-inclusion-campaign.md#t-002520)
 
 ## Technical inquiry · P3 and P4
+
+**Materials** · [Sphero · Illuminating Events · PDF](https://drive.google.com/file/d/1TBjFjuVKbTV3-zR9sCHrr5wi3hI694u8/view) · [Binary Literacy · notebook and message encoding · p. 4 · PDF](https://docs.google.com/document/d/1HQ-Qe60ZSL7G1zq-WXRDM1DUHxgHJpgL/export?format=pdf#page=4)
 
 A camper pointed out a gap in the group’s model. In JavaScript and in my Binary Literacy design, I found gaps in my own explanations. What can a learner trace or test that would help us revise an explanation together?
 
@@ -40,6 +48,8 @@ What might I miss by grading a program or a slide before hearing each partner’
 
 ## Professional practice · P7 and P8
 
+**Materials** · [Airplane and power pack · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/squishy-circuits-airplane.jpg)
+
 A teammate can question a turn without taking the arrows. A helper can point to the guide without repairing the car. Which decisions still belong to the learner once I step in?
 
 [P7 · Pedagogy](P7.md) · [P8 · Communication and Collaboration](P8.md)
@@ -54,6 +64,8 @@ A teammate can question a turn without taking the arrows. A helper can point to 
 
 ## Commitments · P9 and P10
 
+**Materials** · [Crack the Code · planning slides · PDF](https://drive.google.com/file/d/1sH9GdDdqdrf-JxQwq_xvynbuPEh-Xtxs/view) · [MagicSchool · mid-project decision · PDF](https://drive.google.com/file/d/16TKpaEh9E8jz7cVnxEVijagOhVdoxSf7/view#page=4)
+
 I kept demonstrating a pattern after a child had identified the repeat. Later in this portfolio I reconsider a reward for finishing first. How did each decision affect who could pursue a question of their own?
 
 [P9 · Reflection and Professional Growth](P9.md) · [P10 · Advocacy and Ethical Leadership](P10.md)
@@ -65,6 +77,8 @@ I kept demonstrating a pattern after a child had identified the repeat. Later in
 - <a id="item-41"></a>41 · [Youth retrospective · MD](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/transcripts/camp-clean/2026-07-31-day6-youth-retrospective.md)
 
 ## Figure 13.1 · Feedback changes the next opportunity
+
+**Materials** · [Particle movement · the group’s revised model · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/04-revised-model.jpg)
 
 At camp, young people asked for another look through the microscope. Follow that request from the retrospective to our proposed schedule. Who gets to decide what to investigate with the extra time?
 

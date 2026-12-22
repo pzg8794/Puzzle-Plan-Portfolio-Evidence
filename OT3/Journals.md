@@ -2,7 +2,13 @@
 
 # Academic Journals
 
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Journals">Play the materials</a> · 4 previews
+
+[Digital teaching reflection · concept map · PDF](https://github.com/pzg8794/EDE484A-Final-Reflection-Concept-Map/blob/1c8713ab83c0093f8632183eb1193cd3dbf4652d/readers/EDE484A-final-reflection-concept-map.pdf)
+
 ## Who gets to speak?
+
+**Materials** · [Digitally-Rich Teaching as a Justice-Centered Puzzle · December 4, 2025 · p. 2 · PDF](https://github.com/pzg8794/EDE484A-Final-Reflection-Journal/blob/28bdcd916eaef0ee55631e22296dd62a56551c00/readers/EDE484A-final-reflection-journal.pdf#page=2)
 
 I began with voice and access.
 
@@ -30,6 +36,8 @@ In November I connected equity with my responsibility as a teacher. In December 
 | 8 | [Digitally-Rich Teaching as a Justice-Centered Puzzle · anonymous posting · p. 3](https://github.com/pzg8794/EDE484A-Final-Reflection-Journal/blob/28bdcd916eaef0ee55631e22296dd62a56551c00/readers/EDE484A-final-reflection-journal.pdf#page=3) | PDF | Reader excerpt |
 
 ## Whose experience is missing?
+
+**Materials** · [CRISP in Practice: Data, Equity, and Computational Thinking · PDF](https://github.com/pzg8794/EDE498B-Data-Inquiry-Reflective-Journal/blob/37d29b0b760473fc6ff254d4d6cfc2704cd9d77b/readers/EDE498B-data-inquiry-reflective-journal.pdf)
 
 Read the data inquiry alongside the group comparisons in §2.4.
 

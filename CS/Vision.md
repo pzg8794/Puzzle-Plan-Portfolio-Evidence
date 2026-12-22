@@ -2,9 +2,13 @@
 
 # An Integrated Educational Vision
 
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Vision">Play the materials</a> · 3 previews
+
 I developed EQUITAS (Equity-Quantified Integrated Trauma-Aware Systems) to study fairness in medical artificial intelligence. In a lesson I designed about classmates, I brought that question closer to home. What can a child tell from seeing someone sit alone, and what would they need to ask?
 
 ## Six educational branches
+
+**Materials** · [Portfolio strategy · Educational preparation and planning · p. 3 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=3)
 
 The six strategy pieces describe how I organize my work. The branches identify what I am learning to notice as a teacher.
 
@@ -28,12 +32,15 @@ The six strategy pieces describe how I organize my work. The branches identify w
 
 ## The learner’s explanation
 
+**Materials** · [Code a Square · Farming Bots · PDF](https://drive.google.com/file/d/1cV589CQWunKF194aun5p9TRWDY1kXyCj/view) · [Sphero · Maze Navigation · PDF](https://drive.google.com/file/d/1ynpVadN0MveGDMkdYWkTUjJhs7HmPStH/view)
+
 What could a conversation about a finished program reveal that its output leaves out?
 
 **Supporting artifacts**
 
-| Evidence | Artifact — opens the file | Format | Edition / access |
+| Evidence | Materials and classroom context | Format | Edition / access |
 |:--|:--|:--|:--|
+| Material | <a href="https://drive.google.com/file/d/1cV589CQWunKF194aun5p9TRWDY1kXyCj/view">Code a Square · Farming Bots</a> | PDF | Planning slides |
 | 37 | [Sphero — pairing, aiming and square-path loops — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260227-grade-3-sphero-loops.md) | Markdown excerpt (.md) | Original classroom transcript · restricted |
 | 38 | [Sphero — moving from square paths to mazes — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-square-maze.md) | Markdown excerpt (.md) | Original classroom transcript · restricted |
 
@@ -43,9 +50,12 @@ Which branches come together when a learner explains a coding decision to a part
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
+| Material | <a href="https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7">Portfolio strategy · The Puzzle Plan framework · p. 7</a> | PDF | Open the source shown in the player. |
 | 50 | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | Markdown document (.md) | Published strategy |
 
 ## 1.2 Recognizing Patterns Across Educational Contexts
+
+**Materials** · [Deconstructing bias in classroom observation · PDF](https://drive.google.com/file/d/1BCawSaTVRlPuv4LY5iXedz4xGOzyIIPJ/view)
 
 **Reading**  [Communication and Positive Behavioral Support portfolio plan · MD, lines 25–31](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/portfolio/portfolio-plan.md?plain=1#L25-L31)
 
@@ -62,9 +72,12 @@ Where can a learner challenge a teacher’s first interpretation and change what
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
+| Material | <a href="https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7">Portfolio strategy · The Puzzle Plan framework · p. 7</a> | PDF | Open the source shown in the player. |
 | 50 | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | Markdown document (.md) | Published strategy |
 
 ## Figure 1.1 · How context guides a teaching decision
+
+**Materials** · [EQUITAS classmates lesson · three-point rubric · p. 2 · PDF](https://drive.google.com/file/d/1YdeD_F4gBeLnToUaSIqyZrE0JDNArMhA/view#page=2)
 
 Follow the loop back to the first observation. What new question would the teacher ask?
 
@@ -87,11 +100,11 @@ Page numbers below refer to the printed portfolio. “Related” identifies supp
 | No. | Artifact — opens the file | Format | Portfolio page | What it supports |
 |:--|:--|:--|:--|:--|
 | <a id="item-28"></a>**28** | [Understanding Our Classmates — Everyone Has a Story.pdf · p. 4](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=4)<br>[Understanding Our Classmates — Everyone Has a Story.pdf · p. 6](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=6) | PDF | 2 | The planned EQUITAS lesson invites several readings of the same fictional situation. The exit task offers opportunities to draw, speak or write without having to disclose a personal experience. |
-| <a id="item-37"></a>**37** | [Sphero — pairing, aiming and square-path loops — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260227-grade-3-sphero-loops.md)<br>*Original classroom transcript · restricted* | Markdown excerpt (.md) | Related | The author observed a cooperating teacher move from steering a robot to programming a square and repeating it with a loop. Planning the whole route changed what learners had to anticipate. |
-| <a id="item-38"></a>**38** | [Sphero — moving from square paths to mazes — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-square-maze.md)<br>*Original classroom transcript · restricted* | Markdown excerpt (.md) | Related | The maze offered a further challenge while others continued with the square. The portfolio proposes testing one movement to distinguish the robot’s starting orientation from a programmed heading. |
 | <a id="item-42"></a>**42** | [Robotics · observation memo on classroom roles.md](https://drive.google.com/file/d/1qGPngorrE4GDnI5xe3R7aouEmg7PhOwD/view) | Markdown document (.md) | 1 | The memo compares two adult responses during the same lesson. An invitation to help with coding made a contribution visible that a focus on behavior alone could miss. |
 | <a id="item-49"></a>**49** | [Portfolio strategy · June 2025 origins and six educational branches · p. 9](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=9) | PDF | 1 | The portfolio strategy traces a question about equity from research planning on June 21 to EQUITAS on June 28. I bring that question to the classroom when I ask what the information in front of me leaves out. |
 | <a id="item-50"></a>**50** | [Puzzle-Plan-Portfolio-Strategy.md — published Git edition](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/f38a25cf131cfe3ddb9eead5f9e9c5df161ed444/strategy/portfolio-strategy.md) | Markdown | 1, 2 | The six educational branches connect preparation, design and practice across the ten proficiencies. The feedback loop returns each teaching decision to what the learner can add or correct. |
+| <a id="item-37"></a>**37** | [Sphero — pairing, aiming and square-path loops — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260227-grade-3-sphero-loops.md)<br>*Original classroom transcript · restricted* | Markdown excerpt (.md) | Related | The author observed a cooperating teacher move from steering a robot to programming a square and repeating it with a loop. Planning the whole route changed what learners had to anticipate. |
+| <a id="item-38"></a>**38** | [Sphero — moving from square paths to mazes — transcript excerpt (.md)](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Transcripts/260306-grade-3-square-maze.md)<br>*Original classroom transcript · restricted* | Markdown excerpt (.md) | Related | The maze offered a further challenge while others continued with the square. The portfolio proposes testing one movement to distinguish the robot’s starting orientation from a programmed heading. |
 
 ## Supplementary academic work
 

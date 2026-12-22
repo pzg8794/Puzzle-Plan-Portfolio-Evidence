@@ -2,6 +2,10 @@
 
 # Course code key
 
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/#Courses">Play the materials</a> · 2 previews
+
+[Portfolio strategy · Educational preparation and planning · p. 3 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=3) · [Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7)
+
 Use the course codes in the page footers to locate the corresponding course in the academic catalogue.
 
 ## Page 34
@@ -57,6 +61,10 @@ Use the course codes in the page footers to locate the corresponding course in t
 <a id="ref-315"></a>
 
 [EDU486 · Integrating Science and Technology](https://github.com/pzg8794/Puzzle-Plan-Portfolio-Strategy/blob/9fc6d9bb02ca0f5d4b0ede536298e5153f04356b/registry/course-catalogue.md?plain=1#L33)
+
+## Related materials
+
+[Hospital readmissions · coding the outcome · p. 14 · PDF](https://drive.google.com/file/d/1RHLyW19uH10JMPUrm9DRNSsQjZ5JIsXt/view#page=14) · [Binary place-value legend · p. 7 · PDF](https://drive.google.com/file/d/1BncGgY8Jnmdt0ck0lAKEP4vlMdzSAXv5/view#page=7) · [Minecraft · startup checklist and route planning · p. 20 · PDF](https://drive.google.com/file/d/1ehlLUZwdryAxCAPGk4Ka4V1YgEmckgyz/view#page=20) · [When support takes over · p. 3 · PDF](https://github.com/pzg8794/ED452C-Learning_Assistant_Lesson-Final_Reflection/blob/e28a2f91e10aa84e865fe36284a6e492c3c38c4b/readers/ED452C-learning-assistant-lesson-final-reflection.pdf#page=3) · [Interpreting behavior in robotics · excerpt · p. 3 · PDF](https://github.com/pzg8794/EDE448-module1-Introduction_to-Autism_and_Other_Complex_Support_Need/blob/9d5d5324110ff6a7e4a761de80f5aadf8df1cd1b/readers/EDE448-module-1-developmental-differences-excerpt.pdf#page=3) · [Digital teaching reflection · concept map · PDF](https://github.com/pzg8794/EDE484A-Final-Reflection-Concept-Map/blob/1c8713ab83c0093f8632183eb1193cd3dbf4652d/readers/EDE484A-final-reflection-concept-map.pdf) · [Bee route and arrows · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/bee-route-direction-cards.jpg) · [Understanding Our Classmates · a child at lunch · p. 7 · PDF](https://drive.google.com/file/d/1p5Y3VoWK5xARJEkO_-69k5mtQFbMdWga/view#page=7) · [Sand investigation guide · PDF](https://drive.google.com/file/d/1gn0-Nh0TenbAvxtAMLPp2irXRw3VcNHz/view)
 
 ---
 
