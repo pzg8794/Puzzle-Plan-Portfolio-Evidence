@@ -46,7 +46,7 @@ function reuse(d,i){
  });
  return links.length?'<details class="reuse"><summary>Also used in '+links.length+(links.length===1?' section':' sections')+'</summary><div>'+links.join('')+'</div></details>':'';
 }
-const preview=f=>base+'assets/previews/'+f.preview;
+const preview=f=>base+'assets/previews/'+f.preview+'?v=views5';
 const context=f=>f.role==='context'||/\/transcripts?\/|classroom-transcripts/i.test(f.url);
 const kind=f=>f.format==='TEX'?'LaTeX':f.format;
 function thumbnail(f){
@@ -56,6 +56,11 @@ function thumbnail(f){
  return '<span class="mini symbol '+mark+'" aria-hidden="true"><svg width="36" height="40" viewBox="0 0 42 44" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">'+graphic+'</svg></span>';
 }
 function file(d,i){
+ const f=d.sources[i];
+ if(!Number.isInteger(f.paired))return singleFile(d,i);
+ return '<div class="source-pair">'+singleFile(d,i)+'<div class="pair-note">'+esc(f.pairNote)+'</div>'+singleFile(d,f.paired)+'</div>';
+}
+function singleFile(d,i){
  const f=d.sources[i],loc=locator(f.url);
  const txt=f.title.replace(/ · (?:p\. |lines? )\d+[–\d]*$/,'');
  const show=loc&&!txt.endsWith(' · L'+loc.slice(3))&&!txt.endsWith(' · slide '+loc.slice(3));
@@ -158,6 +163,7 @@ const photos=key==='ot3'?[
  ['lego-sail-car-assembly.jpg','P8','Fitting the sail','LEGO sail cars','How can a teacher help without taking over?'],
  ['bee-route-direction-cards.jpg','P7','Predicting a turn','Block Coding with Bees','Which way will the bee face after this command?'],
  ['03-microscope-view.jpg','P3','Investigating a sample','Invisible Invaders','How can a team share the work of observing?'],
+ ['nov02-channel.jpg','P6','Diagram on the marketing classroom board','Marketing','Which steps connect a product to its customer?'],
  ['squishy-circuits-airplane.jpg','P8','Testing a connection','Squishy Circuits','What will the builders test next?']
 ];
 const mediaFile=(d,n)=>d.sources.find(s=>s.url.endsWith('/'+n));
@@ -199,7 +205,7 @@ function dashboard(){
  bindPhoto();bindQuiz();
 }
 function gallery(d,p){
- const rows=p.links.map(i=>d.sources[i]).filter(s=>s.url.startsWith('https://raw.githubusercontent.com/')&&['JPG','MP4'].includes(s.format));
+ const rows=p.links.map(i=>d.sources[i]).filter(s=>s.url.includes('/Classroom-Media/Invisible-Invaders/')&&['JPG','MP4'].includes(s.format));
  if(!rows.length)return '';
  return '<section class="media">'+intro('Classroom archive',p.id==='P3'?'Five days at Invisible Invaders':'A closer look',p.id==='P3'?'July 24–30 · Five photographs and four silent clips. The final showcase is documented by a photograph and transcript.':'Photographs show the materials and arrangements learners used. A still image cannot establish how a team reached its decision.')+'<div class="media-grid">'+rows.map(s=>{
   const alt=esc(s.title),url=esc(s.url),day=p.id==='P3'?'Day '+Number(s.url.split('/').pop().slice(0,2))+' · ':'';
@@ -252,12 +258,12 @@ function timelineView(d,s){
   const text=m.recorded?'Transcript · '+m.mark:m.mark.startsWith('Plan')?m.mark:r.format==='MD'&&context(r)?'Session · '+m.mark:m.mark;
   const media=film?'<video controls playsinline muted preload="none" aria-label="'+esc(f.title)+' · original silent clip" poster="'+preview(f)+'" src="'+esc(f.url)+'"></video>':
    '<a class="still" href="'+esc(f.url)+'" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="'+preview(f)+'" alt="'+esc(f.title)+'"></a>';
-  return '<li>'+media+'<div class="moment"><span class="kicker">'+esc(m.date)+' · '+(film?'Field clip':f.format==='JPG'?'Photograph':'Teaching material')+'</span><h3>'+esc(m.heading)+'</h3><p>'+esc(m.body)+'</p><div>'+open(f,kind(f)+' · '+f.title+(locator(f.url)&&!f.title.includes(' · p. ')?' · '+locator(f.url):''))+open(r,text+' · '+r.format)+'</div></div></li>';
+  return '<li>'+media+'<div class="moment"><span class="kicker">'+esc(m.date)+' · '+esc(m.caption)+'</span><h3>'+esc(m.heading)+'</h3><p>'+esc(m.body)+'</p><div>'+open(f,kind(f)+' · '+f.title+(locator(f.url)&&!f.title.includes(' · p. ')?' · '+locator(f.url):''))+open(r,text+' · '+r.format)+(Number.isInteger(m.companion)?open(d.sources[m.companion],'Related '+kind(d.sources[m.companion])+' · '+d.sources[m.companion].title):'')+'</div></div></li>';
  }).join('');
  const tabs=moments.map((m,i)=>'<li><button type="button" data-cue="'+i+'" aria-controls="sequence" aria-pressed="'+(i===0)+'"><img alt="" src="'+preview(d.sources[m.visual])+'"><span><small>'+esc(m.date)+'</small>'+esc(m.heading)+'</span><time>'+watch(i)+'</time></button></li>').join('');
- return '<section id="timeline" class="timeline" aria-labelledby="sequence-title">'+title('Classroom sequence · 2026')+'<h2 id="sequence-title">'+esc(heading)+'</h2><p class="key">Play the silent sequence or choose a moment. The chapter times refer to this video. Each scene pairs a photograph, document or field clip with a link to the original lesson record.</p>'+
- '<div class="screening"><video id="sequence" controls playsinline muted preload="none" poster="'+src+'.jpg" src="'+src+'.mp4" aria-label="'+esc(heading)+' · silent sequence of documents, photographs and field footage" aria-describedby="scene-note"></video><ol class="cue-list">'+tabs+'</ol></div>'+
- '<div class="current-scene"><p id="scene-note">'+esc(moments[0].body)+'</p><div class="scene-links"></div></div><ol class="moment-grid">'+cards+'</ol></section>';
+ return '<section id="timeline" class="timeline" aria-labelledby="sequence-title">'+title('Classroom sequence · 2026')+'<h2 id="sequence-title">'+esc(heading)+'</h2><p class="key">Choose a moment or play the silent sequence. Each date marks a teaching decision. Captions identify the activity on screen, including examples from other days. The links below open the materials and the original exchanges.</p>'+
+ '<div class="screening"><video id="sequence" controls playsinline muted preload="none" poster="'+src+'.jpg?v=views5" src="'+src+'.mp4?v=views5" aria-label="'+esc(heading)+' · silent sequence of classroom images, teaching slides and field footage" aria-describedby="scene-note"></video><ol class="cue-list">'+tabs+'</ol></div>'+
+ '<div class="current-scene"><p id="scene-note">'+esc(moments[0].body+' · '+moments[0].caption)+'</p><div class="scene-links"></div></div><ol class="moment-grid">'+cards+'</ol></section>';
 }
 function bindTimeline(d,s){
  const v=main.querySelector('#sequence');
@@ -270,7 +276,7 @@ function bindTimeline(d,s){
   if(n===shown)return;
   buttons[shown]?.setAttribute('aria-pressed','false');
   buttons[n].setAttribute('aria-pressed','true');
-  shown=n;note.textContent=moments[n].body;
+  shown=n;note.textContent=moments[n].body+' · '+moments[n].caption;
   const [work,record]=[...cards[n].querySelectorAll('.moment>div a')].map(a=>a.cloneNode(true));
   work.title=work.textContent;
   work.textContent='Open '+d.sources[moments[n].visual].format+' ↗';
@@ -302,7 +308,7 @@ function chapterView(s){
  main.innerHTML=crumbs(d,tag(s.id))+'<section class="lead showcase"><div>'+proficiencyNav(d,s,meta,prev,next)+'<h1>'+esc(s.title)+'</h1><div class="pills">'+s.branches.map(n=>'<a href="'+base+'#B'+n+'" class="pill">B'+n+' · '+esc(short[n-1])+'</a>').join('')+'</div>'+related(s)+(s.lesson?'<div class="focus">'+title(s.lesson)+'<h2>'+esc(s.question)+'</h2></div>':'')+(s.timeline?link('#'+s.id+'/timeline','Watch the sequence','quiet go-time'):'')+link('#'+s.id+'/materials','Explore the materials','quiet')+'</div>'+player(d,s,s.title)+'</section>'+
  (s.lesson?'<section class="reading-note">'+s.paragraphs.map(t=>'<p>'+esc(t)+'</p>').join('')+(s.guide?'<small>'+esc(s.guide)+'</small>':'')+'</section>':'')+
  (s.timeline?timelineView(d,s):['P3','P7','P8'].includes(s.id)?gallery(d,s):'')+
- '<section id="materials">'+intro('The evidence',s.id==='Courses'?'Course guide':s.id==='References'?(cs?'Academic works and classroom evidence':'Works and reader editions'):'Explore the work','Play the sequence or step through it. Open any page or photograph for the original file. The numbers match the manuscript footers.')+bySection(d,s)+'</section>'+
+ '<section id="materials">'+intro('The evidence',s.id==='Courses'?'Course guide':s.id==='References'?(cs?'Academic works and classroom evidence':'Works and reader editions'):'Explore the work','Select an image to open the source, or use the arrows to compare lessons. Each excerpt includes a related artifact. Numbers follow the manuscript footers.')+bySection(d,s)+'</section>'+
  (records.length?'<details class="numbered"><summary>Numbered evidence and related readings ('+records.length+')</summary>'+records.map(r=>record(d,r)).join('')+'</details>':'')+
  (s.id==='P4'?'<div id="binary" class="activity"><div>'+title('Binary Literacy · unit design')+'<h2>One pattern, several ways to find it</h2><p>Make thirteen by switching on eight, four and one. Now work backwards from thirty-one. Which two positions will you turn off? The sequence of choices can change while the final pattern stays the same.</p></div>'+quiz(true)+'</div>':'')+
  (s.id==='2.3'?'<div id="binary" class="activity"><div>'+title('A.6 · Untaught unit design')+'<h2>One pattern, several ways to find it</h2><p>Make thirteen by switching on eight, four and one. Now work backwards from thirty-one. Which two positions will you turn off? The sequence of choices can change while the final pattern stays the same.</p></div>'+quiz(true)+'</div>':'')+
@@ -343,7 +349,7 @@ function library(){
     }
    }else{
     for(const [i,f] of d.sources.entries()){
-     if((mode==='media'&&!['MP4','JPG'].includes(f.format))||(format&&f.format!==format))continue;
+     if((mode==='media'&&!['MP4','JPG','PNG'].includes(f.format))||(format&&f.format!==format))continue;
      const sections=d.sections.filter(a=>a.links.includes(i));
      const records=d.records.filter(r=>r.links.includes(i));
      if(s&&!sections.some(a=>a.id===s))continue;
@@ -409,18 +415,18 @@ function render(initial=false){
   const el=document.getElementById(focus);el.tabIndex=-1;el.focus({preventScroll:true});el.scrollIntoView();
  }else scrollTo(0,0);
 }
-Promise.all((home?['cs/','ot3/']:['']).map(p=>fetch(p+'evidence.json?v=moments4').then(r=>{if(!r.ok)throw Error('Evidence unavailable');return r.json()}))).then(all=>{
+Promise.all((home?['cs/','ot3/']:['']).map(p=>fetch(p+'evidence.json?v=views5').then(r=>{if(!r.ok)throw Error('Evidence unavailable');return r.json()}))).then(all=>{
  docs=all;doc=home?null:docs[0];
  docs.forEach(indexUses);
  render(true);
  // Keep search local and preserve open disclosures if the companion arrives later.
- if(!home)fetch('../'+(cs?'ot3':'cs')+'/evidence.json?v=moments4').then(r=>r.json()).then(other=>{
+ if(!home)fetch('../'+(cs?'ot3':'cs')+'/evidence.json?v=views5').then(r=>r.json()).then(other=>{
   indexUses(other);
   for(const el of main.querySelectorAll('.source-entry')){
    const old=el.querySelector('.reuse'),open=old?.open;
    old?.remove();
    el.insertAdjacentHTML('beforeend',reuse(doc,+el.querySelector('.file').dataset.source));
-   if(open)el.querySelector('.reuse').open=true;
+   if(open&&el.querySelector('.reuse'))el.querySelector('.reuse').open=true;
   }
  }).catch(()=>console.warn('Cross-portfolio links unavailable.'));
  window.addEventListener('hashchange',()=>render());

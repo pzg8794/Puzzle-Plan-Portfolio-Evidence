@@ -180,3 +180,14 @@ footer{border-top:1px solid var(--line);padding:32px 0;background:#f0f2ec}footer
  .folio-nav a{padding:0 .57em}
 }
 @media print{.screening,.folio-nav a,#scene-note,.go-time{display:none}.moment-grid li{break-inside:avoid}}
+
+/* Keep a source note beside the work it helps a reader interpret. */
+.source-pair{min-width:0;border:1px solid #c8dad6;border-radius:12px;background:#f2f7f6;overflow:hidden}
+.source-pair .file{border-color:transparent;border-radius:0}
+.pair-note{font-size:.83rem;line-height:1.45;color:#284e57;padding:8px 13px}
+.source-pair .file:last-child .mini{object-fit:contain;background:#eef4f3}
+.source-pair .file:last-child{background:#f7faf9}
+.exchanges .source-pair .file:last-child{grid-template-columns:85px minmax(0,1fr) 16px}
+.source-pair .file:focus-visible{outline-offset:-4px}
+.source-pair .file:hover{background:#e4f2ef}
+@media(max-width:590px){.exchanges .source-pair .file:last-child{grid-template-columns:67px minmax(0,1fr) 13px}}

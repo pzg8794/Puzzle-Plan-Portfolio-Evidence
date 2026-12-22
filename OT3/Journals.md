@@ -2,11 +2,13 @@
 
 # Academic Journals
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Journals">Play the materials</a> · 4 previews
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Journals">Play the materials</a> · 3 previews
 
 [Digital teaching reflection · concept map · PDF](https://github.com/pzg8794/EDE484A-Final-Reflection-Concept-Map/blob/1c8713ab83c0093f8632183eb1193cd3dbf4652d/readers/EDE484A-final-reflection-concept-map.pdf)
 
 ## Who gets to speak?
+
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Journals/part-1">Play this comparison</a>  ·  <a href="https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/invisible-invaders-mood-check-print-letter-landscape.pdf"><img src="../docs/assets/previews/41fef1d505acfd4.webp" height="73" alt="Invisible Invaders · printed mood check · PDF"></a>  <a href="https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/public-submissions/invisible-invaders-field-friday-visual-guide.pdf#page=7"><img src="../docs/assets/previews/a1b8a083ad1f958.webp" height="73" alt="Invisible Invaders · choosing and changing science roles · PDF"></a>
 
 **Materials** · [Digitally-Rich Teaching as a Justice-Centered Puzzle · December 4, 2025 · p. 2 · PDF](https://github.com/pzg8794/EDE484A-Final-Reflection-Journal/blob/28bdcd916eaef0ee55631e22296dd62a56551c00/readers/EDE484A-final-reflection-journal.pdf#page=2)
 
@@ -18,6 +20,8 @@ I began with voice and access.
 
 ## What does a response tell me?
 
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Journals/part-2">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/02-shared-model.jpg"><img src="../docs/assets/previews/ed8aa6f6adc936e.webp" height="73" alt="Particle movement · the group’s initial model · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/04-revised-model.jpg"><img src="../docs/assets/previews/33295ac40291ee9.webp" height="73" alt="Particle movement · the group’s revised model · JPG"></a>
+
 Compare the assessment question with the choice to draw, point or write.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
@@ -27,15 +31,19 @@ Compare the assessment question with the choice to draw, point or write.
 
 ## Which choices matter?
 
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Journals/part-3">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/magicschool-slide-3.jpg"><img src="../docs/assets/previews/9634ca734282811.webp" height="73" alt="MagicSchool · Privacy and choice · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/magicschool-slide-4.jpg"><img src="../docs/assets/previews/3169017d1458f46.webp" height="73" alt="MagicSchool · Choose a tool · JPG"></a>
+
 In November I connected equity with my responsibility as a teacher. In December I considered how choosing whether to sign a response could affect a learner’s willingness to share it.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
-| <a id="item-7"></a>7 | [Digitally Rich Teaching for Equitable Futures · November 28, 2025](https://drive.google.com/file/d/196OGum4W1_kQXV_FwozMLSGij_GrBVaR/view) | MD | November 28 companion |
+| <a id="item-7"></a>7 | [Digitally Rich Teaching for Equitable Futures · November 28, 2025](https://drive.google.com/file/d/196OGum4W1_kQXV_FwozMLSGij_GrBVaR/view) | MD | November 28 companion <br><a href="https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/invisible-invaders-mood-check-print-letter-landscape.pdf"><img src="../docs/assets/previews/41fef1d505acfd4.webp" height="52" alt="Invisible Invaders · printed mood check · PDF"></a> <a href="https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/invisible-invaders-mood-check-print-letter-landscape.pdf">Invisible Invaders · printed mood check · PDF</a> <em>Compare the camp check-in board.</em> |
 | <a id="item-8"></a>8 | [Digitally-Rich Teaching as a Justice-Centered Puzzle · December 4, 2025](https://github.com/pzg8794/EDE484A-Final-Reflection-Journal/blob/28bdcd916eaef0ee55631e22296dd62a56551c00/readers/EDE484A-final-reflection-journal.pdf) | PDF | Reader excerpt |
 | 8 | [Digitally-Rich Teaching as a Justice-Centered Puzzle · anonymous posting · p. 3](https://github.com/pzg8794/EDE484A-Final-Reflection-Journal/blob/28bdcd916eaef0ee55631e22296dd62a56551c00/readers/EDE484A-final-reflection-journal.pdf#page=3) | PDF | Reader excerpt |
 
 ## Whose experience is missing?
+
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Journals/part-4">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/phone-discussion-2.jpg"><img src="../docs/assets/previews/8537c2184efea67.webp" height="73" alt="What could help the next customer? · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/05-protect-the-sea.jpg"><img src="../docs/assets/previews/d8a026fd0c3ce52.webp" height="73" alt="Protect the Sea · showcase shirt · JPG"></a>
 
 **Materials** · [CRISP in Practice: Data, Equity, and Computational Thinking · PDF](https://github.com/pzg8794/EDE498B-Data-Inquiry-Reflective-Journal/blob/37d29b0b760473fc6ff254d4d6cfc2704cd9d77b/readers/EDE498B-data-inquiry-reflective-journal.pdf)
 
@@ -46,6 +54,19 @@ Read the data inquiry alongside the group comparisons in §2.4.
 | <a id="item-22"></a>22 | [CRISP in Practice: Data, Equity, and Computational Thinking · p. 2](https://github.com/pzg8794/EDE498B-Data-Inquiry-Reflective-Journal/blob/37d29b0b760473fc6ff254d4d6cfc2704cd9d77b/readers/EDE498B-data-inquiry-reflective-journal.pdf#page=2) | PDF | Reader excerpt |
 
 <a id="reading-36"></a> Related reading · [Digitally-Rich Differentiated Instruction · p. 2 · PDF](https://github.com/pzg8794/EDE484A-Module-4-Reflective-Journal/blob/63dca079f5f1e2e6f64e51ffecc246778aaf51da/readers/EDE484A-module-4.pdf#page=2)
+
+## Visual sources and comparisons
+
+- [Invisible Invaders · printed mood check · PDF](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/invisible-invaders-mood-check-print-letter-landscape.pdf)
+- [Invisible Invaders · choosing and changing science roles · PDF](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/public-submissions/invisible-invaders-field-friday-visual-guide.pdf#page=7)
+- [Protect the Sea · showcase shirt · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/05-protect-the-sea.jpg)
+- [Particle movement · the group’s initial model · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/02-shared-model.jpg)
+- [Particle movement · the group’s revised model · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/04-revised-model.jpg)
+- [MagicSchool · Privacy and choice · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/magicschool-slide-3.jpg) · April 21 · later planning slide 3
+- [MagicSchool · Choose a tool · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/magicschool-slide-4.jpg) · April 21 · later planning slide 4
+- [What could help the next customer? · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/phone-discussion-2.jpg) · September 25 · customer feedback discussion, slide 2
+- [Teacher as learning scientist · PNG](https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/teacher-learning-scientist-evidence-map.png) · EDU486 · teaching and reflection diagram
+- [Start with a system barrier · PNG](https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-1.png) · EDU486 · teaching and reflection diagram
 
 ---
 

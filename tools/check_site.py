@@ -17,6 +17,10 @@ def check(root=Path('.'), site=Path('docs')):
         src={s['url'] for s in sources}
         assert len(src)==len(sources)
         for s in sources:
+            if s['format'] == 'MD':
+                item = sources[s['paired']]
+                assert item.get('preview') and item['format'] not in ('MD', 'TXT', 'TEX'), s['title']
+                assert s['pairNote'].strip()
             if s.get('preview'):
                 name=s['preview']
                 assert re.fullmatch(r'[0-9a-f]+[.]webp',name)
@@ -59,6 +63,9 @@ def check(root=Path('.'), site=Path('docs')):
                 assert len({sources[m['visual']]['preview'] for m in moments}) == len(moments)
                 assert any(sources[m['visual']]['format'] == 'MP4' for m in moments)
                 for m in moments:
+                    assert m['caption'] and sources[m['visual']].get('visualKind'), m['heading']
+                    if 'companion' in m:
+                        assert m['companion'] in s['links']
                     assert m['visual'] in s['links'] and m['source'] in s['links']
                     assert m['heading'] and m['body'] and m['mark']
                     assert sources[m['visual']]['format'] in ('PDF', 'PPTX', 'JPG', 'MP4', 'DOCX')
@@ -73,6 +80,7 @@ def check(root=Path('.'), site=Path('docs')):
             for entry in [s]+s['parts']:
                 slides=entry.get('display',[])
                 if entry is s or entry['links'] or s['id'] in data['primary']:
+                    assert all(sources[i].get('visualKind') and (sources[i]['format'] in ('MP4','JPG') or not sources[i].get('portrait')) for i in slides), entry.get('h',s['id'])
                     assert set(slides)<=set(entry['links']), s['id']
                     assert len({sources[i]['preview'] for i in slides})>=2, s['id']
                     assert all(sources[i].get('role')!='context' for i in slides), s['id']
@@ -110,6 +118,9 @@ def check(root=Path('.'), site=Path('docs')):
             if s['id'] in data['primary']:
                 assert s['branches'] and s['lesson'] and s['paragraphs'] and s['connection']
                 assert set(s['numbers'])<={n for p in s['parts'] for n in p['numbers']}
+            for i in s['links']:
+                if sources[i]['format'] == 'MD':
+                    assert sources[i]['paired'] in s['links'], (s['id'], i)
             links=urls_in(root/key/(s['id']+'.md'))
             assert links=={sources[i]['url'] for i in s['links']}, s['id']
             assert set(s['numbers'])=={n for p in s['parts'] for n in p['numbers']}
@@ -119,6 +130,13 @@ def check(root=Path('.'), site=Path('docs')):
                         assert set(records[n]['links']) & set(p['links']), (s['id'],p['h'],n)
             assert len(s['links'])==len(set(s['links'])), s['id']
             body=(root/key/(s['id']+'.md')).read_text(encoding='utf-8')
+            # GitHub readers should also see the document or visual beside a note.
+            notes = [sources[i]['url'] for i in s['links'] if sources[i]['format']=='MD']
+            for line in body.splitlines():
+                if any(url in line for url in notes):
+                    assert '<img ' in line or '[![' in line, (s['id'], 'missing companion')
+            for img in re.findall(r'<img [^>]*src="([^"]+)"', body):
+                assert (root/key/img).is_file(), (s['id'],img)
             for n in s['numbers']:
                 assert body.count(f'id="item-{n}"')==1, (s['id'],n)
             if key == 'OT3':

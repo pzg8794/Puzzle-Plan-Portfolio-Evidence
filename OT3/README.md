@@ -8,7 +8,8 @@ In the Nike discussion, my students noticed a stereotype. In a lesson with beads
 
 [1 · Understanding the context](Vision.md) · [2 · Examining the tool](Teaching.md) · [3 · Reconsidering the next lesson](Synthesis.md) · [A · Exhibits](Exhibits.md) · [B · Source notes](Scope.md)
 
-Section 2 · [§2.1](2.1.md) · [§2.2](2.2.md) · [§2.3](2.3.md) · [§2.4](2.4.md) · [§2.5](2.5.md)
+| <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/bee-route-direction-cards.jpg"><img src="../docs/assets/previews/09fd8aea23ea791.webp" height="60" alt="March 9 · Bee route and arrows"></a><br>[§2.1](2.1.md) | <a href="https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1677-1-200910-I!!PDF-E.pdf#page=4"><img src="../docs/assets/previews/08ccf8af837b33d.webp" height="60" alt="International Morse code · alphabet and signals"></a><br>[§2.2](2.2.md) | <a href="https://drive.google.com/file/d/1TBjFjuVKbTV3-zR9sCHrr5wi3hI694u8/view"><img src="../docs/assets/previews/8fcc410731fff95.webp" height="60" alt="Sphero · Illuminating Events"></a><br>[§2.3](2.3.md) | <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/mar26-circuit-wiring.jpg"><img src="../docs/assets/previews/e98c7cee6871d06.webp" height="60" alt="Conductive dough · wiring from above"></a><br>[§2.4](2.4.md) | <a href="https://drive.google.com/file/d/1v-RfwsohbxFVbEG3osMv_rynvm8XSScx/view"><img src="../docs/assets/previews/7e539f3f76fc9f5.webp" height="60" alt="Block Coding with Sphero · movement and loops"></a><br>[§2.5](2.5.md) |
+|:--:|:--:|:--:|:--:|:--:|
 
 ## Contents
 

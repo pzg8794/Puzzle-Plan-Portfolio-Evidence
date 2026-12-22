@@ -2,7 +2,7 @@
 
 # References
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#References">Play the materials</a> · 3 previews
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#References">Play the materials</a> · 2 previews
 
 The linked titles open the cited academic works or their publisher records. Access to a full article can depend on a library subscription. The [exhibits](Exhibits.md) connect classroom materials with the decisions discussed in the portfolio.
 
@@ -35,6 +35,11 @@ Obermeyer, Z., Powers, B., Vogeli, C., & Mullainathan, S. (2019). [Dissecting ra
 <a id="ref-162"></a>
 
 Sentance, S., Waite, J., & Kallia, M. (2019). [Teaching computer programming with PRIMM: A sociocultural perspective](https://primmportal.com/wp-content/uploads/2020/10/teaching-computer-programming-with-primm-a-sociocultural-perspective.pdf). *Computer Science Education, 29*(2–3), 136–176.
+
+## Visual sources and comparisons
+
+- [Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7) · The six branches · detail from page 7
+- [Teacher as learning scientist · PNG](https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/teacher-learning-scientist-evidence-map.png) · EDU486 · teaching and reflection diagram
 
 ---
 

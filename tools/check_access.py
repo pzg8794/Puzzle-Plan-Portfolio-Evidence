@@ -13,7 +13,7 @@ import time
 from urllib.parse import urlsplit, urldefrag, unquote
 
 ROOT = 'https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/'
-MAGIC = {'PDF': b'%PDF', 'JPG': b'\xff\xd8', 'DOCX': b'PK', 'PPTX': b'PK'}
+MAGIC = {'PNG': b'\x89PNG\r\n\x1a\n', 'PDF': b'%PDF', 'JPG': b'\xff\xd8', 'DOCX': b'PK', 'PPTX': b'PK'}
 FLYNN = 'https://www.tara.tcd.ie/items/ff13380a-190a-44b3-9f38-c6cf5aca32c6'
 ABSTRACT = 'https://www.tandfonline.com/doi/full/10.1080/09687599.2022.2070061'
 BOISE = 'https://scholarworks.boisestate.edu/cifs_facpubs/191/'
