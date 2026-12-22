@@ -55,6 +55,12 @@ def check(root=Path('.'), site=Path('docs')):
             assert not data['retired'][0]['links']
             assert all(sources[i]['url'].endswith('export?format=pdf#page=9') for i in records[49]['links'])
         for s in data['sections']:
+            if key == 'OT3':
+                # A passage or slide by itself is not a classroom demonstration.
+                for entry in [s, *s['parts']]:
+                    frames = [sources[i] for i in entry.get('display', [])]
+                    assert any(f.get('activity') or f.get('visualKind') in ('clip', 'photograph')
+                               for f in frames), (s['id'], entry.get('h', 'opening'))
             opening = sources[s['display'][0]]['preview']
             assert opening not in openings, (key, s['id'], 'repeated opening visual')
             openings.add(opening)
@@ -166,6 +172,15 @@ def check(root=Path('.'), site=Path('docs')):
         assert covered==set(range(len(sources)))
         public=sum(bool(r['links']) for r in data['records'])
         print(key,len(ids),'sections,',public,'of',total,'numbered entries with reader links,',len(src),'destinations')
+    # OT3 player thumbnails are separate from the original artifact thumbnails.
+    sources = json.loads((site / 'ot3' / 'evidence.json').read_text(encoding='utf-8'))['sources']
+    cards = site / 'ot3' / 'previews'
+    activities = {f['preview']: f['activity'] for f in sources if f.get('activity')}
+    assert set(activities) == {p.name for p in cards.glob('*.webp')}
+    workbench = (site / 'ot3' / 'workbench.js').read_text(encoding='utf-8')
+    for preview, name in activities.items():
+        assert (cards / preview).read_bytes()[8:12] == b'WEBP'
+        assert 'lab.' + name + '=' in workbench, name
     assert previews==set((site/'assets/previews').glob('*.webp'))
     print(len(previews),'unique source previews,',len(comparisons),'distinct player selections')
     for f in (root/'Artifacts').rglob('*'):

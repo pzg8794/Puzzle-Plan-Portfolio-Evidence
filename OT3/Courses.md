@@ -2,7 +2,7 @@
 
 # Course code key
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Courses"><img src="../docs/assets/previews/faad052a2e60928.webp" height="195" alt="Digital teaching reflection · concept map · PDF"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Courses"><img src="../docs/assets/previews/c4b9c1b4a10856d.webp" width="525" alt="Sand investigation · transferring a sample · MP4"></a>
 
 <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Courses">Play the materials</a> · 3 previews
 
@@ -78,7 +78,7 @@ Use the course codes in the page footers to locate the corresponding course in t
 
 ## How the four courses come together
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Courses/part-1">Play this comparison</a>  ·  <a href="https://drive.google.com/file/d/1NQduQbw2D3m88etVvkH6L-oOMTh4EXHo/view"><img src="../docs/assets/previews/ef667b0599fe70e.webp" height="73" alt="Sphero · event programming · PDF"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/02-escape-the-wind.mp4"><img src="../docs/assets/previews/1f1ce4200e6efa1.webp" height="73" alt="Escape the Wind · testing a transport model · MP4"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/stories.jpg"><img src="../docs/assets/previews/2cd82755e671bcd.webp" height="73" alt="EQUITAS · what could explain the behavior? · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/bits.jpg"><img src="../docs/assets/previews/48767c65e3ff6df.webp" width="240" alt="Thirteen · five places, one bit pattern · JPG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Courses/part-1">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/02-escape-the-wind.mp4"><img src="../docs/assets/previews/1f1ce4200e6efa1.webp" height="73" alt="Escape the Wind · testing a transport model · MP4"></a>  <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Courses/part-1"><img src="../docs/ot3/previews/2cd82755e671bcd.webp" height="73" alt="Reader activity · EQUITAS · what could explain the behavior?"></a>  <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Courses/part-1"><img src="../docs/ot3/previews/48767c65e3ff6df.webp" height="73" alt="Reader activity · Thirteen · five places, one bit pattern"></a>  <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Courses/part-1"><img src="../docs/ot3/previews/ef667b0599fe70e.webp" height="73" alt="Reader activity · Sphero · event programming"></a>
 
 The practicum listing describes the program. The other files show a unit, a classroom story and the camp team’s revision.
 
@@ -114,6 +114,11 @@ The practicum listing describes the program. The other files show a unit, a clas
 - [Escape the Wind · testing a transport model · MP4](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/02-escape-the-wind.mp4)
 - [EQUITAS · what could explain the behavior? · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/stories.jpg) · Classmates lesson design · slide 5
 - [Thirteen · five places, one bit pattern · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/bits.jpg) · OT3 Figure A.6 · corrected example for the unit design
+
+## Visual sources and comparisons
+
+- [Sand investigation · transferring a sample · MP4](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/01-sand-transfer.mp4)
+- [LEGO sail car · curved sail and mast · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/apr14-sail.jpg) — April 14 · a later build for comparison
 
 ---
 

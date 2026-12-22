@@ -2,9 +2,9 @@
 
 # Portfolio Orientation
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Overview"><img src="../docs/assets/previews/ecc5b2f5e21b813.webp" width="600" alt="Beads · find the repeating group · JPG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Overview"><img src="../docs/ot3/previews/ecc5b2f5e21b813.webp" width="525" alt="Reader activity · Beads · find the repeating group"></a>
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Overview">Play the materials</a> · 3 previews
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Overview">Play the materials</a> · 4 previews
 
 [Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7) · [March 9 · Bee route and arrows · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/bee-route-direction-cards.jpg) · [Fitting the paper sail · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-assembly.jpg)
 
@@ -14,11 +14,11 @@
 
 ## The child who saw the pattern
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Overview/part-1">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/stop.jpg"><img src="../docs/assets/previews/5336bc55e3a3841.webp" width="240" alt="Beads · leave the next repeat to the learner · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/repeat.jpg"><img src="../docs/assets/previews/71c02c120b9a612.webp" width="240" alt="A letter, a repeating unit and a loop · JPG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Overview/part-1">Play this comparison</a>  ·  <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Overview/part-1"><img src="../docs/ot3/previews/5336bc55e3a3841.webp" height="73" alt="Reader activity · Beads · leave the next repeat to the learner"></a>  <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Overview/part-1"><img src="../docs/ot3/previews/08ccf8af837b33d.webp" height="73" alt="Reader activity · International Morse code · alphabet and signals"></a>
 
 **Materials** · [Crack the Code · planning slides · PDF](https://drive.google.com/file/d/1sH9GdDdqdrf-JxQwq_xvynbuPEh-Xtxs/view) · [International Morse code · alphabet and signals · PDF](https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1677-1-200910-I!!PDF-E.pdf#page=4)
 
-I was still demonstrating when a third grader explained what I had repeated. At that moment, what could I have learned by handing over the beads?
+I was still demonstrating when a third grader explained what I had repeated. At that moment, what could I have learned by handing over the beads? The first activity lets you finish a repeat. The Morse key shows a different kind of pattern we worked with the day before.
 
 | Evidence | Materials and classroom context | Format | Edition / access |
 |:--|:--|:--|:--|
@@ -27,7 +27,7 @@ I was still demonstrating when a third grader explained what I had repeated. At 
 
 ## Reading the portfolio
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Overview/part-2">Play this comparison</a>  ·  <a href="https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7"><img src="../docs/assets/previews/f792f2a99040483.webp" height="73" alt="Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF"></a>  <a href="https://github.com/pzg8794/EDE484A-Final-Reflection-Concept-Map/blob/1c8713ab83c0093f8632183eb1193cd3dbf4652d/readers/EDE484A-final-reflection-concept-map.pdf"><img src="../docs/assets/previews/faad052a2e60928.webp" height="73" alt="Digital teaching reflection · concept map · PDF"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Overview/part-2">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/3dda40257571d7cb191c85a756eabb77933dbb30/Artifacts/Classroom-Media/Teaching-Views/july-scope-controls.jpg"><img src="../docs/assets/previews/7da30e6109b9c14.webp" height="73" alt="July 28 · From the stage to the laptop · JPG"></a>  <a href="https://github.com/pzg8794/EDE484A-Final-Reflection-Concept-Map/blob/1c8713ab83c0093f8632183eb1193cd3dbf4652d/readers/EDE484A-final-reflection-concept-map.pdf"><img src="../docs/assets/previews/faad052a2e60928.webp" height="73" alt="Digital teaching reflection · concept map · PDF"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/apr14-sail.jpg"><img src="../docs/assets/previews/030e8076ca5fe92.webp" height="73" alt="LEGO sail car · curved sail and mast · JPG"></a>
 
 In Computer Science and Inclusion I ask how to help without taking over. Here I follow the choices that a film, a robot and a sail car made possible for my students. What changed when I stopped to ask what they had noticed?
 
@@ -39,7 +39,7 @@ In Computer Science and Inclusion I ask how to help without taking over. Here I 
 
 ## What I bring to this work
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Overview/part-3">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/EDU442-Week12-GroupB-Activity/48e3b5c8139a6f5b77573ca917c06e0c5f7c1452/hexagon-cards/EDU%20442%20Week%2012%20%E2%80%94%20Hexagon%20Cards.pdf#page=5"><img src="../docs/assets/previews/3dab5f048f01d3c.webp" height="73" alt="Disability in media · television and stereotypes · PDF"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/light.jpg"><img src="../docs/assets/previews/3bbd9724f2fef9c.webp" width="240" alt="What does the number tell us? · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/sail.jpg"><img src="../docs/assets/previews/d0764e94090e569.webp" width="240" alt="Sail cars · a second trial · JPG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Overview/part-3">Play this comparison</a>  ·  <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Overview/part-3"><img src="../docs/ot3/previews/acc9a227ce8ef5e.webp" height="73" alt="Reader activity · From an observation to another possible explanation"></a>  <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Overview/part-3"><img src="../docs/ot3/previews/3bbd9724f2fef9c.webp" height="73" alt="Reader activity · What does the number tell us?"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-assembly.jpg"><img src="../docs/assets/previews/59341278f53db7f.webp" height="73" alt="Fitting the paper sail · JPG"></a>
 
 **Materials** · [October 21 · measuring campaign results · PDF](https://drive.google.com/file/d/17OiwSWFhOjMIAI7rGhs-p1RwvfZFAuNU/view#page=3) · [Sphero · Illuminating Events · PDF](https://drive.google.com/file/d/1TBjFjuVKbTV3-zR9sCHrr5wi3hI694u8/view) · [Sand investigation · microscope display · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/03-microscope-view.jpg)
 
@@ -56,7 +56,7 @@ My students noticed a stereotype in the Nike film. A child explained how a robot
 
 ### Further reading
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Overview/part-4">Play this comparison</a>  ·  <a href="https://drive.google.com/file/d/1ehlLUZwdryAxCAPGk4Ka4V1YgEmckgyz/view#page=20"><img src="../docs/assets/previews/c3380f8030c43a8.webp" width="240" alt="Minecraft · startup checklist and route planning · p. 20 · PDF"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/trigger.jpg"><img src="../docs/assets/previews/6bc924573f7d52a.webp" width="240" alt="Sphero and Minecraft · what triggers the next action? · JPG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Overview/part-4">Play this comparison</a>  ·  <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Overview/part-4"><img src="../docs/ot3/previews/7e539f3f76fc9f5.webp" height="73" alt="Reader activity · Block Coding with Sphero · movement and loops"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/build.jpg"><img src="../docs/assets/previews/d6166e42c207bae.webp" height="73" alt="Minecraft · code, build and test · JPG"></a>
 
 **Materials** · [Minecraft · startup checklist and route planning · p. 20 · PDF](https://drive.google.com/file/d/1ehlLUZwdryAxCAPGk4Ka4V1YgEmckgyz/view#page=20) · [Minecraft reflection on the two gold plates · p. 3 · PDF](https://drive.google.com/file/d/1i_OWGjv6j9DvgDsrUndrSzSeo84K6ZBX/view#page=3)
 
@@ -81,6 +81,15 @@ These related works have their numbered citations elsewhere in the portfolio.
 - [What does the number tell us? · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/light.jpg) · CS Figure 6.1 · light threshold and binary place value
 - [Sail cars · a second trial · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/sail.jpg) · OT3 §3.1 · proposed redesign after the race
 - [Sphero and Minecraft · what triggers the next action? · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/trigger.jpg) · OT3 Exhibit A.4 · questions for reviewing the lessons
+
+## Visual sources and comparisons
+
+- [April 15 · A chain of colored links · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/3dda40257571d7cb191c85a756eabb77933dbb30/Artifacts/Classroom-Media/Teaching-Views/apr15-color-links.jpg) — A separate classroom example, two days before the bead discussion.
+- [July 28 · Adjusting the microscope · MP4](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/3dda40257571d7cb191c85a756eabb77933dbb30/Artifacts/Classroom-Media/Teaching-Views/july-microscope-screen.mp4) — Watch the laptop display as a hand turns the control.
+- [July 28 · From the stage to the laptop · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/3dda40257571d7cb191c85a756eabb77933dbb30/Artifacts/Classroom-Media/Teaching-Views/july-scope-controls.jpg) — Trace the connection between the instrument and the image the group could share.
+- [From an observation to another possible explanation · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/scene.jpg) — OT3 Figure A.2 · comparing a story with the film discussion
+- [Block Coding with Sphero · movement and loops · PDF](https://drive.google.com/file/d/1v-RfwsohbxFVbEG3osMv_rynvm8XSScx/view) — Planning slides
+- [Minecraft · code, build and test · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/build.jpg) — Minecraft Coding Fundamentals · planning slide 1
 
 ---
 

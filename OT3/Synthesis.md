@@ -2,7 +2,7 @@
 
 # Bringing Digitally-rich Teaching Together
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Synthesis"><img src="../docs/assets/previews/0a3d460934161da.webp" height="195" alt="MagicSchool · Connect an interest to computer science · JPG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Synthesis"><img src="../docs/assets/previews/9aa488fee5a4547.webp" width="525" alt="Mast and chassis · JPG"></a>
 
 <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Synthesis">Play the materials</a> · 3 previews
 
@@ -16,7 +16,7 @@
 
 ## 3.1 What we lost at the finish line
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Synthesis/part-1">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-mast.jpg"><img src="../docs/assets/previews/9aa488fee5a4547.webp" height="73" alt="Mast and chassis · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-wheel-layout.jpg"><img src="../docs/assets/previews/97d2dadd0eb7cb6.webp" height="73" alt="Wheel arrangement · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/sail.jpg"><img src="../docs/assets/previews/d0764e94090e569.webp" width="240" alt="Sail cars · a second trial · JPG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Synthesis/part-1">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-assembly.jpg"><img src="../docs/assets/previews/59341278f53db7f.webp" height="73" alt="Fitting the paper sail · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-wheel-layout.jpg"><img src="../docs/assets/previews/97d2dadd0eb7cb6.webp" height="73" alt="Wheel arrangement · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/apr14-sail.jpg"><img src="../docs/assets/previews/030e8076ca5fe92.webp" height="73" alt="LEGO sail car · curved sail and mast · JPG"></a>
 
 Read with [A.5](Exhibits.md#exhibit-5) · [B.2](Scope.md#scope-2)
 
@@ -36,13 +36,13 @@ The paper sail had fallen off once. As I offered my solution, what did I leave f
 
 ## 3.2 Whose idea gets a turn?
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Synthesis/part-2">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/magicschool-slide-1.jpg"><img src="../docs/assets/previews/92a434aeb7ed86a.webp" height="73" alt="MagicSchool · Brainstorm and plan · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/choice.jpg"><img src="../docs/assets/previews/e97276c4a743d2e.webp" width="240" alt="A project with or without AI · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/change.jpg"><img src="../docs/assets/previews/60e662b3b8f6f7d.webp" width="240" alt="Partners · keep, change and test · JPG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Synthesis/part-2">Play this comparison</a>  ·  <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Synthesis/part-2"><img src="../docs/ot3/previews/0a3d460934161da.webp" height="73" alt="Reader activity · MagicSchool · Connect an interest to computer science"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/magicschool-slide-1.jpg"><img src="../docs/assets/previews/92a434aeb7ed86a.webp" height="73" alt="MagicSchool · Brainstorm and plan · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/magicschool-slide-12.jpg"><img src="../docs/assets/previews/5046992613d675c.webp" height="73" alt="MagicSchool · Check readiness for the next lesson · JPG"></a>
 
 **Materials** · [MagicSchool · mid-project decision · p. 4 · PDF](https://drive.google.com/file/d/16TKpaEh9E8jz7cVnxEVijagOhVdoxSf7/view#page=4) · [Teacher checklist for AI-supported projects · PDF](https://drive.google.com/file/d/1vOBtdzsgIZS8AcGnePOk3YN5rGPmJghW/view)
 
 Read with [A.3](Exhibits.md#exhibit-3) · [B.3](Scope.md#scope-3)
 
-A child asked whether cheerleading counted as a topic. I said yes. Who gets to say yes when partners disagree? In the proposed sail-car exit ticket, a sketch of the design they set aside can help both builders explain a choice.
+A child asked whether cheerleading counted as a topic. I said yes. Who gets to say yes when partners disagree? In the proposed sail-car exit ticket, a sketch of the design they set aside can help both builders explain a choice. The slides show where I invited a choice in the project, from the first idea to the readiness check.
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
@@ -54,7 +54,7 @@ A child asked whether cheerleading counted as a topic. I said yes. Who gets to s
 
 ## 3.3 What the campers asked us to change
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Synthesis/part-3">Play this comparison</a>  ·  <a href="https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/public-submissions/invisible-invaders-field-friday-visual-guide.pdf#page=7"><img src="../docs/assets/previews/a1b8a083ad1f958.webp" height="73" alt="Invisible Invaders · choosing and changing science roles · PDF"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/01-sand-transfer.mp4"><img src="../docs/assets/previews/c4b9c1b4a10856d.webp" height="73" alt="Sand investigation · transferring a sample · MP4"></a>  <a href="https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/public-submissions/invisible-invaders-field-friday-visual-guide.pdf#page=3"><img src="../docs/assets/previews/3ffd476a2e81a6b.webp" height="73" alt="Invisible Invaders · what changed in the model? · PDF"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Synthesis/part-3">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/01-sand-transfer.mp4"><img src="../docs/assets/previews/c4b9c1b4a10856d.webp" height="73" alt="Sand investigation · transferring a sample · MP4"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/3dda40257571d7cb191c85a756eabb77933dbb30/Artifacts/Classroom-Media/Teaching-Views/july-scope-controls.jpg"><img src="../docs/assets/previews/7da30e6109b9c14.webp" height="73" alt="July 28 · From the stage to the laptop · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/03-microscope-view.jpg"><img src="../docs/assets/previews/43e5ee04204fac2.webp" height="73" alt="Sand investigation · microscope display · JPG"></a>
 
 **Materials** · [Communication That Changes What Happens Next · p. 6 · PDF](https://github.com/pzg8794/EDE448-Module3-Journal/blob/4c5743d9ce9033cd5edad432ea35fa0f7b5db577/readers/EDE448-module-3-meaningful-communication-and-aac.pdf#page=6)
 
@@ -75,7 +75,7 @@ At Invisible Invaders, I thought equal turns at the microscope were fair. Camper
 
 ## 3.4 When a child changes the lesson
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Synthesis/part-4">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/beads.jpg"><img src="../docs/assets/previews/ecc5b2f5e21b813.webp" width="240" alt="Beads · find the repeating group · JPG"></a>  <a href="https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7"><img src="../docs/assets/previews/f792f2a99040483.webp" height="73" alt="Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Synthesis/part-4">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/3dda40257571d7cb191c85a756eabb77933dbb30/Artifacts/Classroom-Media/Teaching-Views/apr15-color-links.jpg"><img src="../docs/assets/previews/07fa586e026d630.webp" height="73" alt="April 15 · A chain of colored links · JPG"></a>  <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Synthesis/part-4"><img src="../docs/ot3/previews/5336bc55e3a3841.webp" height="73" alt="Reader activity · Beads · leave the next repeat to the learner"></a>  <a href="https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7"><img src="../docs/assets/previews/f792f2a99040483.webp" height="73" alt="Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF"></a>
 
 **Materials** · [Crack the Code · planning slides · PDF](https://drive.google.com/file/d/1sH9GdDdqdrf-JxQwq_xvynbuPEh-Xtxs/view)
 
@@ -93,7 +93,7 @@ I remember needing time to find the words in English. With the beads, I was the 
 
 ### Further reading
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Synthesis/part-5">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/teacher-learning-scientist-evidence-map.png"><img src="../docs/assets/previews/54e02704dbe042f.webp" height="73" alt="Teacher as learning scientist · PNG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-2.png"><img src="../docs/assets/previews/524835adf659067.webp" height="73" alt="Science as an evidence cycle · PNG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Synthesis/part-5">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/3dda40257571d7cb191c85a756eabb77933dbb30/Artifacts/Classroom-Media/Teaching-Views/july-mixing-test.mp4"><img src="../docs/assets/previews/185bbbe39062525.webp" height="73" alt="July 28 · Mixing a sample · MP4"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/02-escape-the-wind.mp4"><img src="../docs/assets/previews/1f1ce4200e6efa1.webp" height="73" alt="Escape the Wind · testing a transport model · MP4"></a>  <a href="https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-2.png"><img src="../docs/assets/previews/524835adf659067.webp" height="73" alt="Science as an evidence cycle · PNG"></a>
 
 **Materials** · [Sphero · Illuminating Events · PDF](https://drive.google.com/file/d/1TBjFjuVKbTV3-zR9sCHrr5wi3hI694u8/view)
 
@@ -142,6 +142,16 @@ These related works have their numbered citations elsewhere in the portfolio.
 - [Portfolio strategy · The Puzzle Plan framework · p. 7 · PDF](https://docs.google.com/document/d/1miLcP3wznRsc0R04vVuvfn9N2LeeI6cD/export?format=pdf#page=7) · The six branches · detail from page 7
 - [Sphero and Minecraft · what triggers the next action? · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/trigger.jpg) · OT3 Exhibit A.4 · questions for reviewing the lessons
 - [MagicSchool · what did you decide? · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/aiExit.jpg) · Lessons 2–3 wrap-up · exit ticket, slide 9
+
+## Visual sources and comparisons
+
+- [July 28 · Adjusting the microscope · MP4](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/3dda40257571d7cb191c85a756eabb77933dbb30/Artifacts/Classroom-Media/Teaching-Views/july-microscope-screen.mp4) — Watch the laptop display as a hand turns the control.
+- [MagicSchool · Check readiness for the next lesson · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/magicschool-slide-12.jpg) — April 21 · later planning slide 12
+- [July 28 · From the stage to the laptop · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/3dda40257571d7cb191c85a756eabb77933dbb30/Artifacts/Classroom-Media/Teaching-Views/july-scope-controls.jpg) — Trace the connection between the instrument and the image the group could share.
+- [April 15 · A chain of colored links · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/3dda40257571d7cb191c85a756eabb77933dbb30/Artifacts/Classroom-Media/Teaching-Views/apr15-color-links.jpg) — A separate classroom example, two days before the bead discussion.
+- [Beads · leave the next repeat to the learner · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/stop.jpg) — OT3 §2.2 · revised prompt after the demonstration
+- [July 28 · Mixing a sample · MP4](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/3dda40257571d7cb191c85a756eabb77933dbb30/Artifacts/Classroom-Media/Teaching-Views/july-mixing-test.mp4) — A second camp activity, separate from the microscope station.
+- [Escape the Wind · testing a transport model · MP4](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/02-escape-the-wind.mp4)
 
 ---
 

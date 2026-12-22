@@ -1,0 +1,35 @@
+/* Keep visual evidence whole. The player has its own surface for comparisons. */
+.feature img {object-fit:contain;background:#102e3b;height:auto;max-height:380px}
+.feature figcaption {position:static;background:#173847;padding:18px 22px}
+.feature strong {max-width:70%}
+.viewer {container-type:inline-size}
+.frame-link img,.frame video {aspect-ratio:1.45;object-fit:contain;background:#e9efee}
+.frame video,.frame-link.photo img {background:#102d39}
+.lab {color:#f2f8f6;background:radial-gradient(ellipse at 70% 40%,#244d5e,transparent 72%),#102f3d;text-align:center;padding:5% 4% 4%;display:grid;justify-items:center;align-content:center;min-height:clamp(328px,73cqw,454px)}
+.lab .mode {color:#96e7d0;font:650 clamp(.64rem,2.3cqw,.76rem)/1.5 system-ui;text-transform:uppercase;letter-spacing:.1em}
+.lab h4 {margin:.4em 0 .24em;font:normal clamp(1.3rem,5.3cqw,1.85rem)/1.12 var(--serif);text-wrap:balance}
+.drawing {width:min(100%,410px);align-self:center}
+.drawing svg {display:block;width:100%;font-family:system-ui,sans-serif}
+.settings {display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin:7px 0}
+.settings button {border:1px solid #8fafba;border-radius:8px;font:600 clamp(.82rem,3.2cqw,.96rem)/1.2 system-ui;color:white;padding:.52rem .74rem;min-width:40px;min-height:40px;background:#164257}
+.settings button[aria-pressed=true],.settings button:hover {color:#0b303d;background:#a0ecd8;border-color:#c9faed}
+.lab :focus-visible,.playbar :focus-visible {outline-color:#ffd992}
+.answer {font-size:clamp(.91rem,3.4cqw,1.04rem);line-height:1.4;max-width:44ch;text-wrap:balance;min-height:2.85em;display:grid;align-items:center;margin:.3em auto 0}
+.context-link {margin-top:8px;font-size:.82rem;color:#aceadf}
+.context-link:empty {display:none}
+.context-link a:hover {color:white}
+.filmstrip {display:flex;gap:7px;padding:10px 12px;background:#f0f5f3;border-top:1px solid #d9e5df}
+.filmstrip button {flex:1;min-width:0;display:grid;justify-items:center;border:2px solid transparent;border-radius:7px;overflow:hidden;padding:3px 3px 2px;color:#325564;font-size:.75rem;font-weight:650;line-height:1.6}
+.filmstrip button[aria-pressed=true]{border-color:#13776f;color:#07564c;background:white}
+.filmstrip button:hover {border-color:#438b83}
+.filmstrip img {display:block;width:100%;height:clamp(38px,11cqw,65px);object-fit:contain;background:white;border-radius:3px}
+.filmstrip .poster {height:clamp(38px,11cqw,65px);width:100%;background:#123342;border-radius:4px;display:grid;place-items:center}
+.filmstrip .poster svg {height:100%;width:100%;max-height:clamp(38px,11cqw,65px)}
+.filmstrip button:focus-visible {outline-offset:1px}
+.card-image {background:#133443}
+.card-image:not(.activity-poster) {background:#eaf0ed}
+#materials .parts article {grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:4.6%}
+@media(max-width:880px){#materials .parts article{grid-template-columns:1fr;gap:18px}.feature strong{max-width:100%}.feature figcaption{padding-bottom:16px}.feature .turn{position:static;justify-content:end;padding:0 18px 12px}}
+@container(max-width:400px){.settings{gap:4px}.settings button{padding:.44rem .55rem;min-width:36px}.lab .mode{letter-spacing:.055em}.filmstrip{gap:3px;padding:7px 6px}.filmstrip button{font-size:.69rem;padding:2px}.answer{min-height:4.25em}}
+@media print{.filmstrip{display:none}}
+.activity-poster svg {width:100%;height:100%;padding:5%}

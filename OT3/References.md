@@ -2,7 +2,7 @@
 
 # References
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#References"><img src="../docs/assets/previews/e7460aa6e831735.webp" height="195" alt="Readmissions · put the counts back into recall · JPG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#References"><img src="../docs/assets/previews/4fe406c92ae83dd.webp" width="525" alt="Measuring the route with two wheels · MP4"></a>
 
 <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#References">Play the materials</a> · 3 previews
 
@@ -44,6 +44,12 @@ Sentance, S., Waite, J., & Kallia, M. (2019). [Teaching computer programming wit
 
 - [Readmissions · put the counts back into recall · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/read.jpg) · OT3 Figure 2.1 · denominators behind the two rates
 - [Minecraft · unit rubric · p. 11 · PDF](https://drive.google.com/file/d/1ehlLUZwdryAxCAPGk4Ka4V1YgEmckgyz/view#page=11) · Two rubric rows · using support and explaining a choice
+
+## Visual sources and comparisons
+
+- [Measuring the route with two wheels · MP4](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/03-measuring-wheels.mp4)
+- [Field Friday · participation board · p. 16 · PDF](https://github.com/pzg8794/EDU486/blob/de2c15a20d64db139348be4b1540e693224e042f/public-submissions/invisible-invaders-field-friday-print-artifacts.pdf#page=16) — Field Friday · ways to participate
+- [MagicSchool · Choose a tool · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/magicschool-slide-4.jpg) — April 21 · later planning slide 4
 
 ---
 

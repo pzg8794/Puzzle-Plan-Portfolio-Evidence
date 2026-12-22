@@ -2,7 +2,7 @@
 
 # Digitally-rich Teaching Synthesis
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Teaching"><img src="../docs/assets/previews/25d1c5363b17692.webp" height="195" alt="March 9 · Run, repeat, action and end · JPG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Teaching"><img src="../docs/assets/previews/ac3890e3feca40c.webp" width="525" alt="March 26 · Following the leads to the motor · JPG"></a>
 
 <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Teaching">Play the materials</a> · 3 previews
 
@@ -18,7 +18,7 @@
 
 ## What set the robot in motion?
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Teaching/part-1">Play this comparison</a>  ·  <a href="https://drive.google.com/file/d/1TBjFjuVKbTV3-zR9sCHrr5wi3hI694u8/view"><img src="../docs/assets/previews/8fcc410731fff95.webp" height="73" alt="Sphero · Illuminating Events · PDF"></a>  <a href="https://drive.google.com/file/d/1NQduQbw2D3m88etVvkH6L-oOMTh4EXHo/view"><img src="../docs/assets/previews/ef667b0599fe70e.webp" height="73" alt="Sphero · event programming · PDF"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Teaching/part-1">Play this comparison</a>  ·  <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Teaching/part-1"><img src="../docs/ot3/previews/3bbd9724f2fef9c.webp" height="73" alt="Reader activity · What does the number tell us?"></a>  <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Teaching/part-1"><img src="../docs/ot3/previews/ef667b0599fe70e.webp" height="73" alt="Reader activity · Sphero · event programming"></a>
 
 **Materials** · [Sphero · event programming · PDF](https://drive.google.com/file/d/1NQduQbw2D3m88etVvkH6L-oOMTh4EXHo/view)
 
@@ -32,7 +32,7 @@ A child explained how Sphero could detect a change in light and react. A week la
 
 ## What does the tool let me see?
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Teaching/part-2">Play this comparison</a>  ·  <a href="https://drive.google.com/file/d/1bZoaPF2Ur4Yu429T9xcb0brkUAzvYzCV/view#page=3"><img src="../docs/assets/previews/e3aeb80c1e8ce60.webp" height="73" alt="Block Coding with Bees · example grid and materials · PDF"></a>  <a href="https://drive.google.com/file/d/1TIghhrXs6vJGDOHNOqCnhjbZnaUTzYTM/view#page=27"><img src="../docs/assets/previews/1035f381dcc5625.webp" height="73" alt="Basic Moves · exit tickets · PDF"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Teaching/part-2">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/bee-route-direction-cards.jpg"><img src="../docs/assets/previews/09fd8aea23ea791.webp" height="73" alt="March 9 · Bee route and arrows · JPG"></a>  <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Teaching/part-2"><img src="../docs/ot3/previews/d275bce89d14e4f.webp" height="73" alt="Reader activity · MagicSchool · what did you decide?"></a>
 
 **Materials** · [March 9 · Bee route and arrows · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/bee-route-direction-cards.jpg)
 
@@ -45,7 +45,7 @@ A paper route lets a learner show me where the bee should turn. An exit ticket g
 
 ## When did the instruction run?
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Teaching/part-3">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/trigger.jpg"><img src="../docs/assets/previews/6bc924573f7d52a.webp" width="240" alt="Sphero and Minecraft · what triggers the next action? · JPG"></a>  <a href="https://drive.google.com/file/d/1TIghhrXs6vJGDOHNOqCnhjbZnaUTzYTM/view#page=28"><img src="../docs/assets/previews/ed6401fe8e952ce.webp" width="240" alt="Basic Moves · teacher setup and troubleshooting · PDF"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Teaching/part-3">Play this comparison</a>  ·  <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Teaching/part-3"><img src="../docs/ot3/previews/6bc924573f7d52a.webp" height="73" alt="Reader activity · Sphero and Minecraft · what triggers the next action?"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/build.jpg"><img src="../docs/assets/previews/d6166e42c207bae.webp" height="73" alt="Minecraft · code, build and test · JPG"></a>
 
 **Materials** · [Minecraft · startup checklist and route planning · p. 20 · PDF](https://drive.google.com/file/d/1ehlLUZwdryAxCAPGk4Ka4V1YgEmckgyz/view#page=20) · [Robot logic and conditional coding · PDF](https://drive.google.com/file/d/1K3BXHJwXN1Zn5UR8SgRTMXOgLNZV5wtS/view)
 
@@ -60,7 +60,7 @@ In Turtle Rescue I pointed out why the Agent took extra steps. My cooperating te
 
 ### Further reading
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Teaching/part-4">Play this comparison</a>  ·  <a href="https://drive.google.com/file/d/1YdeD_F4gBeLnToUaSIqyZrE0JDNArMhA/view#page=1"><img src="../docs/assets/previews/ff89e34fbea1cc1.webp" width="240" alt="EQUITAS · choose an exit response · PDF"></a>  <a href="https://drive.google.com/file/d/1ehlLUZwdryAxCAPGk4Ka4V1YgEmckgyz/view#page=10"><img src="../docs/assets/previews/b5eb7eb39c76cf8.webp" width="240" alt="Minecraft · May 2 assessment plan · p. 10 · PDF"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Teaching/part-4">Play this comparison</a>  ·  <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Teaching/part-4"><img src="../docs/ot3/previews/2cd82755e671bcd.webp" height="73" alt="Reader activity · EQUITAS · what could explain the behavior?"></a>  <a href="https://raw.githubusercontent.com/pzg8794/EDU442-Week12-GroupB-Activity/48e3b5c8139a6f5b77573ca917c06e0c5f7c1452/hexagon-cards/EDU%20442%20Week%2012%20%E2%80%94%20Hexagon%20Cards.pdf#page=5"><img src="../docs/assets/previews/3dab5f048f01d3c.webp" height="73" alt="Disability in media · television and stereotypes · PDF"></a>
 
 These related works have their numbered citations elsewhere in the portfolio.
 
@@ -85,6 +85,13 @@ These related works have their numbered citations elsewhere in the portfolio.
 - [Basic Moves · teacher setup and troubleshooting · PDF](https://drive.google.com/file/d/1TIghhrXs6vJGDOHNOqCnhjbZnaUTzYTM/view#page=28) · Check the Agent, then trace the blocks aloud
 - [JavaScript · one parameter, two arguments · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/args.jpg) · OT3 §2.5 · revised example after May 8
 - [MagicSchool · what did you decide? · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/aiExit.jpg) · Lessons 2–3 wrap-up · exit ticket, slide 9
+
+## Visual sources and comparisons
+
+- [March 26 · Following the leads to the motor · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/3dda40257571d7cb191c85a756eabb77933dbb30/Artifacts/Classroom-Media/Teaching-Views/mar26-power-path.jpg) — The dough airplane shows the equipment we used later in March. The paper clip test was on March 5.
+- [Minecraft · code, build and test · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/build.jpg) — Minecraft Coding Fundamentals · planning slide 1
+- [EQUITAS · what could explain the behavior? · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/stories.jpg) — Classmates lesson design · slide 5
+- [Disability in media · television and stereotypes · PDF](https://raw.githubusercontent.com/pzg8794/EDU442-Week12-GroupB-Activity/48e3b5c8139a6f5b77573ca917c06e0c5f7c1452/hexagon-cards/EDU%20442%20Week%2012%20%E2%80%94%20Hexagon%20Cards.pdf#page=5) — EDU442 · media and stereotypes, discussion card 5
 
 ---
 

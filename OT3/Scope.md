@@ -2,9 +2,9 @@
 
 # Evidence Scope and Source Notes
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Scope"><img src="../docs/assets/previews/acc9a227ce8ef5e.webp" width="600" alt="From an observation to another possible explanation · JPG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Scope"><img src="../docs/assets/previews/7da30e6109b9c14.webp" width="525" alt="July 28 · From the stage to the laptop · JPG"></a>
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Scope">Play the materials</a> · 3 previews
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Scope">Play the materials</a> · 2 previews
 
 [Teacher checklist for AI-supported projects · PDF](https://drive.google.com/file/d/1vOBtdzsgIZS8AcGnePOk3YN5rGPmJghW/view) · [March 26 · Battery and dough contacts · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/squishy-circuits-battery.jpg)
 
@@ -16,7 +16,7 @@
 
 ## B.1 Basis of the evidence
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Scope/part-1">Play this comparison</a>  ·  <a href="https://drive.google.com/file/d/1BncGgY8Jnmdt0ck0lAKEP4vlMdzSAXv5/view#page=7"><img src="../docs/assets/previews/d3bba75bc343125.webp" width="240" alt="Binary place-value legend · p. 7 · PDF"></a>  <a href="https://drive.google.com/file/d/1BncGgY8Jnmdt0ck0lAKEP4vlMdzSAXv5/view#page=4"><img src="../docs/assets/previews/56a6aec9fa6cb38.webp" width="240" alt="Binary Literacy · decomposition and parity · PDF"></a>  <a href="https://drive.google.com/file/d/1x6uqH51l2N5UTXnjfR-zKVFa-3xqIKR5/view#page=13"><img src="../docs/assets/previews/d0847e56d9fb05e.webp" width="240" alt="RNA Bias Detection Lab · simulated values · p. 13 · PDF"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Scope/part-1">Play this comparison</a>  ·  <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Scope/part-1"><img src="../docs/ot3/previews/8592b2f7a190883.webp" height="73" alt="Reader activity · Binary place value · initial outline · p. 15"></a>  <a href="https://drive.google.com/file/d/1RHLyW19uH10JMPUrm9DRNSsQjZ5JIsXt/view#page=132"><img src="../docs/assets/previews/73abfb7dcfe8aad.webp" height="73" alt="Readmission predictions · synthetic training data · PDF"></a>
 
 **Materials** · [Interactive Word Wall · build and explain · PDF](https://drive.google.com/file/d/1uXkn0dfCaR4x5dDb9lIWijfi-mejIH4P/view)
 
@@ -38,7 +38,7 @@ My October outline and December lesson show how a reversed legend could change a
 
 ## B.2 Coursework and classroom practice
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Scope/part-2">Play this comparison</a>  ·  <a href="https://drive.google.com/file/d/1NQduQbw2D3m88etVvkH6L-oOMTh4EXHo/view"><img src="../docs/assets/previews/ef667b0599fe70e.webp" height="73" alt="Sphero · event programming · PDF"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/args.jpg"><img src="../docs/assets/previews/77a8b577b1f2e78.webp" width="240" alt="JavaScript · one parameter, two arguments · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/apr14-sail.jpg"><img src="../docs/assets/previews/030e8076ca5fe92.webp" height="73" alt="LEGO sail car · curved sail and mast · JPG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Scope/part-2">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/lego-sail-car-assembly.jpg"><img src="../docs/assets/previews/59341278f53db7f.webp" height="73" alt="Fitting the paper sail · JPG"></a>  <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Scope/part-2"><img src="../docs/ot3/previews/77a8b577b1f2e78.webp" height="73" alt="Reader activity · JavaScript · one parameter, two arguments"></a>  <a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Scope/part-2"><img src="../docs/ot3/previews/ef667b0599fe70e.webp" height="73" alt="Reader activity · Sphero · event programming"></a>
 
 **Materials** · [Sphero · Illuminating Events · PDF](https://drive.google.com/file/d/1TBjFjuVKbTV3-zR9sCHrr5wi3hI694u8/view) · [Robot logic and conditional coding · PDF](https://drive.google.com/file/d/1K3BXHJwXN1Zn5UR8SgRTMXOgLNZV5wtS/view)
 
@@ -62,7 +62,7 @@ The EDF490 listing describes the practicum. In EDF436 my cooperating teacher dem
 
 ## B.3 Privacy and access to sources
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Scope/part-3">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/beads.jpg"><img src="../docs/assets/previews/ecc5b2f5e21b813.webp" width="240" alt="Beads · find the repeating group · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/b18476a7183d556c0876f1bf3697118c79864c13/Artifacts/Classroom-Media/Teaching-Details/aiExit.jpg"><img src="../docs/assets/previews/d275bce89d14e4f.webp" height="73" alt="MagicSchool · what did you decide? · JPG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Scope/part-3">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/3dda40257571d7cb191c85a756eabb77933dbb30/Artifacts/Classroom-Media/Teaching-Views/apr15-color-links.jpg"><img src="../docs/assets/previews/07fa586e026d630.webp" height="73" alt="April 15 · A chain of colored links · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/magicschool-slide-3.jpg"><img src="../docs/assets/previews/9634ca734282811.webp" height="73" alt="MagicSchool · Privacy and choice · JPG"></a>
 
 **Materials** · [Crack the Code · planning slides · PDF](https://drive.google.com/file/d/1sH9GdDdqdrf-JxQwq_xvynbuPEh-Xtxs/view)
 
@@ -82,7 +82,7 @@ The edited bead exchange omits names. A speaker number alone cannot tell us who 
 
 ## B.4 How I connect research with my teaching
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Scope/part-4">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/bee-route-direction-cards.jpg"><img src="../docs/assets/previews/09fd8aea23ea791.webp" height="73" alt="March 9 · Bee route and arrows · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/03-microscope-view.jpg"><img src="../docs/assets/previews/43e5ee04204fac2.webp" height="73" alt="Sand investigation · microscope display · JPG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Scope/part-4">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/e4ba3e9173cdf85112e55116eb6aab323d5e4180/Artifacts/Classroom-Media/bee-route-direction-cards.jpg"><img src="../docs/assets/previews/09fd8aea23ea791.webp" height="73" alt="March 9 · Bee route and arrows · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/3dda40257571d7cb191c85a756eabb77933dbb30/Artifacts/Classroom-Media/Teaching-Views/july-microscope-screen.mp4"><img src="../docs/assets/previews/9ef1ae5ffa84403.webp" height="73" alt="July 28 · Adjusting the microscope · MP4"></a>
 
 Read with [§2.1](2.1.md) · [§3.3](Synthesis.md#synthesis-3) · [A.1](Exhibits.md#exhibit-1) · [A.5](Exhibits.md#exhibit-5)
 
@@ -99,7 +99,7 @@ An arrow shows which way a learner expects to turn. A microscope image lets a ca
 
 ## Unassigned media · no lesson attribution
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Scope/part-5">Play this comparison</a>  ·  <a href="https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Media/classroom-participation-anonymized-02s.jpg"><img src="../docs/assets/previews/aaae8043b738ebf.webp" height="73" alt="Participation still at 2 seconds · lesson unconfirmed · JPG"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/be0ba06aec3cf7509e949dff4228ef561e1b08c2/Artifacts/Classroom-Media/classroom-participation-anonymized.mp4"><img src="../docs/assets/previews/eb6233719cfeecb.webp" height="73" alt="Silent classroom clip · lesson unconfirmed · MP4"></a>  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/be0ba06aec3cf7509e949dff4228ef561e1b08c2/Artifacts/Classroom-Media/classroom-participation-anonymized-24s.jpg"><img src="../docs/assets/previews/4b085ee8f77fc6d.webp" height="73" alt="Participation still at 24 seconds · lesson unconfirmed · JPG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Scope/part-5">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/be0ba06aec3cf7509e949dff4228ef561e1b08c2/Artifacts/Classroom-Media/classroom-participation-anonymized.mp4"><img src="../docs/assets/previews/eb6233719cfeecb.webp" height="73" alt="Silent classroom clip · lesson unconfirmed · MP4"></a>  <a href="https://github.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/blob/142289c4b3a3edb2a89836e562a152de88b0d9a4/Artifacts/Classroom-Media/classroom-participation-anonymized-02s.jpg"><img src="../docs/assets/previews/aaae8043b738ebf.webp" height="73" alt="Participation still at 2 seconds · lesson unconfirmed · JPG"></a>
 
 These two stills and the muted recording have no verified lesson attribution. I leave them out of the numbered teaching examples.
 
@@ -113,7 +113,7 @@ The March 5 transcript documents the circuit test. The March 26 photographs show
 
 ### Further reading
 
-<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Scope/part-6">Play this comparison</a>  ·  <a href="https://docs.google.com/presentation/d/104OFZabmEXQGP_xwtPGOaWqHLrEidkc51e5hmSoSE20/export/pdf#page=4"><img src="../docs/assets/previews/a83b397bbbfee9a.webp" height="73" alt="Predicting Hospital Readmissions · slide 4 · PDF"></a>  <a href="https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-2.png"><img src="../docs/assets/previews/524835adf659067.webp" height="73" alt="Science as an evidence cycle · PNG"></a>
+<a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/#Scope/part-6">Play this comparison</a>  ·  <a href="https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/03-measuring-wheels.mp4"><img src="../docs/assets/previews/4fe406c92ae83dd.webp" height="73" alt="Measuring the route with two wheels · MP4"></a>  <a href="https://raw.githubusercontent.com/pzg8794/EDU486/de2c15a20d64db139348be4b1540e693224e042f/public-artifacts/youth-stem-access-slide-2.png"><img src="../docs/assets/previews/524835adf659067.webp" height="73" alt="Science as an evidence cycle · PNG"></a>
 
 These related works have their numbered citations elsewhere in the portfolio.
 
@@ -153,6 +153,14 @@ These items have no assigned lesson in this portfolio. The colors of the test st
 - [How a phone changes a snack purchase · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/phone-discussion-1.jpg) · September 25 · classroom presentation, slide 1
 - [Four test strips · compare the colors · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/oct27-four-strips.jpg) · October 27 · separate example of reading a measurement. Sample origins are unknown.
 - [Word · demonstrating table formatting · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/54e7cb56198ce6b836a9a6009f122eb203b1ec52/Artifacts/Classroom-Media/Teaching-Views/oct26-word-tables.jpg) · October 26 · a separate Word lesson, 00:07
+
+## Visual sources and comparisons
+
+- [July 28 · From the stage to the laptop · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/3dda40257571d7cb191c85a756eabb77933dbb30/Artifacts/Classroom-Media/Teaching-Views/july-scope-controls.jpg) — Trace the connection between the instrument and the image the group could share.
+- [Readmission predictions · synthetic training data · PDF](https://drive.google.com/file/d/1RHLyW19uH10JMPUrm9DRNSsQjZ5JIsXt/view#page=132) — Research report · read the axis labels first · detail from page 132
+- [April 15 · A chain of colored links · JPG](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/3dda40257571d7cb191c85a756eabb77933dbb30/Artifacts/Classroom-Media/Teaching-Views/apr15-color-links.jpg) — A separate classroom example, two days before the bead discussion.
+- [July 28 · Adjusting the microscope · MP4](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/3dda40257571d7cb191c85a756eabb77933dbb30/Artifacts/Classroom-Media/Teaching-Views/july-microscope-screen.mp4) — Watch the laptop display as a hand turns the control.
+- [Measuring the route with two wheels · MP4](https://raw.githubusercontent.com/pzg8794/Puzzle-Plan-Portfolio-Evidence/28f459f89af870a8c402d3f45b5de558d6752d5a/Artifacts/Classroom-Media/Invisible-Invaders/03-measuring-wheels.mp4)
 
 ---
 
