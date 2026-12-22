@@ -6,7 +6,7 @@ At Invisible Invaders, young people asked for more time at the microscope. Our t
 
 ## Learner identity · P1 and P2
 
-A question about speed changed how I heard a request for more seconds. In the Nike discussion, students drew on different details in the same film. What might I miss by accepting my first interpretation?
+A question about speed followed a request for more seconds. In the Nike discussion, students saw barriers to participation alongside a message of unity. Which possibilities did my first reading leave out?
 
 [P1 · Learner Development](P1.md) · [P2 · Learner Diversity and Equity](P2.md)
 
@@ -19,7 +19,7 @@ A question about speed changed how I heard a request for more seconds. In the Ni
 
 ## Technical inquiry · P3 and P4
 
-A pipe in a model and an argument in a function both needed an explanation. What could campers trace or programmers test for themselves? My Binary Literacy plan offers another way to examine the precision of my explanations.
+A camper pointed out a gap in the group’s model. In JavaScript and in my Binary Literacy design, I found gaps in my own explanations. What can a learner trace or test that would help us revise an explanation together?
 
 [P3 · Learning Environments](P3.md) · [P4 · Content Knowledge and Application](P4.md)
 
@@ -30,7 +30,7 @@ A pipe in a model and an argument in a function both needed an explanation. What
 
 ## Professional practice · P5 and P6
 
-The Minecraft rubric separates help with setup from the reasoning behind a change. Where did the marketing plan give both partners enough time to explain a decision?
+What might I miss by grading a program or a slide before hearing each partner’s reasoning? Look for a place in the marketing lesson where I could make time for that conversation while learners can still revise their work.
 
 [P5 · Assessment of Learning](P5.md) · [P6 · Planning for Instruction](P6.md)
 
@@ -40,7 +40,7 @@ The Minecraft rubric separates help with setup from the reasoning behind a chang
 
 ## Professional practice · P7 and P8
 
-From a paper arrow to a wheel or a paper clip, what could a helper point out while leaving the test to the learner?
+A teammate can question a turn without taking the arrows. A helper can point to the guide without repairing the car. Which decisions still belong to the learner once I step in?
 
 [P7 · Pedagogy](P7.md) · [P8 · Communication and Collaboration](P8.md)
 
@@ -54,7 +54,7 @@ From a paper arrow to a wheel or a paper clip, what could a helper point out whi
 
 ## Commitments · P9 and P10
 
-I spent time explaining a pattern and rewarded speed in a project. Who had time to pursue an idea of their own?
+I kept demonstrating a pattern after a child had identified the repeat. Later in this portfolio I reconsider a reward for finishing first. How did each decision affect who could pursue a question of their own?
 
 [P9 · Reflection and Professional Growth](P9.md) · [P10 · Advocacy and Ethical Leadership](P10.md)
 
@@ -66,7 +66,7 @@ I spent time explaining a pattern and rewarded speed in a project. Who had time 
 
 ## Figure 13.1 · Feedback changes the next opportunity
 
-When campers asked for more time at the microscope, what changed in our next plan? What would we need to learn from them after trying it?
+At camp, young people asked for another look through the microscope. Follow that request from the retrospective to our proposed schedule. Who gets to decide what to investigate with the extra time?
 
 [P3 · Learning Environments](P3.md) · [P8 · Communication and Collaboration](P8.md)
 

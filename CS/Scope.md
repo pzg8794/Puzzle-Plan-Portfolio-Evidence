@@ -8,7 +8,7 @@ A timestamp takes you to the exchange I discuss. My reflections include observat
 
 **Reading**  [Functions · MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions) · [Sphero Events · programming guide](https://sites.google.com/sphero.com/sphero-edu-javascript-wiki/events)
 
-Follow one lesson through two proficiencies to see why it raises different teaching questions.
+Read A.4 and A.5 together. I explained why a robot needed an event. A learner explained why a sequence was a pattern. How does the shift in who explains the idea change the way I read those classroom exchanges?
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|

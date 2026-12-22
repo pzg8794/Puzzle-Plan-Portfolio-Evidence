@@ -33,7 +33,7 @@ Read across a row to connect an observed difficulty to a possible conference pro
 
 ### Reading the rubric alongside the plan
 
-What can the plan establish about intention before the teacher reads the rubric?
+In P5 the drawing gives both partners a way to question my reading of the code. What did the presentations in P6 teach me about listening to each partner before I assess their work?
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
@@ -64,7 +64,7 @@ Where does a visible detail end and a reader’s interpretation begin?
 
 ### From the film to the story
 
-How could the same question invite more than one interpretation of a film and a story?
+How could the distinction between what students saw and what they inferred in P2 change the way I read a child’s response to the EQUITAS exit ticket?
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
@@ -169,7 +169,7 @@ Compare the time lost to a demonstration with the time lost to construction befo
 
 ### What I would protect
 
-Where could the teacher stop explaining so learners have time to revise their own work?
+In P8 I needed to protect the ending so the builders could test a change. In P9 I needed to reconsider the beginning. What could the child who noticed the repeat show the rest of us?
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
@@ -247,7 +247,7 @@ Compare the research demonstrated in the worked example with the evidence each p
 
 ### Listening across roles
 
-Which step in the route to a customer could settle a disagreement about the business?
+In P6 the students’ explanations made the route to the customer clearer. Where could partners use rehearsal to decide whether to improve the slide or investigate a missing step?
 
 **Supporting artifacts**
 

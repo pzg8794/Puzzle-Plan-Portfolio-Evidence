@@ -49,7 +49,7 @@ Which branches come together when a learner explains a coding decision to a part
 
 **Reading**  [Communication and Positive Behavioral Support portfolio plan · MD, lines 25–31](https://github.com/pzg8794/EDE448/blob/6a28ea054913bdad83382171615f96ba0780090f/portfolio/portfolio-plan.md?plain=1#L25-L31)
 
-Compare what becomes visible when the same learner is invited to take on a different role.
+In the second-grade robotics class I invited a child who had just received a correction to help classmates code. What could the class learn about that child from the second exchange that the first one left out?
 
 | Evidence | Artifact — opens the file | Format | Edition / access |
 |:--|:--|:--|:--|
